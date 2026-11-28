@@ -802,6 +802,17 @@
     "ref": "u-20261127-maersk-revises-us-and-canada-demurrage-and-detenti"
   },
   {
+    "id": "c-20261201-colombo-port-east-container-terminal-operations-la",
+    "d": "2026-12-01",
+    "approx": true,
+    "title": "Colombo Port East Container Terminal operations launch",
+    "why": "The terminal is scheduled to begin operations with 10 lanes by December, impacting regional logistics capacity.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "ref": "u-20261128-colombo-port-s-east-container-terminal-to-begin-op"
+  },
+  {
     "id": "c-20261209-china-extends-suspension-of-24-tariff-on-us-import",
     "d": "2026-12-09",
     "approx": false,
@@ -811,6 +822,17 @@
       "tradepolicytariffs"
     ],
     "ref": "u-20261109-china-extends-suspension-of-24-tariff-on-us-import"
+  },
+  {
+    "id": "c-20261210-u-s-tariff-proposal-deadline-for-washington-beijin",
+    "d": "2026-12-10",
+    "approx": false,
+    "title": "U.S. tariff proposal deadline for Washington-Beijing trade truce pressure",
+    "why": "A new U.S. tariff proposal is threatening to disrupt the fragile trade truce between Washington and Beijing before January 10.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261128-new-us-tariff-proposal-puts-the-fragile-washington"
   },
   {
     "id": "c-20261215-india-tariff-cap-finalization",

@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-28",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "49 new stories since the last brief. The busiest areas: trade policy & tariffs and logistics & freight rates.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Trump new tariff: List of countries - China, European Union, Japan and oda countries wey dey affected by US fresh tariff",
+      "what": "Trump new tariff: List of countries - China, European Union, Japan and oda countries wey dey affected by US fresh tariff",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261125-trump-new-tariff-list-of-countries-china-european-"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "Azerbaijan's Natural Gas Exports Edge Up in First Ten Months of 2026",
+      "what": "Azerbaijan's Natural Gas Exports Edge Up in First Ten Months of 2026",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261126-azerbaijan-s-natural-gas-exports-edge-up-in-first-"
+    },
+    {
+      "tag": "Port Activity & Infrastructure",
+      "h": "Cabinet approves ₹42.88 bn container terminal at Kamarajar Port",
+      "what": "Cabinet approves ₹42.88 bn container terminal at Kamarajar Port",
+      "you": "Port bottlenecks are the physical manifestation of supply chain friction.",
+      "ref": "u-20261126-cabinet-approves-42-88-bn-container-terminal-at-ka"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Shipping Line Bound by Demurrage Waiver Certificate, Cannot Withhold Imported Goods: Bombay High Court",
+      "what": "Shipping Line Bound by Demurrage Waiver Certificate, Cannot Withhold Imported Goods: Bombay High Court",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261128-shipping-line-bound-by-demurrage-waiver-certificat"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "The shipping company operating the Halima mentions bad weather and a potential drone attack among the hypotheses for the shipwreck off the coast of Cuba",
+      "what": "The shipping company operating the Halima mentions bad weather and a potential drone attack among the hypotheses for the shipwreck off the coast of Cuba",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261128-the-shipping-company-operating-the-halima-mentions"
+    }
+  ],
+  "watch": {
+    "h": "ASEAN Leaders Discuss Trade Security Ahead of Trump Visit",
+    "why": "Around November 29. ASEAN leaders are meeting in Manila to discuss trade security and the energy crisis before Donald Trump visits the region."
+  },
+  "idea": {
+    "h": "logisticsfreightrates",
+    "why": "Prepare for a 10-15% increase in freight costs between Japan and Europe due to port congestion, which will squeeze margins for retailers relying on just-in-time delivery. Recent reports of stranded boxships in Japanese ports and Suez return-induced European congestion indicate that infrastructure bottlenecks are worsening alongside tariff uncertainty."
+  },
+  "auto": true
+}

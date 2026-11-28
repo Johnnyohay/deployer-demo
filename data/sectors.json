@@ -2,18 +2,18 @@
   {
     "id": "tradepolicytariffs",
     "heat": 4,
-    "state": "US tariffs stand at 40% for China, 15% for the EU, and up to 50% for specific Canadian goods under Section 301, with a proposed 17% cap on India pending finalization. While Asian stocks rose as investors shrugged off the latest salvo, European markets ended higher on easing fears despite new threats against Vietnam's clothing exports and Japan's capacity issues. China has reserved rights to take necessary measures, while Singapore expressed deep disappointment at the hike.",
-    "money": "US firms are capitalizing on tariff uncertainty by diverting refunds to executive bonuses rather than operational relief, with companies like TJMaxx confirmed using funds for leadership payouts. Meanwhile, Vietnam is gaining leverage over rival Asian exporters due to Trump's specific targeting of its clothing and footwear sector.",
-    "watch": "Investors will watch closely if the proposed 17% cap on India results in an early conclusion of trade talks or further escalation. The next critical move is whether China and Brazil successfully implement retaliatory measures against the US tariff threats.",
-    "briefedAt": "2026-11-27T19:48:47.823Z"
+    "state": "The fragile Washington-Beijing trade truce faces pressure before January 10 as Republicans consider changing their tariff stance and Congress moves to reclaim authority from wavering lawmakers. Simultaneously, US tariff proposals threaten disruption to automotive supply chains and have divided the farm country, causing sugar futures to surge while New York dairy farms face crosshairs in a US-Canada trade war. In Asia, Vietnam expects to sign a deal to limit tariff hits on clothing exports, India's trade talks are nearing culmination with a proposed 17% cap pending finalization, and Japan is asking questions about the new plan.",
+    "money": "US Steel stocks remain supported by investors despite broader market volatility, while Home Depot faces shareholder lawsuits over pocketing tariff refunds instead of passing costs to consumers. CT Corporation has been confirmed among firms using these refunds for executive bonuses rather than operational relief or consumer reimbursement.",
+    "watch": "The next critical move is whether China and Brazil successfully implement retaliatory measures against US threats, which could trigger further escalation before the January 10 deadline. Investors will closely watch if India-US trade talks conclude early or if Trump proposes additional double-digit tariff hikes amid global retaliation warnings.",
+    "briefedAt": "2026-11-28T18:39:24.185Z"
   },
   {
     "id": "logisticsfreightrates",
     "heat": 5,
-    "state": "US West Coast spot rates dropped below $8,000 following a tentative LA-Long Beach labor deal, yet global congestion persists with Japanese ports leaving boxships stranded and the Suez Canal return triggering European port backups. Maersk warns of UK logistics bottlenecks while US-Canada demurrage and detention tariffs revised effective January 1, 2027, will increase costs starting next month.",
+    "state": "US West Coast spot rates dropped below $8,000 following a tentative LA-Long Beach labor deal, but global congestion persists with Japanese ports leaving boxships stranded and the Suez Canal return triggering European port backups. Maersk warns of UK logistics bottlenecks while US-Canada demurrage and detention tariffs revised effective January 1, 2027, will increase costs starting next month. The Bombay High Court ruled that shipping lines must release imported goods after receiving a demurrage waiver certificate.",
     "money": "Carriers ZIM and BW LPG are winning by capitalizing on freight rate rallies that drove record Q3 profits for BW LPG and revenue rebounds for ZIM, despite facing continued pressure from surging demand, compliance costs, fuel expenses, and capacity squeezes in air cargo.",
-    "watch": "The return of container shipping to the Suez Canal continues to exacerbate European port congestion and impact Asia-UK shipments while Yemen's Houthis have reached a strategic island at the mouth of a vital shipping lane.",
-    "briefedAt": "2026-11-27T19:51:13.177Z"
+    "watch": "The return of container shipping to the Suez Canal continues to exacerbate European port congestion and impact Asia-UK shipments while Yemen's Houthis have reached a strategic island at the mouth of a vital shipping lane. UNCTAD warns that port congestion is shifting the cost of institutional inefficiencies onto importers globally.",
+    "briefedAt": "2026-11-28T18:40:10.515Z"
   },
   {
     "id": "retailinventorystockouts",
@@ -26,34 +26,34 @@
   {
     "id": "geopoliticalsupplyrisks",
     "heat": 3,
-    "state": "The US is cutting off advanced chip supplies to seven Southeast Asian firms while tightening export rules, causing ASML stocks to fall 2.72%. China-linked hackers are actively targeting Japan and Taiwan's supply chains, and the South Korean government has summoned Nvidia, AMD, and Intel to address HBM and substrate shortages that threaten small fabless firms. A US spy chief confirmed a probe into a chip supply network linked to Jensen Huang's affair partner, implicating the Prince Group.",
-    "money": "Nvidia maintains its product roadmap despite market share losses to custom ASIC chips and faces pressure from domestic supply chain turmoil; meanwhile, Microsoft secured a new Azure deal and SK Hynix pledged $1 billion to support AI supply.",
-    "watch": "The outcome of the US probe into Megaspeed's China links will determine if Nvidia's dominance fractures, and ASEAN trade security discussions ahead of Donald Trump's visit could disrupt global logistics structures.",
-    "briefedAt": "2026-11-26T20:03:08.704Z"
+    "state": "The US has cut off advanced chip supplies to seven Southeast Asian firms and confirmed a probe into a chip network linked to Jensen Huang's partner, Alice Huang, implicating the Prince Group. South Korea summoned Nvidia, AMD, and Intel to address HBM shortages that threaten small fabless firms, while China-linked hackers continue targeting Japan and Taiwan. Meanwhile, Samsung failed to secure additional memory supply talks with Elon Musk, and Micron shares corrected sharply amid storage chip demand concerns.",
+    "money": "Microsoft secured a new AI chip supply deal for Azure growth, while SK Hynix pledged $1 billion to support AI supply; however, Tesla's influence on Samsung's memory production has waned following the failed negotiation.",
+    "watch": "The outcome of the US probe into the Prince Group network will determine if Nvidia's dominance fractures, and upcoming ASEAN trade security discussions ahead of Donald Trump's visit could disrupt global logistics structures.",
+    "briefedAt": "2026-11-28T18:41:36.799Z"
   },
   {
     "id": "commoditymarkets",
     "heat": 5,
-    "state": "U.S. natural gas inventories remain above normal levels after ending injection season, yet futures are volatile due to mild weather offsetting record LNG export demand and Gulf supply disruptions. Europe faces a cold snap threatening inventory drawdowns while the EU rules out returning to Russian gas as an LNG import ban approaches. Extreme weather has exposed weak points in global oil and natural gas shipping networks according to the IEA.",
-    "money": "Equinor leads long-term security with an 18-year contract for German VNG, while TotalEnergies expands U.S. production and TAQA Arabia secures operations in Tanzania. Copper prices have roared back from a bear market as Nvidia's policy shift revived AI trade demand.",
-    "watch": "Monitor whether extreme weather disruptions to international shipping override current supply fundamentals that keep Brent oil near $89.15, and track the impact of new tariffs on European wheat futures.",
-    "briefedAt": "2026-11-27T19:53:48.470Z"
+    "state": "U.S. natural gas inventories ended the injection season at -24 Bcf, remaining above normal levels despite mild weather and record LNG export demand that kept futures volatile. Europe faces a cold snap threatening inventory drawdowns while the EU rules out returning to Russian gas as an LNG import ban approaches, yet Azerbaijan's exports rose in the first ten months of 2026. Extreme weather has exposed weak points in global oil and natural gas shipping networks according to the IEA, causing market tightening amid Gulf supply disruptions.",
+    "money": "Equinor leads long-term security with an 18-year contract for German VNG, while TotalEnergies expands U.S. production and PAE/CSN secure operations supplying Rio de Janeiro. Copper prices have roared back from a bear market as Nvidia's policy shift revived AI trade demand, though price instability is currently squeezing copper scrap supply.",
+    "watch": "Monitor whether extreme weather disruptions to international shipping override current supply fundamentals that keep Brent oil near $89.15, and track the impact of new tariffs on European wheat futures which are slipping amidst renewed Black Sea tensions.",
+    "briefedAt": "2026-11-28T18:42:23.757Z"
   },
   {
     "id": "strategicpartnershipsma",
     "heat": 3,
-    "state": "The UP-Norfolk Southern rail merger faces active opposition from farmers, labor unions, dockworkers at the Port of New Orleans, and state attorneys general including those in North Carolina, California, Oregon, Arkansas, and Nebraska. The FTC-led lawsuit to block the Covetrus-MWI veterinary supply merger has grown to include 13 states specifically targeting rising pet care costs. Meanwhile, UPS is closing its $350 million acquisition of Smartways Logistics to expand Asia Pacific healthcare operations, while Worldly Agrees to a similar $350 million deal with UL Solutions.",
-    "money": "UPS is winning by finalizing its $350M Smartways acquisition and expanding regional healthcare logistics capabilities, whereas Union Pacific remains under pressure from multiple stakeholders skeptical of its cost-saving claims. WTI secured continued USAGM contract support, while Radiant Logistics raised its acquisition accordion to $100M; conversely, the UP-NS merger risks soaring costs for small shippers if regulators intervene.",
+    "state": "The UP-Norfolk Southern rail merger faces active opposition from farmers, labor unions, and state attorneys general including those in Arkansas, Oregon, Nebraska, North Carolina, California, and Georgia. While the Georgia Ports Authority has backed the deal to boost connectivity, chemical distributors and small shippers warn it risks soaring costs, and the FTC-led lawsuit now includes 13 states targeting rising pet care prices. UPS is finalizing its $350 million acquisition of Smartways Logistics to expand Asia Pacific healthcare operations, while Lufthansa Cargo plans a similar deal with Fiege Air Cargo in Frankfurt.",
+    "money": "UPS is winning by securing the $350M Smartways acquisition and expanding regional healthcare logistics capabilities, whereas Union Pacific remains under pressure from multiple stakeholders skeptical of its cost-saving claims. WTI secured continued USAGM contract support, while Radiant Logistics raised its acquisition accordion to $100M; conversely, the UP-NS merger risks soaring costs for small shippers if regulators intervene.",
     "watch": "Regulators may expand their challenge from veterinary and rail sectors to other large-scale mergers if they confirm price suppression risks, with the outcome of the UP-NS merger determining whether rail meat exports proceed without opposition. The next critical movement will be whether state attorneys general successfully block further consolidation in logistics or supply chains.",
-    "briefedAt": "2026-11-26T20:04:26.513Z"
+    "briefedAt": "2026-11-28T18:43:15.569Z"
   },
   {
     "id": "portactivityinfrastructu",
     "heat": 5,
-    "state": "Container shipping returning to the Suez Canal has triggered European port congestion and delayed Asia-UK shipments, while Japanese ports are leaving boxships stranded due to similar pressures. In South Africa, Durban's congestion crisis is forcing Transnet to prioritize medicine over cargo, with truck drivers bearing the brunt of the delays. Meanwhile, infrastructure expansion continues globally, including Cádiz completing a key tunnel link and Copenhagen Malmö Port relocating to a new terminal.",
-    "money": "MSC benefits from persistent global congestion by exceeding 1,000 TEU throughput, whereas Maersk warns that worsening UK logistics bottlenecks are shifting inefficiency costs onto importers. Durban's crisis is driving up operational costs, while port operators like Gothenburg and Kamarajar secure capital investments in electrification and expansion to maintain capacity amid rising demurrage prices.",
-    "watch": "Monitor the implementation of importer empty container depots and railway-linked storage solutions to determine if they can alleviate Suez-induced congestion before cascading into solar equipment delays. Track the impact of typhoon recovery in Ningbo on throughput and observe if Transnet's recovery plan succeeds in reducing Durban bottlenecks.",
-    "briefedAt": "2026-11-27T19:50:01.765Z"
+    "state": "Suez Canal reopening has triggered European port congestion and stranded boxships in Japan, while Durban's crisis forces Transnet to prioritize medicine over cargo. Infrastructure expansion is accelerating globally with Colombo's East Terminal opening by December, Cádiz completing a tunnel link, and Kamarajar Port approved for a ₹4,288 crore second terminal.",
+    "money": "MSC benefits from congestion exceeding 1,000 TEU throughput, whereas Maersk warns inefficiency costs are shifting onto importers. Durban's operational costs are rising as truck drivers bear the brunt of delays, while Gothenburg and Kamarajar secure capital for electrification and expansion.",
+    "watch": "Monitor Colombo's December terminal launch and Transnet's recovery plan to see if they alleviate Suez-induced congestion before cascading into solar equipment delays.",
+    "briefedAt": "2026-11-28T18:40:51.719Z"
   },
   {
     "id": "freightlinesshipping",
