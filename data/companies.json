@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-11-27: [Great China Metal Ind. FY2026 Q3 Earnings Call] First Three Quarters Profit Surges 49%, EPS NT$1.43; Full-Year Profit to Beat Last Year \"Relatively Optimistic,\" but Ocean Freight Rates and Aluminum Price Volatility Loom as Concerns",
+    "latest": "2026-11-29: Trump Admin Proposes Tariff's Against China",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -419,7 +419,7 @@
     ],
     "about": "The US Supreme Court recently ruled on importer rights regarding demurrage charges and tariff refunds, impacting customs detention policies and potential financial liabilities for importers.",
     "aliases": [],
-    "latest": "2026-11-16: Supreme Court Upholds Importer's Right to Release Goods Without Demurrage Charges — Customs Authorities' Detention Found Illegal. The court affirmed that the customs authorities cannot absolve themselves of liability for demurrage charges when their d",
+    "latest": "2026-11-26: Supreme Court Upholds Union of India in GST Taxation Case — Clarifies Tax Liability on Ocean Freight. The court affirmed the validity of tax notifications under the IGST Act, ruling that the tax on ocean freight does not constitute double taxation.",
     "addedAt": "2026-11-18T19:29:38.195Z"
   },
   {
@@ -517,7 +517,7 @@
     ],
     "about": "A major US port recently opening the first heavy-duty electric truck charging depot to support green logistics.",
     "aliases": [],
-    "latest": "2026-11-25: Kamarajar Port secures ₹4,288 crore approval for second container terminal",
+    "latest": "2026-11-29: Port of Oakland opens Northern California’s first heavy-duty electric truck charging depot",
     "addedAt": "2026-11-24T21:17:18.478Z"
   },
   {
@@ -590,5 +590,19 @@
     "aliases": [],
     "latest": "2026-11-27: Durban Port Congestion: Transnet's Recovery Plan And DGT Upgrades",
     "addedAt": "2026-11-27T19:58:11.049Z"
+  },
+  {
+    "id": "ford",
+    "name": "Ford",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "retailstrategypricing",
+      "tradepolicytariffs"
+    ],
+    "about": "Major automotive manufacturer receiving significant tariff refunds alongside Walmart and Apple, impacting household costs.",
+    "aliases": [],
+    "latest": "2026-11-28: Ford, GM among Michigan companies in line for tariff refunds",
+    "addedAt": "2026-11-29T19:07:14.274Z"
   }
 ]

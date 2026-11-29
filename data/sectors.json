@@ -2,14 +2,14 @@
   {
     "id": "tradepolicytariffs",
     "heat": 4,
-    "state": "The fragile Washington-Beijing trade truce faces pressure before January 10 as Republicans consider changing their tariff stance and Congress moves to reclaim authority from wavering lawmakers. Simultaneously, US tariff proposals threaten disruption to automotive supply chains and have divided the farm country, causing sugar futures to surge while New York dairy farms face crosshairs in a US-Canada trade war. In Asia, Vietnam expects to sign a deal to limit tariff hits on clothing exports, India's trade talks are nearing culmination with a proposed 17% cap pending finalization, and Japan is asking questions about the new plan.",
-    "money": "US Steel stocks remain supported by investors despite broader market volatility, while Home Depot faces shareholder lawsuits over pocketing tariff refunds instead of passing costs to consumers. CT Corporation has been confirmed among firms using these refunds for executive bonuses rather than operational relief or consumer reimbursement.",
-    "watch": "The next critical move is whether China and Brazil successfully implement retaliatory measures against US threats, which could trigger further escalation before the January 10 deadline. Investors will closely watch if India-US trade talks conclude early or if Trump proposes additional double-digit tariff hikes amid global retaliation warnings.",
-    "briefedAt": "2026-11-28T18:39:24.185Z"
+    "state": "US Republicans are wavering on their tariff stance while Congress attempts to reclaim authority from the administration, creating uncertainty before a January 10 deadline. Meanwhile, Canada secured funding relief that outperformed veto threats in negotiations, and Thailand's Anutin sent a handwritten appeal for exemptions despite ongoing trade friction with India.",
+    "money": "Ford and GM are among Michigan companies positioned to receive tariff refunds, while CT Corporation has been confirmed as one of the firms diverting these funds into executive bonuses rather than operational relief or consumer reimbursement.",
+    "watch": "The administration is proposing double-digit tariff hikes against China which could trigger global retaliation before the January 10 deadline, and investors will monitor whether India-US trade talks conclude early or if Section 301 revival faces internal Republican opposition.",
+    "briefedAt": "2026-11-29T19:00:51.690Z"
   },
   {
     "id": "logisticsfreightrates",
-    "heat": 5,
+    "heat": 4,
     "state": "US West Coast spot rates dropped below $8,000 following a tentative LA-Long Beach labor deal, but global congestion persists with Japanese ports leaving boxships stranded and the Suez Canal return triggering European port backups. Maersk warns of UK logistics bottlenecks while US-Canada demurrage and detention tariffs revised effective January 1, 2027, will increase costs starting next month. The Bombay High Court ruled that shipping lines must release imported goods after receiving a demurrage waiver certificate.",
     "money": "Carriers ZIM and BW LPG are winning by capitalizing on freight rate rallies that drove record Q3 profits for BW LPG and revenue rebounds for ZIM, despite facing continued pressure from surging demand, compliance costs, fuel expenses, and capacity squeezes in air cargo.",
     "watch": "The return of container shipping to the Suez Canal continues to exacerbate European port congestion and impact Asia-UK shipments while Yemen's Houthis have reached a strategic island at the mouth of a vital shipping lane. UNCTAD warns that port congestion is shifting the cost of institutional inefficiencies onto importers globally.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "geopoliticalsupplyrisks",
-    "heat": 3,
+    "heat": 2,
     "state": "The US has cut off advanced chip supplies to seven Southeast Asian firms and confirmed a probe into a chip network linked to Jensen Huang's partner, Alice Huang, implicating the Prince Group. South Korea summoned Nvidia, AMD, and Intel to address HBM shortages that threaten small fabless firms, while China-linked hackers continue targeting Japan and Taiwan. Meanwhile, Samsung failed to secure additional memory supply talks with Elon Musk, and Micron shares corrected sharply amid storage chip demand concerns.",
     "money": "Microsoft secured a new AI chip supply deal for Azure growth, while SK Hynix pledged $1 billion to support AI supply; however, Tesla's influence on Samsung's memory production has waned following the failed negotiation.",
     "watch": "The outcome of the US probe into the Prince Group network will determine if Nvidia's dominance fractures, and upcoming ASEAN trade security discussions ahead of Donald Trump's visit could disrupt global logistics structures.",
@@ -58,10 +58,10 @@
   {
     "id": "freightlinesshipping",
     "heat": 3,
-    "state": "Trans-Pacific and Asia-US East Coast rates remain above year-earlier levels, with the latter exceeding $10,000 per container despite a recent weekly decline. Congestion has idled 3.6 million TEUs globally, driving a 138% rate jump, while UNCTAD forecasts zero growth in 2026 due to simultaneous chokepoint disruptions. Meanwhile, the Gujarat High Court ordered IGST refunds with interest for ocean freight non-litigants, and Great China Metal Ind reported Q3 profit surges of 49%.",
-    "money": "Great China Metal Ind is winning with first-three-quarter profits up 49% and EPS at NT$1.43, while Ta Chen Stainless Pipe saw its gross margin eroded by 8 percentage points from soaring freight costs. Maersk faces operational strain from a $5 million ransomware demand, whereas Great Eastern Shipping trades below VWAP despite broker upgrades on weaker earnings.",
-    "watch": "Monitor if the Gujarat High Court's IGST refund ruling creates a broader compliance cost precedent and whether UNCTAD's zero-growth forecast is validated by expanding Red Sea overcapacity. Confirm if Maersk and Ocean Network Express' new North-South alliance alters trade strategy amid fleet capacity reshaping.",
-    "briefedAt": "2026-11-27T19:52:38.281Z"
+    "state": "Trans-Pacific and Asia-US East Coast rates remain above year-earlier levels, with the latter exceeding $10,000 per container despite a recent weekly decline. Congestion has idled 3.6 million TEUs globally, driving a 138% rate jump, while UNCTAD forecasts zero growth in 2026 due to simultaneous chokepoint disruptions. The Supreme Court upheld the Union of India's GST taxation on ocean freight, clarifying that tax notifications do not constitute double taxation, whereas the Gujarat High Court previously ordered IGST refunds with interest for non-litigants. Meanwhile, a shipwreck off Cuba is being attributed to bad weather or potential drone attacks, and a Dutch company launched a new monthly service between Sagunto and Cuba.",
+    "money": "Great China Metal Ind is winning with first-three-quarter profits surging 49% and EPS at NT$1.43, while Ta Chen Stainless Pipe saw its gross margin eroded by 8 percentage points from soaring freight costs. Maersk faces operational strain from a $5 million ransomware demand, whereas Great Eastern Shipping trades below VWAP despite broker upgrades on weaker earnings.",
+    "watch": "Monitor if the Supreme Court's GST ruling creates a broader compliance cost precedent and whether UNCTAD's zero-growth forecast is validated by expanding Red Sea overcapacity. Confirm if Maersk and Ocean Network Express' new North-South alliance alters trade strategy amid fleet capacity reshaping.",
+    "briefedAt": "2026-11-29T19:03:25.032Z"
   },
   {
     "id": "regionalsupplychains",
@@ -74,9 +74,9 @@
   {
     "id": "retailstrategypricing",
     "heat": 3,
-    "state": "Truckload demand has retreated to the 13th percentile while intermodal rates remain elevated at the 65th percentile, creating a split-cost environment. FedEx and UPS are deploying another 5.9% average price increase, and USPS seeks approval for a 5.9% hike plus an 11% permanent fuel surcharge following a $6.5 billion loss. Lowe's Q3 earnings show margin compression despite tariff refunds, while Dillard's recorded only 1% sales growth on weak comps.",
+    "state": "Truckload demand has retreated to the 13th percentile while intermodal rates remain elevated at the 65th percentile. FedEx and UPS are deploying another 5.9% average price increase, and USPS seeks approval for a 11% permanent fuel surcharge following a $6.5 billion loss. Lowe's Q3 earnings show margin compression despite tariff refunds, while Dillard's recorded only 1% sales growth on weak comps.",
     "money": "Lowe's is currently winning by leveraging Pro-Gro digital gains to capture market share and beat expectations, whereas Dillard's relies on thin growth and CLMT faces margin compression from supply constraints.",
     "watch": "Monitor the outcome of Brazil's proposed tariffs regarding China versus India market share and whether plug-in solar adoption challenges AGL Energy's retail strategy.",
-    "briefedAt": "2026-11-25T20:29:34.530Z"
+    "briefedAt": "2026-11-29T19:01:56.907Z"
   }
 ]

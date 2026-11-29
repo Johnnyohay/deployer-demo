@@ -813,6 +813,17 @@
     "ref": "u-20261128-colombo-port-s-east-container-terminal-to-begin-op"
   },
   {
+    "id": "c-20261201-colombo-port-terminal-expansion",
+    "d": "2026-12-01",
+    "approx": true,
+    "title": "Colombo Port Terminal Expansion",
+    "why": "The East Container Terminal is set to begin operations with 10 lanes, aiming to alleviate regional congestion.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "ref": "u-20261128-colombo-port-s-east-container-terminal-to-begin-op"
+  },
+  {
     "id": "c-20261209-china-extends-suspension-of-24-tariff-on-us-import",
     "d": "2026-12-09",
     "approx": false,
@@ -881,6 +892,17 @@
     "ref": "u-20261127-great-china-metal-ind-fy2026-q3-earnings-call-firs"
   },
   {
+    "id": "c-20261215-us-section-301-report-release",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "US Section 301 Report Release",
+    "why": "The USTR's report on trade and geopolitics is expected to be released, potentially reshaping future tariff policies.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261129-ustr-s-sec-301-report-isn-t-about-trade-it-s-geopo"
+  },
+  {
     "id": "c-20261220-brazil-aircraft-tariff-decision",
     "d": "2026-12-20",
     "approx": true,
@@ -901,6 +923,17 @@
       "retailstrategypricing"
     ],
     "ref": "u-20261127-endy-expands-canadian-store-network-as-small-forma"
+  },
+  {
+    "id": "c-20261230-ghana-logistics-hub-completion",
+    "d": "2026-12-30",
+    "approx": true,
+    "title": "Ghana Logistics Hub Completion",
+    "why": "The Ghana logistics hub plan targets port congestion and shipping charges, with completion expected by year-end.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261129-ghana-logistics-hub-plan-targets-port-congestion-s"
   },
   {
     "id": "c-20261231-completion-of-usagm-acquisition-support-contract-b",
@@ -982,6 +1015,17 @@
     "ref": "u-20261108-after-midterm-defeat-democrats-take-aim-at-tariffs"
   },
   {
+    "id": "c-20270110-washington-beijing-trade-truce-deadline",
+    "d": "2027-01-10",
+    "approx": true,
+    "title": "Washington-Beijing Trade Truce Deadline",
+    "why": "A new US tariff proposal threatens to end the fragile trade truce before this critical date.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261128-new-us-tariff-proposal-puts-the-fragile-washington"
+  },
+  {
     "id": "c-20270115-canadian-goods-tariff-escalation",
     "d": "2027-01-15",
     "approx": true,
@@ -991,6 +1035,17 @@
       "tradepolicytariffs"
     ],
     "ref": "u-20261125-trump-slaps-additional-50-tariff-on-certain-canadi"
+  },
+  {
+    "id": "c-20270115-south-korea-chip-boom-tariff-trap-resolution",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "South Korea Chip Boom Tariff Trap Resolution",
+    "why": "With a US$350b pledge looming, the resolution of South Korea's chip boom facing tariffs is expected by mid-January.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261127-why-south-korea-s-chip-boom-is-now-a-us-tariff-tra"
   },
   {
     "id": "c-20270131-six-month-operating-contract-for-chittagong-contai",

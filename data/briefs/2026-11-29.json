@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-29",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "24 new stories since the last brief. The busiest areas: trade policy & tariffs and strategic partnerships & m&a.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Port of Oakland opens Northern California’s first heavy-duty electric truck charging depot",
+      "what": "Port of Oakland opens Northern California’s first heavy-duty electric truck charging depot",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261129-port-of-oakland-opens-northern-california-s-first-"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Ghana logistics hub plan targets port congestion, shipping charges",
+      "what": "Ghana logistics hub plan targets port congestion, shipping charges",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261129-ghana-logistics-hub-plan-targets-port-congestion-s"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "Supreme Court Upholds Union of India in GST Taxation Case — Clarifies Tax Liability on Ocean Freight. The court affirmed the validity of tax notifications under the IGST Act, ruling that the tax on ocean freight does not constitute double taxation.",
+      "what": "Supreme Court Upholds Union of India in GST Taxation Case — Clarifies Tax Liability on Ocean Freight. The court affirmed the validity of tax notifications under the IGST Act, ruling that the tax on ocean freight does not constitute double taxation.",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261126-supreme-court-upholds-union-of-india-in-gst-taxati"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "USTR’s Sec 301 report isn’t about trade, it’s geopolitics",
+      "what": "USTR’s Sec 301 report isn’t about trade, it’s geopolitics",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261129-ustr-s-sec-301-report-isn-t-about-trade-it-s-geopo"
+    },
+    {
+      "tag": "Strategic Partnerships & M&A",
+      "h": "NCCU Strengthens Global Academic Dialogue on Higher Education Research Collaboration and Talent Mobility amid Geopolitical Shifts - National Chengchi University",
+      "what": "NCCU Strengthens Global Academic Dialogue on Higher Education Research Collaboration and Talent Mobility amid Geopolitical Shifts - National Chengchi University",
+      "you": "Major deals often signal shifts in supply capability or new market access.",
+      "ref": "u-20261127-nccu-strengthens-global-academic-dialogue-on-highe"
+    }
+  ],
+  "watch": {
+    "h": "ASEAN Leaders Discuss Trade Security Ahead of Trump Visit",
+    "why": "Around November 29. ASEAN leaders are meeting in Manila to discuss trade security and the energy crisis before Donald Trump visits the region."
+  },
+  "idea": {
+    "h": "commoditymarkets",
+    "why": "Monitor sugar and aircraft import duties as early indicators of broader trade policy shifts that could disrupt raw material costs for fashion and automotive retailers. Specific tariff proposals on Brazilian sugar and Embraer aircraft suggest a targeted approach to commodities, which often precedes wider sectoral protectionism."
+  },
+  "auto": true
+}
