@@ -2,18 +2,18 @@
   {
     "id": "tradepolicytariffs",
     "heat": 4,
-    "state": "US Republicans are wavering on their tariff stance while Congress attempts to reclaim authority from the administration, creating uncertainty before a January 10 deadline. Meanwhile, Canada secured funding relief that outperformed veto threats in negotiations, and Thailand's Anutin sent a handwritten appeal for exemptions despite ongoing trade friction with India.",
-    "money": "Ford and GM are among Michigan companies positioned to receive tariff refunds, while CT Corporation has been confirmed as one of the firms diverting these funds into executive bonuses rather than operational relief or consumer reimbursement.",
-    "watch": "The administration is proposing double-digit tariff hikes against China which could trigger global retaliation before the January 10 deadline, and investors will monitor whether India-US trade talks conclude early or if Section 301 revival faces internal Republican opposition.",
-    "briefedAt": "2026-11-29T19:00:51.690Z"
+    "state": "US Republicans are reconsidering their tariff stance following a loss of congressional control in Ohio, while the administration proposes wide-ranging Section 301 tariffs on Chinese manufacturing and new levies on Brazilian aircraft and sugar. Asian markets are negotiating deals to avoid US tariffs despite ongoing friction with India, and Taiwan firms are diversifying production due to uncertainty.",
+    "money": "Canada secured funding relief that proved more effective than veto threats in trade negotiations, while US farmers face rising costs from the renewed tariff war. Conversely, specific exemptions were granted for recycled-content egg cartons and Irish whiskey, but China faces proposed double-digit hikes that could trigger global retaliation.",
+    "watch": "The outcome of India-US trade talks before the January 10 deadline and whether Republicans will successfully revive internal opposition to Section 301 proposals.",
+    "briefedAt": "2026-11-30T23:54:39.265Z"
   },
   {
     "id": "logisticsfreightrates",
     "heat": 4,
-    "state": "US West Coast spot rates dropped below $8,000 following a tentative LA-Long Beach labor deal, but global congestion persists with Japanese ports leaving boxships stranded and the Suez Canal return triggering European port backups. Maersk warns of UK logistics bottlenecks while US-Canada demurrage and detention tariffs revised effective January 1, 2027, will increase costs starting next month. The Bombay High Court ruled that shipping lines must release imported goods after receiving a demurrage waiver certificate.",
+    "state": "US West Coast spot rates have dropped below $8,000 following a tentative LA-Long Beach labor deal, yet global congestion remains severe with Japanese ports leaving boxships stranded and the Suez Canal return causing European port backups. Maersk warns of UK logistics bottlenecks while US-Canada demurrage and detention tariffs revised effective January 1, 2027, will increase costs starting next month. The Bombay High Court ruled that shipping lines must release imported goods after receiving a demurrage waiver certificate.",
     "money": "Carriers ZIM and BW LPG are winning by capitalizing on freight rate rallies that drove record Q3 profits for BW LPG and revenue rebounds for ZIM, despite facing continued pressure from surging demand, compliance costs, fuel expenses, and capacity squeezes in air cargo.",
-    "watch": "The return of container shipping to the Suez Canal continues to exacerbate European port congestion and impact Asia-UK shipments while Yemen's Houthis have reached a strategic island at the mouth of a vital shipping lane. UNCTAD warns that port congestion is shifting the cost of institutional inefficiencies onto importers globally.",
-    "briefedAt": "2026-11-28T18:40:10.515Z"
+    "watch": "UNCTAD warns that port congestion is shifting the cost of institutional inefficiencies onto importers globally while truck drivers bear the brunt of worsening Durban port congestion. The return of container shipping to the Suez Canal continues to exacerbate European port congestion and impact Asia-UK shipments.",
+    "briefedAt": "2026-11-30T23:57:59.440Z"
   },
   {
     "id": "retailinventorystockouts",
@@ -34,34 +34,34 @@
   {
     "id": "commoditymarkets",
     "heat": 5,
-    "state": "U.S. natural gas inventories ended the injection season at -24 Bcf, remaining above normal levels despite mild weather and record LNG export demand that kept futures volatile. Europe faces a cold snap threatening inventory drawdowns while the EU rules out returning to Russian gas as an LNG import ban approaches, yet Azerbaijan's exports rose in the first ten months of 2026. Extreme weather has exposed weak points in global oil and natural gas shipping networks according to the IEA, causing market tightening amid Gulf supply disruptions.",
-    "money": "Equinor leads long-term security with an 18-year contract for German VNG, while TotalEnergies expands U.S. production and PAE/CSN secure operations supplying Rio de Janeiro. Copper prices have roared back from a bear market as Nvidia's policy shift revived AI trade demand, though price instability is currently squeezing copper scrap supply.",
-    "watch": "Monitor whether extreme weather disruptions to international shipping override current supply fundamentals that keep Brent oil near $89.15, and track the impact of new tariffs on European wheat futures which are slipping amidst renewed Black Sea tensions.",
-    "briefedAt": "2026-11-28T18:42:23.757Z"
+    "state": "U.S. natural gas inventories dropped -24 Bcf, yet prices remain volatile due to record LNG exports and mild weather suppressing demand, while European markets face mixed signals from Middle East tensions and a potential end to Russian gas imports. Meanwhile, copper prices are facing their largest monthly loss in 15 years as price instability reduces the willingness of suppliers to sell scrap, and extreme weather has been identified by the IEA as exposing critical weak points in global oil and gas shipping networks.",
+    "money": "Equinor is securing long-term security with an 18-year contract for German VNG, while TotalEnergies expands U.S. production capacity; however, record Canadian natural gas supply keeps winter price outlooks bearish despite rising export volumes accounting for one-fifth of winter demand.",
+    "watch": "Monitor whether the bipartisan permitting bill drives up export capacity to offset Gulf supply disruptions and track if new tariffs on European wheat futures exacerbate existing Black Sea supply concerns.",
+    "briefedAt": "2026-11-30T23:55:43.472Z"
   },
   {
     "id": "strategicpartnershipsma",
     "heat": 3,
-    "state": "The UP-Norfolk Southern rail merger faces active opposition from farmers, labor unions, and state attorneys general including those in Arkansas, Oregon, Nebraska, North Carolina, California, and Georgia. While the Georgia Ports Authority has backed the deal to boost connectivity, chemical distributors and small shippers warn it risks soaring costs, and the FTC-led lawsuit now includes 13 states targeting rising pet care prices. UPS is finalizing its $350 million acquisition of Smartways Logistics to expand Asia Pacific healthcare operations, while Lufthansa Cargo plans a similar deal with Fiege Air Cargo in Frankfurt.",
+    "state": "The Union Pacific-Norfolk Southern rail merger faces active opposition from farmers, labor unions, and state attorneys general including those in Arkansas, Oregon, Nebraska, North Carolina, California, and Georgia. While the Georgia Ports Authority has backed the deal to boost connectivity, chemical distributors and small shippers warn it risks soaring costs, and the FTC-led lawsuit now includes 13 states targeting rising pet care prices. UPS is finalizing its $350 million acquisition of Smartways Logistics to expand Asia Pacific healthcare operations, while Lufthansa Cargo plans a similar deal with Fiege Air Cargo in Frankfurt.",
     "money": "UPS is winning by securing the $350M Smartways acquisition and expanding regional healthcare logistics capabilities, whereas Union Pacific remains under pressure from multiple stakeholders skeptical of its cost-saving claims. WTI secured continued USAGM contract support, while Radiant Logistics raised its acquisition accordion to $100M; conversely, the UP-NS merger risks soaring costs for small shippers if regulators intervene.",
     "watch": "Regulators may expand their challenge from veterinary and rail sectors to other large-scale mergers if they confirm price suppression risks, with the outcome of the UP-NS merger determining whether rail meat exports proceed without opposition. The next critical movement will be whether state attorneys general successfully block further consolidation in logistics or supply chains.",
-    "briefedAt": "2026-11-28T18:43:15.569Z"
+    "briefedAt": "2026-11-30T23:59:18.558Z"
   },
   {
     "id": "portactivityinfrastructu",
     "heat": 5,
-    "state": "Suez Canal reopening has triggered European port congestion and stranded boxships in Japan, while Durban's crisis forces Transnet to prioritize medicine over cargo. Infrastructure expansion is accelerating globally with Colombo's East Terminal opening by December, Cádiz completing a tunnel link, and Kamarajar Port approved for a ₹4,288 crore second terminal.",
-    "money": "MSC benefits from congestion exceeding 1,000 TEU throughput, whereas Maersk warns inefficiency costs are shifting onto importers. Durban's operational costs are rising as truck drivers bear the brunt of delays, while Gothenburg and Kamarajar secure capital for electrification and expansion.",
-    "watch": "Monitor Colombo's December terminal launch and Transnet's recovery plan to see if they alleviate Suez-induced congestion before cascading into solar equipment delays.",
-    "briefedAt": "2026-11-28T18:40:51.719Z"
+    "state": "Suez Canal reopening has triggered European port congestion and stranded boxships in Japan, while Durban's crisis forces Transnet to prioritize medicine over cargo. Infrastructure expansion is accelerating globally with Colombo's East Terminal opening by December, Cádiz completing a tunnel link, and Kamarajar Port approved for a ₹4,288 crore second terminal. MSC benefits from congestion exceeding 1,000 TEU throughput, whereas Maersk warns inefficiency costs are shifting onto importers.",
+    "money": "MSC is winning operational efficiency by leveraging the current congestion to exceed 1,000 TEU throughput, while Maersk faces rising inefficiency costs that are being passed to importers. Durban's operational costs continue to rise as truck drivers bear the brunt of delays, but Gothenburg and Kamarajar secure capital for electrification and expansion.",
+    "watch": "Monitor Colombo's December terminal launch and Transnet's recovery plan to see if they alleviate Suez-induced congestion before cascading into solar equipment delays. Track whether Nekundi's dismissal of Walvis Bay congestion claims holds up against UNCTAD's broader warnings on port congestion.",
+    "briefedAt": "2026-11-30T23:56:49.177Z"
   },
   {
     "id": "freightlinesshipping",
     "heat": 3,
-    "state": "Trans-Pacific and Asia-US East Coast rates remain above year-earlier levels, with the latter exceeding $10,000 per container despite a recent weekly decline. Congestion has idled 3.6 million TEUs globally, driving a 138% rate jump, while UNCTAD forecasts zero growth in 2026 due to simultaneous chokepoint disruptions. The Supreme Court upheld the Union of India's GST taxation on ocean freight, clarifying that tax notifications do not constitute double taxation, whereas the Gujarat High Court previously ordered IGST refunds with interest for non-litigants. Meanwhile, a shipwreck off Cuba is being attributed to bad weather or potential drone attacks, and a Dutch company launched a new monthly service between Sagunto and Cuba.",
+    "state": "Trans-Pacific and Asia-US East Coast rates remain above year-earlier levels, with the latter exceeding $10,000 per container despite a recent weekly decline. Congestion has idled 3.6 million TEUs globally, driving a 138% rate jump, while UNCTAD forecasts zero growth in 2026 due to simultaneous chokepoint disruptions. The Supreme Court upheld the Union of India's GST taxation on ocean freight, clarifying that tax notifications do not constitute double taxation. Meanwhile, a shipwreck off Cuba is being attributed to bad weather or potential drone attacks, and a Dutch company launched a new monthly service between Sagunto and Cuba.",
     "money": "Great China Metal Ind is winning with first-three-quarter profits surging 49% and EPS at NT$1.43, while Ta Chen Stainless Pipe saw its gross margin eroded by 8 percentage points from soaring freight costs. Maersk faces operational strain from a $5 million ransomware demand, whereas Great Eastern Shipping trades below VWAP despite broker upgrades on weaker earnings.",
     "watch": "Monitor if the Supreme Court's GST ruling creates a broader compliance cost precedent and whether UNCTAD's zero-growth forecast is validated by expanding Red Sea overcapacity. Confirm if Maersk and Ocean Network Express' new North-South alliance alters trade strategy amid fleet capacity reshaping.",
-    "briefedAt": "2026-11-29T19:03:25.032Z"
+    "briefedAt": "2026-12-01T00:00:41.273Z"
   },
   {
     "id": "regionalsupplychains",
@@ -73,7 +73,7 @@
   },
   {
     "id": "retailstrategypricing",
-    "heat": 3,
+    "heat": 4,
     "state": "Truckload demand has retreated to the 13th percentile while intermodal rates remain elevated at the 65th percentile. FedEx and UPS are deploying another 5.9% average price increase, and USPS seeks approval for a 11% permanent fuel surcharge following a $6.5 billion loss. Lowe's Q3 earnings show margin compression despite tariff refunds, while Dillard's recorded only 1% sales growth on weak comps.",
     "money": "Lowe's is currently winning by leveraging Pro-Gro digital gains to capture market share and beat expectations, whereas Dillard's relies on thin growth and CLMT faces margin compression from supply constraints.",
     "watch": "Monitor the outcome of Brazil's proposed tariffs regarding China versus India market share and whether plug-in solar adoption challenges AGL Energy's retail strategy.",

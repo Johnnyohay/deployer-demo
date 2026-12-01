@@ -204,7 +204,7 @@
     ],
     "about": "Political party in the U.S. context (as referenced in trade war discussions) influencing trade policy and tariff debates.",
     "aliases": [],
-    "latest": "2026-11-28: Trump's Section 301 Tariff Revival Hits a Wall in His Own Party as Republican Lawmakers Waver and Congress Moves to Reclaim Tariff Authority",
+    "latest": "2026-11-30: Ohio voters said 'no' to Trump's tariff war — and it cost his allies control of Congress",
     "addedAt": "2026-11-05T16:33:20.336Z"
   },
   {
@@ -244,7 +244,7 @@
     ],
     "about": "Indian shipping firm focusing on gas carriers, with recent dividend declarations and profit jumps.",
     "aliases": [],
-    "latest": "2026-11-23: The Great Eastern Shipping Company updates address of its Registrar and Transfer Agent's Corporate Office",
+    "latest": "2026-11-30: The Great Eastern Shipping Company takes delivery of Kamsarmax dry bulk carrier \"Jag Apurva\"",
     "addedAt": "2026-11-07T16:59:35.572Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-11-27: Natural Gas Supply Association Lobbies As Gas Reviews Change",
+    "latest": "2026-11-30: How the bipartisan permitting bill could drive up natural gas exports",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -475,7 +475,7 @@
     ],
     "about": "A financial instrument tracking the price of natural gas, reflecting supply-demand dynamics and influencing energy-related retail costs and logistics pricing.",
     "aliases": [],
-    "latest": "2026-11-26: US Natural Gas Futures Remain Volatile as Mild Weather Offsets Record LNG Export Demand",
+    "latest": "2026-11-30: Weak Weather, Strong Supply Sink Natural Gas Futures",
     "addedAt": "2026-11-20T19:15:36.933Z"
   },
   {
@@ -517,7 +517,7 @@
     ],
     "about": "A major US port recently opening the first heavy-duty electric truck charging depot to support green logistics.",
     "aliases": [],
-    "latest": "2026-11-29: Port of Oakland opens Northern California’s first heavy-duty electric truck charging depot",
+    "latest": "2026-11-30: Port of Walvis Bay operating below container terminal capacity",
     "addedAt": "2026-11-24T21:17:18.478Z"
   },
   {
@@ -545,7 +545,7 @@
     ],
     "about": "Major US freight railroad facing a proposed merger with Norfolk Southern that could impact shipping costs and supply chain stability for small shippers.",
     "aliases": [],
-    "latest": "2026-11-24: Rail Merger Risks Soaring Costs for Small Shippers",
+    "latest": "2026-11-30: Georgia Ports Authority backs Union Pacific-Norfolk Southern merger",
     "addedAt": "2026-11-25T20:38:58.307Z"
   },
   {
@@ -559,7 +559,7 @@
     ],
     "about": "Indian port company securing approval for a new container terminal, indicating infrastructure expansion and increased cargo handling capacity.",
     "aliases": [],
-    "latest": "2026-11-27: Kamarajar Port to add 2m TEU with new PPP container terminal",
+    "latest": "2026-11-30: Cabinet approves INR 4,288 crore second container terminal at Kamarajar Port",
     "addedAt": "2026-11-25T20:38:58.307Z"
   },
   {
@@ -604,5 +604,31 @@
     "aliases": [],
     "latest": "2026-11-28: Ford, GM among Michigan companies in line for tariff refunds",
     "addedAt": "2026-11-29T19:07:14.274Z"
+  },
+  {
+    "id": "ustr",
+    "name": "USTR",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "about": "United States Trade Representative, the executive agency responsible for negotiating international trade agreements and implementing US trade policy.",
+    "aliases": [],
+    "latest": "2026-11-30: Tariff-ied! – USTR Proposes Wide‑Ranging Section 301 Manufacturing Overcapacity Tariffs",
+    "addedAt": "2026-12-01T00:05:51.186Z"
+  },
+  {
+    "id": "port-of-walvis-bay",
+    "name": "Port of Walvis Bay",
+    "kind": "port",
+    "type": "Port",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "about": "A major port in Namibia facing capacity constraints and operating below terminal limits.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-01T00:05:51.186Z"
   }
 ]

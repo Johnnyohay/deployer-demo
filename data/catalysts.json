@@ -1004,6 +1004,17 @@
     "ref": "u-20261120-canada-seeks-u-s-tariff-deal-before-january-auto-d"
   },
   {
+    "id": "c-20270101-us-tariff-exemption-for-irish-whiskey",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "US tariff exemption for Irish whiskey",
+    "why": "Progress made towards an exemption suggests potential relief from trade barriers.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261130-minister-says-progress-made-towards-a-us-tariff-ex"
+  },
+  {
     "id": "c-20270103-potential-us-tariff-escalation-targeting-canada",
     "d": "2027-01-03",
     "approx": true,
@@ -1071,6 +1082,18 @@
     "ref": "u-20261125-r-calf-usa-seeks-four-year-tariff-on-imported-lamb"
   },
   {
+    "id": "c-20270201-bipartisan-permitting-bill-impact-on-natural-gas-e",
+    "d": "2027-02-01",
+    "approx": true,
+    "title": "Bipartisan permitting bill impact on natural gas exports",
+    "why": "The bill could drive up natural gas exports, affecting regional supply chains.",
+    "sectors": [
+      "commoditymarkets",
+      "regionalsupplychains"
+    ],
+    "ref": "u-20261130-how-the-bipartisan-permitting-bill-could-drive-up-"
+  },
+  {
     "id": "c-20270214-eu-import-tariff-proposal",
     "d": "2027-02-14",
     "approx": true,
@@ -1080,6 +1103,128 @@
       "tradepolicytariffs"
     ],
     "ref": "u-20261125-us-proposes-new-15-tariff-on-imports-from-the-eu"
+  },
+  {
+    "id": "c-20270331-supply-chain-costs-projected-to-rise-6-7-in-q2-202",
+    "d": "2027-03-31",
+    "approx": false,
+    "title": "Supply chain costs projected to rise 6.7% in Q2 2027",
+    "why": "Resilience strategies are expected to drive growth despite anticipated cost increases.",
+    "sectors": [
+      "logisticsfreightrates",
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261130-navigating-uncertainty-how-to-improve-supply-chain"
+  },
+  {
+    "id": "c-20270415-ocean-freight-risk-outlook-review",
+    "d": "2027-04-15",
+    "approx": true,
+    "title": "Ocean freight risk outlook review",
+    "why": "Critical insights on the primary metric impacting supply chain resilience are expected.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261130-ocean-freight-the-one-metric-impacting-your-supply"
+  },
+  {
+    "id": "c-20270415-section-301-manufacturing-overcapacity-tariffs-pro",
+    "d": "2027-04-15",
+    "approx": true,
+    "title": "Section 301 Manufacturing Overcapacity Tariffs proposal",
+    "why": "The USTR proposes wide-ranging tariffs that could impact manufacturing sectors globally.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261130-tariff-ied-ustr-proposes-wide-ranging-section-301-"
+  },
+  {
+    "id": "c-20270415-container-terminal-tunnel-completion-at-port-of-c-",
+    "d": "2027-04-15",
+    "approx": true,
+    "title": "Container terminal tunnel completion at Port of Cádiz",
+    "why": "Infrastructure breakthrough aims to improve port efficiency and capacity.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "ref": "u-20261130-port-of-c-diz-breaks-through-on-container-terminal"
+  },
+  {
+    "id": "c-20270415-second-container-terminal-approval-at-kamarajar-po",
+    "d": "2027-04-15",
+    "approx": true,
+    "title": "Second container terminal approval at Kamarajar Port",
+    "why": "Government approval supports infrastructure expansion for regional logistics.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "ref": "u-20261130-cabinet-approves-inr-4-288-crore-second-container-"
+  },
+  {
+    "id": "c-20270415-cooperation-discussion-between-azcon-and-mediterra",
+    "d": "2027-04-15",
+    "approx": true,
+    "title": "Cooperation discussion between AZCON and Mediterranean Shipping Company",
+    "why": "Strategic partnership discussions may impact shipping routes and logistics networks.",
+    "sectors": [
+      "strategicpartnershipsma"
+    ],
+    "ref": "u-20261130-azcon-holding-mediterranean-shipping-company-discu"
+  },
+  {
+    "id": "c-20270415-delivery-of-kamsarmax-dry-bulk-carrier-jag-apurva",
+    "d": "2027-04-15",
+    "approx": true,
+    "title": "Delivery of Kamsarmax dry bulk carrier 'Jag Apurva'",
+    "why": "New vessel delivery expands capacity in the global dry bulk shipping sector.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "ref": "u-20261130-the-great-eastern-shipping-company-takes-delivery-"
+  },
+  {
+    "id": "c-20270415-logistics-challenges-from-manufacturing-reshoring",
+    "d": "2027-04-15",
+    "approx": true,
+    "title": "Logistics challenges from manufacturing reshoring",
+    "why": "Strategic importance of industrial equipment storage creates new supply chain complexities.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "ref": "u-20261130-manufacturing-reshoring-creates-new-logistics-chal"
+  },
+  {
+    "id": "c-20270415-dhb-revenue-decline-due-to-shipment-disruption",
+    "d": "2027-04-15",
+    "approx": true,
+    "title": "DHB revenue decline due to shipment disruption",
+    "why": "Margin compression and EBITDA loss highlight ongoing supply chain fragility.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261130-dhb-revenue-fell-52-as-shipment-disruption-drove-m"
+  },
+  {
+    "id": "c-20270415-luxury-retail-strategy-focus-for-cettire",
+    "d": "2027-04-15",
+    "approx": true,
+    "title": "Luxury retail strategy focus for Cettire",
+    "why": "Strategic shifts in luxury retail come into focus with double-digit growth.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "ref": "u-20261130-cettire-asx-ctt-climbs-double-digits-as-luxury-ret"
+  },
+  {
+    "id": "c-20270415-signet-jewelers-retail-strategy-reshaping",
+    "d": "2027-04-15",
+    "approx": true,
+    "title": "Signet Jewelers retail strategy reshaping",
+    "why": "Corporate restructuring aims to optimize retail performance and market positioning.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "ref": "u-20261130-how-signet-jewelers-nyse-sig-is-reshaping-its-reta"
   },
   {
     "id": "c-20270430-end-of-eight-year-natural-gas-supply-agreement-bet",
@@ -1102,6 +1247,17 @@
       "commoditymarkets"
     ],
     "ref": "u-20261121-usd-ai-chip-supply-unlock-releases-at-least-147-12"
+  },
+  {
+    "id": "c-20270501-walvis-bay-port-capacity-challenges",
+    "d": "2027-05-01",
+    "approx": true,
+    "title": "Walvis Bay port capacity challenges",
+    "why": "Operating below terminal capacity highlights ongoing infrastructure bottlenecks.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "ref": "u-20261130-port-of-walvis-bay-operating-below-container-termi"
   },
   {
     "id": "c-20270515-maputo-port-expansion-investment-completion",

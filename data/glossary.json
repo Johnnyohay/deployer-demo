@@ -92,7 +92,8 @@
     "topic": "main",
     "short": "A massive state-owned shipping giant whose vessels dominate global trade routes and set freight rates for everyone.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-09"
+    "at": "2026-11-09",
+    "long": "China State Shipping Corporation (CSSC) is a massive state-owned entity that operates some of the world's largest container ships, effectively setting global freight rates due to its sheer scale and control over critical trade lanes. Unlike typical market players, CSSC can mobilize fleets instantly in response to geopolitical shifts or demand spikes, often bypassing standard supply chain signals. For a retail strategy lead, monitoring CSSC's vessel movements and rate announcements is crucial because their decisions ripple through the entire global logistics network. If CSSC reduces capacity to drive up rates, retailers face immediate cost increases that competitors might not anticipate until they see their own shipping costs rise. Anticipating these moves allows for proactive inventory positioning and pricing adjustments before market-wide disruptions occur."
   },
   {
     "term": "GESHIP",
@@ -100,7 +101,8 @@
     "topic": "main",
     "short": "A private equity-backed shipping firm known for aggressive fleet expansion and high operational costs.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-09"
+    "at": "2026-11-09",
+    "long": "Global Energy Shipping Holdings (GESHIP) is a private equity-backed firm notorious for aggressive fleet expansion, which often leads to high operational costs and volatile capacity availability. Unlike state giants, GESHIP's strategy relies on rapid capital deployment to capture market share, but this creates fragility when fuel prices or interest rates shift. Retailers must watch GESHIP's public capex plans closely; a sudden announcement of massive new vessel orders signals an impending glut that will depress freight rates in the future, while a halt in expansion suggests tight capacity and rising costs. Understanding GESHIP's financial leverage helps predict short-term rate fluctuations better than traditional carriers, enabling retailers to hedge against unexpected supply chain bottlenecks caused by their own over-expansion cycles."
   },
   {
     "term": "ADNOC",
@@ -108,7 +110,8 @@
     "topic": "main",
     "short": "A major energy producer whose supply agreements dictate fuel availability and prices for international markets.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-09"
+    "at": "2026-11-09",
+    "long": "Abu Dhabi National Oil Company (ADNOC) is a major energy producer whose strategic fuel agreements dictate availability and pricing for international maritime markets. As the primary supplier of heavy fuel oil to many global vessels, ADNOC's decisions on export quotas directly impact shipping costs and vessel operational efficiency worldwide. Retailers relying on imported goods must track ADNOC's policy shifts regarding fuel exports; if they restrict supply to stabilize domestic prices, global freight rates may spike as ships switch to more expensive alternatives or face delays. Anticipating these energy-policy driven logistics changes allows retailers to forecast fuel cost surcharges and adjust their supply chain resilience strategies before competitors react to the price volatility."
   },
   {
     "term": "SK",
@@ -273,5 +276,53 @@
     "short": "The International Longshoremen's Association is a powerful labor union representing port workers, whose strikes can halt cargo movement and disrupt global trade.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
     "at": "2026-11-23"
+  },
+  {
+    "term": "PPP",
+    "aliases": [],
+    "topic": "main",
+    "short": "A collaboration where the government and private sector share risks and rewards to build infrastructure like ports or factories.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-11-30"
+  },
+  {
+    "term": "PUC",
+    "aliases": [],
+    "topic": "main",
+    "short": "A government agency that regulates utility prices, reliability standards, and contract disputes for companies like gas providers.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-11-30"
+  },
+  {
+    "term": "UNCITAD",
+    "aliases": [],
+    "topic": "main",
+    "short": "A UN body that tracks global trade data, warns of port congestion, and analyzes how geopolitical shifts affect supply chains.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-11-30"
+  },
+  {
+    "term": "Demurrage",
+    "aliases": [],
+    "topic": "main",
+    "short": "A fee charged by ports when shipping containers stay too long, which can disrupt cash flow and inventory planning.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-11-30"
+  },
+  {
+    "term": "DBFOT",
+    "aliases": [],
+    "topic": "main",
+    "short": "A specific PPP model where a private firm builds and runs infrastructure for decades before handing it back to the government.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-11-30"
+  },
+  {
+    "term": "TEU",
+    "aliases": [],
+    "topic": "main",
+    "short": "The standard measurement for shipping container capacity, used to calculate port throughput and global freight volume.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-11-30"
   }
 ]

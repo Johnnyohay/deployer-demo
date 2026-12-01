@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-30",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "43 new stories since the last brief. The busiest areas: trade policy & tariffs and commodity markets.",
+  "stories": [
+    {
+      "tag": "Commodity Markets",
+      "h": "Weak Weather, Strong Supply Sink Natural Gas Futures",
+      "what": "Weak Weather, Strong Supply Sink Natural Gas Futures",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261130-weak-weather-strong-supply-sink-natural-gas-future"
+    },
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Ohio voters said 'no' to Trump's tariff war — and it cost his allies control of Congress",
+      "what": "Ohio voters said 'no' to Trump's tariff war — and it cost his allies control of Congress",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261130-ohio-voters-said-no-to-trump-s-tariff-war-and-it-c"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Tradlinx refines data sources to improve port congestion tracking",
+      "what": "Tradlinx refines data sources to improve port congestion tracking",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261130-tradlinx-refines-data-sources-to-improve-port-cong"
+    },
+    {
+      "tag": "Strategic Partnerships & M&A",
+      "h": "Georgia Ports Authority backs Union Pacific-Norfolk Southern merger",
+      "what": "Georgia Ports Authority backs Union Pacific-Norfolk Southern merger",
+      "you": "Major deals often signal shifts in supply capability or new market access.",
+      "ref": "u-20261130-georgia-ports-authority-backs-union-pacific-norfol"
+    },
+    {
+      "tag": "Port Activity & Infrastructure",
+      "h": "Cabinet approves INR 4,288 crore second container terminal at Kamarajar Port",
+      "what": "Cabinet approves INR 4,288 crore second container terminal at Kamarajar Port",
+      "you": "Port bottlenecks are the physical manifestation of supply chain friction.",
+      "ref": "u-20261130-cabinet-approves-inr-4-288-crore-second-container-"
+    }
+  ],
+  "watch": {
+    "h": "India-US Trade Deal Completion",
+    "why": "Around November 30. Minister Goyal indicates talks are close to culmination, suggesting a formal agreement is imminent."
+  },
+  "idea": {
+    "h": "tradepolicytariffs",
+    "why": "Monitor the specific tariff exemptions and refund claims filed by major retailers like Target to identify which supply chains are currently protected from new levies. Target recently booked $301 million in refunds, proving that immediate financial relief is available for compliant suppliers, whereas competitors facing unannounced tariffs will see margin compression similar to Lowe's."
+  },
+  "auto": true
+}
