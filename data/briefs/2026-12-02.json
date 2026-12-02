@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "54 new stories since the last brief. The busiest areas: trade policy & tariffs and port activity & infrastructure.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Target sees profits skyrocket thanks in part to $1.3B in tariff refunds",
+      "what": "Target sees profits skyrocket thanks in part to $1.3B in tariff refunds",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261201-target-sees-profits-skyrocket-thanks-in-part-to-1-"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Retailers face Christmas stock delays amid Durban port congestion",
+      "what": "Retailers face Christmas stock delays amid Durban port congestion",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261202-retailers-face-christmas-stock-delays-amid-durban-"
+    },
+    {
+      "tag": "Port Activity & Infrastructure",
+      "h": "India Approves $465 Million Container Terminal at Kamarajar Port",
+      "what": "India Approves $465 Million Container Terminal at Kamarajar Port",
+      "you": "Port bottlenecks are the physical manifestation of supply chain friction.",
+      "ref": "u-20261202-india-approves-465-million-container-terminal-at-k"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "U.S. Natural Gas Supplies Look Ample Ahead of Winter",
+      "what": "U.S. Natural Gas Supplies Look Ample Ahead of Winter",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261202-u-s-natural-gas-supplies-look-ample-ahead-of-winte"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "News Ocean freight shippers brace for bunker price rise next quarter",
+      "what": "News Ocean freight shippers brace for bunker price rise next quarter",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261201-news-ocean-freight-shippers-brace-for-bunker-price"
+    }
+  ],
+  "watch": {
+    "h": "China extends suspension of 24% tariff on US imports",
+    "why": "December 9. The two-month extension delays the imposition of a significant trade barrier, affecting supply chain planning and pricing strategies for US retailers importing from China."
+  },
+  "idea": {
+    "h": "geopoliticalsupplyrisks",
+    "why": "Track the shifting trade agreements between India, China, and Canada to predict which commodity imports (like canola oil or lithium) will face sudden duty increases. While new deals like the $400M Canada-China pact are expanding, specific items still face massive tariffs (e.g., 165% on Scotch), creating unpredictable supply shocks for retailers dependent on these regions."
+  },
+  "auto": true
+}

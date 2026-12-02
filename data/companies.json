@@ -117,7 +117,7 @@
     "aliases": [
       "USA"
     ],
-    "latest": "2026-11-25: R-CALF USA seeks four-year tariff on imported lamb to help rebuild U.S. flocks"
+    "latest": "2026-12-01: R-CALF USA seeks four-year tariff on imported lamb to help rebuild U.S. flocks"
   },
   {
     "id": "world-trade-organization",
@@ -190,7 +190,7 @@
     ],
     "about": "Major Indian port operator reporting significant cargo volume growth and share gains, relevant to logistics infrastructure and freight rates.",
     "aliases": [],
-    "latest": "2026-11-10: Adani Ports in race for Rs 11,733-crore VOC Port container terminal construction deal",
+    "latest": "2026-12-02: Adani Ports Reports 22% Rise in November Cargo Volume to 50 MMT; Shares Rise 0.82%",
     "addedAt": "2026-11-05T16:33:20.336Z"
   },
   {
@@ -204,7 +204,7 @@
     ],
     "about": "Political party in the U.S. context (as referenced in trade war discussions) influencing trade policy and tariff debates.",
     "aliases": [],
-    "latest": "2026-11-30: Ohio voters said 'no' to Trump's tariff war — and it cost his allies control of Congress",
+    "latest": "2026-12-01: CONTE: Republicans Must Reclaim Congress’s Tariff Authority",
     "addedAt": "2026-11-05T16:33:20.336Z"
   },
   {
@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-11-29: Trump Admin Proposes Tariff's Against China",
+    "latest": "2026-12-01: 3 Reshoring Stocks Retail Investors Are Watching as Supply Chains Move Beyond China",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-11-30: How the bipartisan permitting bill could drive up natural gas exports",
+    "latest": "2026-12-02: U.S. Natural Gas Supplies Look Ample Ahead of Winter",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -392,7 +392,7 @@
     ],
     "about": "Generic term for news outlets; excluded as it is not a specific entity like a company, port, or country.",
     "aliases": [],
-    "latest": "2026-11-27: U.S. Freight Update: Port Congestion, Rail Performance, Barge Rates and Diesel Prices - News and Statistics",
+    "latest": "2026-12-01: News Ocean freight shippers brace for bunker price rise next quarter",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -447,7 +447,7 @@
     ],
     "about": "Major US retailer receiving significant tariff refunds that boosted quarterly profits and sales outlook.",
     "aliases": [],
-    "latest": "2026-11-25: US readies tariffs over manufacturing capacity, production concerns",
+    "latest": "2026-12-01: Target sees profits skyrocket thanks in part to $1.3B in tariff refunds",
     "addedAt": "2026-11-19T19:38:50.924Z"
   },
   {
@@ -559,7 +559,7 @@
     ],
     "about": "Indian port company securing approval for a new container terminal, indicating infrastructure expansion and increased cargo handling capacity.",
     "aliases": [],
-    "latest": "2026-11-30: Cabinet approves INR 4,288 crore second container terminal at Kamarajar Port",
+    "latest": "2026-12-02: India Approves $465 Million Container Terminal at Kamarajar Port",
     "addedAt": "2026-11-25T20:38:58.307Z"
   },
   {
@@ -630,5 +630,19 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-01T00:05:51.186Z"
+  },
+  {
+    "id": "bombay-high-court",
+    "name": "Bombay High Court",
+    "kind": "country",
+    "type": "Country",
+    "sectors": [
+      "tradepolicytariffs",
+      "logisticsfreightrates"
+    ],
+    "about": "Indian court ruling on demurrage waivers and statutory certificate overrides in shipping contracts.",
+    "aliases": [],
+    "latest": "2026-12-01: Bombay High Court on Detention and Demurrage: Statutory Waiver Certificates Override Shipping Line Contracts",
+    "addedAt": "2026-12-02T08:43:24.607Z"
   }
 ]
