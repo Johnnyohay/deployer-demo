@@ -1,44 +1,43 @@
 {
   "createdAt": "2026-11-05T16:17:16.035Z",
   "request": "### What do you want to follow?\n\nTrends in retail, supply chain and geopolitics\n\n### Who is it for, and what do you want from it?\n\nI work in retail strategy and want to see supply shocks and tariff changes coming before competitors do.\n\n### A name for your site (optional)\n\nShelf Signal\n\n### Sources you already read or trust (optional)\n\nSupply Chain Dive, Retail Dive, FreightWaves\n\n### YouTube channels you like on this (optional)\n\n_No response_",
-  "collectedAt": "2026-12-02T08:25:53.223Z",
-  "headline": "Trump's aggressive tariff agenda triggers a global trade war while supply chain bottlenecks persist in key regions",
+  "collectedAt": "2026-12-03T13:04:01.887Z",
+  "headline": "Tariff volatility and port congestion are forcing retailers to prioritize regional supply chain resilience over global optimization.",
   "forces": [
     {
       "t": "tradepolicytariffs",
-      "b": "The US is doubling down on its tariff strategy with new rates for 14 countries, specifically targeting China at 40% and proposing duties on Brazilian aircraft and sugar. Trading partners including Vietnam, Singapore, and India are reacting with pushback, seeking early trade deal conclusions to mitigate export threats.",
+      "b": "New US tariffs on China goods threaten to restore emergency rates, while BMW pays $24M to settle fraud claims. An interim trade deal is rumored for the G20, but nothing is finalized yet.",
       "s": [
-        "tradepolicytariffs",
-        "geopoliticalsupplyrisks"
+        "tradepolicytariffs"
       ]
     },
     {
       "t": "logisticsfreightrates",
-      "b": "Port congestion is escalating in Japan and Europe following the return of container shipping to the Suez Canal, which is delaying Asia-UK shipments. Additionally, revised demurrage and detention tariffs between the US and Canada are adding financial pressure on logistics operators.",
+      "b": "Major shipping lines are diverting to Liverpool due to congestion, and Durban port delays are impacting Christmas stock deliveries. New US tariffs could lift ocean freight rates on the busiest trade lane.",
       "s": [
         "logisticsfreightrates",
         "portactivityinfrastructu"
       ]
     },
     {
-      "t": "commoditymarkets",
-      "b": "US natural gas futures remain volatile as mild weather offsets record LNG export demand, while European gas prices are mixed amid renewed Middle East supply concerns. A specific tariff plan regarding Brazil's sugar exports is predicted to push US domestic sugar prices higher.",
+      "t": "retailinventorystockouts",
+      "b": "Retailers face Christmas stock delays amid Durban port congestion, and holiday shoppers are warned of hidden tariff fees and surprise customs bills. Carhartt's new product is priced below retail despite supply pressures.",
       "s": [
-        "commoditymarkets",
-        "geopoliticalsupplyrisks"
+        "retailinventorystockouts",
+        "retailstrategypricing"
       ]
     },
     {
-      "t": "strategicpartnershipsma",
-      "b": "China and other trading partners have collectively hit back at Trump's tariff gambits, with China reserving the right to take necessary measures. Meanwhile, Mexico and Asia are gaining a larger share of auto production in Canada as the US trade war takes a toll on regional manufacturing.",
+      "t": "regionalsupplychains",
+      "b": "ASEAN steel industry chains are reshaping for resilience, and India has approved a $465 million container terminal at Kamarajar Port. The EU is spending €10.3 billion on Russian Arctic gas ahead of import bans.",
       "s": [
-        "strategicpartnershipsma",
-        "regionalsupplychains"
+        "regionalsupplychains",
+        "geopoliticalsupplyrisks"
       ]
     }
   ],
-  "pictureAt": "2026-11-26T20:06:14.860Z",
-  "ideasAt": "2026-11-26T20:10:31.873Z",
-  "curatedAt": "2026-12-02T08:43:24.612Z",
+  "pictureAt": "2026-12-03T13:19:15.667Z",
+  "ideasAt": "2026-12-03T13:27:01.180Z",
+  "curatedAt": "2026-12-03T13:27:01.187Z",
   "glossaryAt": "2026-12-01T00:08:43.651Z"
 }

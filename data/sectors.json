@@ -2,18 +2,18 @@
   {
     "id": "tradepolicytariffs",
     "heat": 3,
-    "state": "The US administration is advancing Section 301 tariffs on Chinese manufacturing and new levies on Brazilian aircraft and sugar, while simultaneously negotiating exemptions for recycled egg cartons and Irish whiskey. Republicans are reconsidering their tariff stance following a loss of congressional control in Ohio, with Democrats weighing a potential clawback strategy against the White House's proposals. Meanwhile, Canada secured funding relief that proved more effective than veto threats in trade negotiations, and US farmers report higher sentiment despite rising costs from the renewed tariff war.",
-    "money": "Target sees profits skyrocket thanks in part to $1.3B in tariff refunds, while the US auto tariff bill is on pace to exceed $100 billion in 2026 as USMCA uncertainty lingers. Colombia's flower exporters are hiring lobbyists to seek relief, and paper/plastic groups are responding to new proposals that could alter import costs.",
-    "watch": "The outcome of India-US trade talks before the January 10 deadline and whether Republicans will successfully revive internal opposition to Section 301 proposals. Singapore PM Wong vows to contest 'misguided' US tariff claims, signaling potential friction in Asian markets despite ongoing cooperation on export controls.",
-    "briefedAt": "2026-12-02T08:27:51.297Z"
+    "state": "The US International Trade Commission finalized tariff codes and exemptions for Proclamation 11052, including polysilicon duties, while BIS clarified specific exemption criteria before the December 4 deadline. A potential interim trade deal at the G20 summit remains unconfirmed, though Mexico's Ambassador is actively seeking Section 301 exemptions on autos and metals with a possible mid-December agreement in sight. Meanwhile, BMW settled a $24 million US tariff fraud claim, and India-US discussions continue despite warnings that a 17% tariff could disadvantage Indian exporters.",
+    "money": "The average new car price has risen to $52,144 following Trump's late-night tariff victory lap, while Kubota cut its buyback program from ¥40 billion to ¥30 billion citing uncertainty over US tariff refunds. Holiday shoppers face hidden customs bills due to tariff fees, and EU costs are rising as it spends €10.3 billion on Russian Arctic gas ahead of an import ban.",
+    "watch": "Whether an interim trade deal is announced at the G20 summit before December 4 will determine if Section 301 exemptions materialize for key sectors like autos and polysilicon. The outcome of India-US trade talks and the specific codes exempted in Proclamation 11052 will dictate immediate import cost shifts for retailers sourcing from Asia and South America.",
+    "briefedAt": "2026-12-03T13:06:19.733Z"
   },
   {
     "id": "logisticsfreightrates",
     "heat": 3,
-    "state": "US West Coast spot rates have fallen below $8,000 after a tentative LA-Long Beach labor deal, but global congestion persists with Japanese ports stranding boxships and the Suez Canal return backing up European ports. Maersk is revising US-Canada demurrage and detention tariffs effective January 1, 2027, while the Bombay High Court mandates that shipping lines release imported goods upon receiving a statutory demurrage waiver certificate.",
-    "money": "Carriers ZIM and BW LPG are winning by capitalizing on freight rate rallies that drove record Q3 profits for BW LPG and revenue rebounds for ZIM.",
-    "watch": "Retailers like Williams-Sonoma are already raising expedited shipping fees due to US rail and port congestion, while Durban port delays continue to drive up costs for truck drivers.",
-    "briefedAt": "2026-12-02T08:33:08.147Z"
+    "state": "US West Coast spot rates remain below $8,000 following a tentative LA-Long Beach labor deal, yet global congestion persists with Japanese ports stranding boxships and Suez Canal return traffic backing up European ports. Maersk is revising US-Canada demurrage and detention tariffs effective January 1, 2027, while the Bombay High Court mandates that shipping lines release imported goods upon receiving a statutory demurrage waiver certificate. UK vessel delays have reached a 12-month high, intensifying port congestion across the region.",
+    "money": "Maersk is winning by revising US-Canada demurrage and detention tariffs effective January 1, 2027, while carriers ZIM and BW LPG are capitalizing on freight rate rallies that drove record Q3 profits for BW LPG and revenue rebounds for ZIM. Retailers like Williams-Sonoma are absorbing costs by raising expedited shipping fees due to US rail and port congestion.",
+    "watch": "The return of container shipping to the Suez Canal is causing European port congestion and impacting Asia-UK shipments, which could further strain UK supply chains. UNCTAD warns that port congestion is masking container shipping's overcapacity, suggesting hidden capacity issues may worsen delays ahead.",
+    "briefedAt": "2026-12-03T13:14:08.761Z"
   },
   {
     "id": "retailinventorystockouts",
@@ -49,34 +49,34 @@
   },
   {
     "id": "portactivityinfrastructu",
-    "heat": 4,
-    "state": "Suez Canal reopening has triggered European port congestion and stranded boxships in Japan, while Durban's crisis forces Transnet to prioritize medicine over cargo. Infrastructure expansion is accelerating globally with Colombo's East Terminal opening by December, Cádiz completing a tunnel link, and Kamarajar Port approved for a ₹4,288 crore second terminal. Adani Ports reported a 22% rise in November cargo volume to 50 MMT, whereas Williams-Sonoma faces US port congestion and higher transport costs.",
-    "money": "Adani Ports is winning operational efficiency by leveraging current congestion to exceed 1,000 TEU throughput, while Maersk warns inefficiency costs are shifting onto importers. Williams-Sonoma is absorbing elevated fuel expenses due to expedited shipping needs caused by US rail and port delays.",
-    "watch": "Monitor Colombo's December terminal launch and Transnet's recovery plan to see if they alleviate Suez-induced congestion before cascading into solar equipment delays. Track whether Nekundi's dismissal of Walvis Bay congestion claims holds up against UNCTAD's broader warnings on port congestion.",
-    "briefedAt": "2026-12-02T08:29:41.496Z"
+    "heat": 3,
+    "state": "Port congestion is intensifying globally, with the Suez Canal reopening triggering European delays and UK vessel waits hitting 12-month highs. Major hubs like Tema face rail freight targets to bypass issues, while Chennai celebrates its first private terminal's 25th anniversary despite a recent gate pass cancellation halting operations at its new Mooring Container Terminal. Meanwhile, infrastructure expansion continues with Copenhagen Malmö launching a new terminal, India approving a $465 million Kamarajar Port project, and Walvis Bay operating below capacity.",
+    "money": "Adani Ports is winning operational efficiency by leveraging congestion to exceed 1,000 TEU throughput, reporting a 22% volume rise to 50 MMT in November. In contrast, Williams-Sonoma absorbs rising freight costs due to US port delays and expedited shipping needs, while Maersk indicates inefficiency costs are shifting onto importers.",
+    "watch": "Monitor the impact of Tema-Mpakadan rail freight targets on alleviating Ghanaian port congestion before it cascades into solar equipment delays. Track whether Nekundi's dismissal of Walvis Bay claims holds up against UNCTAD warnings as businesses suggest strategies to help Ho Chi Minh City become a logistics hub.",
+    "briefedAt": "2026-12-03T13:10:13.402Z"
   },
   {
     "id": "freightlinesshipping",
     "heat": 3,
-    "state": "Trans-Pacific and Asia-US East Coast rates remain above year-earlier levels, with the latter exceeding $10,000 per container despite a recent weekly decline. Congestion has idled 3.6 million TEUs globally, driving a 138% rate jump, while UNCTAD forecasts zero growth in 2026 due to simultaneous chokepoint disruptions. The Supreme Court upheld the Union of India's GST taxation on ocean freight, clarifying that tax notifications do not constitute double taxation.",
-    "money": "Great China Metal Ind is winning with first-three-quarter profits surging 49% and EPS at NT$1.43, while Ta Chen Stainless Pipe saw its gross margin eroded by 8 percentage points from soaring freight costs.",
-    "watch": "Monitor if the Supreme Court's GST ruling creates a broader compliance cost precedent and whether UNCTAD's zero-growth forecast is validated by expanding Red Sea overcapacity.",
-    "briefedAt": "2026-12-02T08:36:49.660Z"
+    "state": "Trans-Pacific and Asia-US East Coast rates remain elevated, with the latter exceeding $10,000 per container despite a recent weekly decline. UNCTAD forecasts zero growth in 2026 due to simultaneous chokepoint disruptions, while service reliability is now cited as the top ocean freight risk over capacity.",
+    "money": "Great China Metal Ind. is winning with first-three-quarter profits surging 49% and EPS at NT$1.43, whereas Ta Chen Stainless Pipe saw gross margins eroded by 8 percentage points from soaring freight costs.",
+    "watch": "New U.S. tariffs on China goods are proposed to restore emergency rates struck down by the Supreme Court, which could lift ocean freight rates on the busiest trade lane. Shippers are bracing for a bunker price rise next quarter alongside potential supply chain reliability threats.",
+    "briefedAt": "2026-12-03T13:08:13.820Z"
   },
   {
     "id": "regionalsupplychains",
-    "heat": 2,
-    "state": "Zimbabwe has mandated local miner sourcing and added a 15% tax component, threatening a 2027 ban on 1.4 million tonnes of stockpiled material via a new sulphate-based export tax; Maputo Port is expanding with a $200 million container terminal to strengthen regional trade, though power transformer sourcing remains globalized despite Ukraine's capacity to supply 90% of reconstruction materials domestically; Azerbaijan increased tea imports by 8.8% as domestic production declined, while Kyrgyzstan plans to increase domestic production and reduce import dependence.",
+    "heat": 3,
+    "state": "Zimbabwe has mandated local miner sourcing and added a 15% tax component, threatening a 2027 ban on 1.4 million tonnes of stockpiled material via a new sulphate-based export tax; Maputo Port is expanding with a $200 million container terminal to strengthen regional trade, though power transformer sourcing remains globalized despite Ukraine's capacity to supply over 50% of reconstruction materials domestically; Azerbaijan increased tea imports by 8.8% as domestic production declined, while Kyrgyzstan plans to increase domestic production and reduce import dependence.",
     "money": "Kraft Heinz is winning by securing Egypt as a regional export hub targeting 100% local tomato sourcing, while Guinness Nigeria and South Korea's MFDS are capitalizing on domestic production mandates for industrial competitiveness and essential medicines respectively.",
     "watch": "The outcome of upcoming US elections regarding strategic tariffs will determine nearshoring factory growth and Thai energy producers' ability to secure lower rates for data center expansion, alongside the resolution of Zimbabwe's potential 2027 lithium export ban.",
-    "briefedAt": "2026-11-27T19:54:59.993Z"
+    "briefedAt": "2026-12-03T13:12:09.940Z"
   },
   {
     "id": "retailstrategypricing",
     "heat": 3,
-    "state": "Truckload demand has retreated to the 13th percentile while intermodal rates remain elevated at the 65th percentile, with SONAR's Pricing Power Index falling to 66 as Thanksgiving slowed freight volumes. FedEx and UPS are deploying another 5.9% average price increase, and DHB revenue fell 52% due to shipment disruptions driving margin compression. Meanwhile, global supply chain disruptions in phosphorus and copper wire exports are hindering cost pass-throughs despite tariff refunds helping Lowe's avoid total margin collapse.",
+    "state": "Truckload demand has retreated to the 13th percentile while intermodal rates remain elevated at the 65th percentile, with SONAR's Pricing Power Index falling to 66 as Thanksgiving slowed freight volumes. FedEx and UPS are deploying another 5.9% average price increase, whereas DHB revenue fell 52% due to shipment disruptions driving margin compression. Global supply chain disruptions in phosphorus and copper wire exports are hindering cost pass-throughs despite tariff refunds helping Lowe's avoid total margin collapse.",
     "money": "Lowe's is winning by leveraging Pro-Gro digital gains to capture market share and beat earnings expectations, whereas DHB faces an Adjusted EBITDA loss from severe shipment disruptions and luxury retailer Cettire is the only one climbing double digits.",
     "watch": "Monitor whether Brazil's proposed tariffs shift market share between China and India suppliers, and observe if high premiums on copper wire exports force retailers to pull back pricing power.",
-    "briefedAt": "2026-12-02T08:31:29.701Z"
+    "briefedAt": "2026-12-03T13:16:07.485Z"
   }
 ]

@@ -1,12 +1,152 @@
 [
  {
+  "id": "PZA1mMXNzwk",
+  "title": "WHAT THE TRUCK?!?",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-03T08:47:44+00:00",
+  "short": false,
+  "views": 176,
+  "desc": "Malcolm and The Dude talk to 4 awesome guests in this jam packed episode!"
+ },
+ {
+  "id": "Ib8dympZeNE",
+  "title": "FreightWaves Today | December 2",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-03T06:06:20+00:00",
+  "short": false,
+  "views": 296,
+  "desc": "Craig and Julie talk to our Head of Fraud Media and Education at FreightWaves, Phil Brink, for a fraud update. Julie has a SONAR market update breaking down the latest LMI numbers. And we wrap things up with Bill Stephens, Editor of Trains Magazine."
+ },
+ {
+  "id": "G37kBVkJPRo",
+  "title": "AI in Trucking: 3 Ways Fleets Get Ripped Off",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T22:00:55+00:00",
+  "short": false,
+  "views": 77,
+  "desc": "AI is moving fast in trucking, but speed without compliance context creates massive liability. Fleetworthy CTO Michael Sebast breaks down how fleets can leverage AI safely without risking safety scores and operational trust."
+ },
+ {
+  "id": "WTBnIFJ7FfI",
+  "title": "Autonomous Trucking Is Harder Than You Think",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T21:59:19+00:00",
+  "short": false,
+  "views": 42,
+  "desc": "Autonomous trucking took 10 years longer than expected because the bar for safety and real-world operations is brutally high. Eyal Cohen breaks down the evolution of autonomous tech, where early startups got it wrong, and what the next decade holds for freight."
+ },
+ {
+  "id": "1CGdsipY2wg",
+  "title": "Customs Costs Are Exploding: 3 Ways Shippers Lose Money",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T21:58:24+00:00",
+  "short": false,
+  "views": 58,
+  "desc": "Cross-border compliance and customs costs are hitting small and mid-sized shippers harder than ever."
+ },
+ {
+  "id": "9OMPF0LQxyY",
+  "title": "Fleet Fuel Fraud Costs You $400/Yr",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T21:39:02+00:00",
+  "short": false,
+  "views": 56,
+  "desc": "Fleet fuel fraud is costing fleets upwards of $400 per year per vehicle, and many operators do not even realize it is happening. Steven Berube, VP of Fleet Card at Geotab, joins WHAT THE TRUCK?!?"
+ },
+ {
+  "id": "HbODkkrloYY",
+  "title": "Why \"Hooking Up Claude\" Will Destroy Your Fleet’s Safety Score | WHAT THE TRUCK?!?",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T21:37:04+00:00",
+  "short": false,
+  "views": 161,
+  "desc": "82% of trucking companies saw operating costs rise last year, and fuel is the biggest reason. On WHAT THE TRUCK?!? for December 1, 2026, four guests cover fuel fraud, peak season, short-haul autonomous trucks, and AI in fleet compliance."
+ },
+ {
+  "id": "6Xc_QYafm8U",
+  "title": "FreightWaves Today | December 2",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T19:00:06+00:00",
+  "short": false,
+  "views": 141,
+  "desc": "Logistics managers are reporting robust expansion for a sixth straight month, and warehousing capacity is the tightest since 2022."
+ },
+ {
+  "id": "vdSDkXqM-V8",
+  "title": "Is Rail Traffic Signaling an Economic Recovery?",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T18:32:12+00:00",
+  "short": false,
+  "views": 95,
+  "desc": "North American rail traffic jumped 5.4% last week, signaling potential strength in the industrial economy. Bill Stephens joins FreightWaves Today to break down AAR rail data, intermodal growth, and what shifting commodity volumes mean for shippers."
+ },
+ {
+  "id": "NgBX8z47yeo",
+  "title": "The $250K Freight Fraud Nightmare Exposed",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T18:32:08+00:00",
+  "short": false,
+  "views": 89,
+  "desc": "Organized criminal groups are overwhelming freight fraud prevention procedures, costing brokerages hundreds of thousands in direct losses and millions in annual revenue."
+ },
+ {
+  "id": "OThGUS-4rCQ",
+  "title": "LMI Hits 70.4: Warehousing Crisis Is Here",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T18:25:13+00:00",
+  "short": false,
+  "views": 318,
+  "desc": "The latest LMI report came in at 70.4, signaling robust expansion for the sixth straight month. Warehousing capacity has dropped to its lowest point since summer 2022 while prices surge."
+ },
+ {
+  "id": "0BBJHwXa-M0",
+  "title": "December Monthly Rail Report",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T17:10:38+00:00",
+  "short": false,
+  "views": 38,
+  "desc": "In this December edition of the Monthly Rail Report webinar, FreightWaves, Trains Pro, and SONAR team up to break down the latest trends shaping the North American freight and rail markets."
+ },
+ {
+  "id": "emrMBQUrjRc",
+  "title": "Top Headlines in Trucking",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T16:30:10+00:00",
+  "short": false,
+  "views": 101,
+  "desc": "What do the latest regulatory changes and market trends mean for trucking as the industry heads into 2027?"
+ },
+ {
+  "id": "ZZfkmJrwFV8",
+  "title": "Europe Parcel Mergers, C.H. Robinson's $3B RXO Bond Deal & Texas Trucking Bankruptcies",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-02T14:00:27+00:00",
+  "short": false,
+  "views": 154,
+  "desc": "Three major stories shaping global logistics, freight brokerage, and North American trucking: European Parcel Consolidation: GLS Group agrees to acquire an 80% stake in Geopost’s German operation (DPD), forming a $4.4 billion delivery powerhouse delivering over 700 million…"
+ },
+ {
   "id": "38ogDuJE8Vs",
   "title": "WHEN SMART TRUCKS DO STUPID THINGS! | BRAKE CHECK",
   "channel": "FreightWaves",
   "topic": "tradepolicytariffs",
   "d": "2026-12-02T06:22:40+00:00",
   "short": false,
-  "views": 317,
+  "views": 411,
   "desc": "Welcome to modern trucking, where the technology is supposedly getting smarter, but the trucker is still getting stuck with the bill when it does something stupid! On this episode of Brake Check on FreightWaves, Charles takes on trucking’s technology takeover, exposing the…"
  },
  {
@@ -2016,7 +2156,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-10-29T20:19:01+00:00",
   "short": false,
-  "views": 125,
+  "views": 127,
   "desc": "Consumers are zeroed in on price heading into the holiday season now more than ever, and Walmart is taking the heat."
  }
 ]

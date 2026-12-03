@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-03",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "58 new stories since the last brief. The busiest areas: trade policy & tariffs and freight lines & shipping.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Trump's Late-Night Tariff Victory Lap Meets the Window Sticker: Average New Car Now $52,144",
+      "what": "Trump's Late-Night Tariff Victory Lap Meets the Window Sticker: Average New Car Now $52,144",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261203-trump-s-late-night-tariff-victory-lap-meets-the-wi"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Major shipping lines turn to Liverpool as port congestion puts pressure on UK supply chains",
+      "what": "Major shipping lines turn to Liverpool as port congestion puts pressure on UK supply chains",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261203-major-shipping-lines-turn-to-liverpool-as-port-con"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "December 3, 2026: Natural gas price on Dec 3, 2026 at 5:00 PM EST Commodities Prediction Market",
+      "what": "December 3, 2026: Natural gas price on Dec 3, 2026 at 5:00 PM EST Commodities Prediction Market",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261202-december-3-2026-natural-gas-price-on-dec-3-2026-at"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
+      "what": "Proposed U.S. tariffs would largely restore emergency rates struck down by the Supreme Court, and could lift ocean freight rates on the busiest U.S. trade lane. The post New U.S.",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261202-new-u-s-tariffs-on-china-goods-sets-up-another-tra"
+    },
+    {
+      "tag": "Port Activity & Infrastructure",
+      "h": "Adani Ports Cargo Volume Jumps 22%, Crosses 50 MMT In November",
+      "what": "Adani Ports Cargo Volume Jumps 22%, Crosses 50 MMT In November",
+      "you": "Port bottlenecks are the physical manifestation of supply chain friction.",
+      "ref": "u-20261202-adani-ports-cargo-volume-jumps-22-crosses-50-mmt-i"
+    }
+  ],
+  "watch": {
+    "h": "China extends suspension of 24% tariff on US imports",
+    "why": "December 9. The two-month extension delays the imposition of a significant trade barrier, affecting supply chain planning and pricing strategies for US retailers importing from China."
+  },
+  "idea": {
+    "h": "Monitor the bipartisan push to curb presidential tariff power alongside ongoing US-China liaison on cuts.",
+    "why": "Retailers should prepare contingency plans assuming potential tariff reductions could lower import costs for key categories like electronics and apparel. Congressional bills restricting Trump's tariff authority combined with China-US diplomatic efforts suggest a high probability of trade policy shifts that will directly impact pricing strategies soon."
+  },
+  "auto": true
+}

@@ -824,6 +824,63 @@
     "ref": "u-20261128-colombo-port-s-east-container-terminal-to-begin-op"
   },
   {
+    "id": "c-20261204-bis-clarifies-proclamation-11052-tariff-codes-and-",
+    "d": "2026-12-04",
+    "approx": false,
+    "title": "BIS Clarifies Proclamation 11052 Tariff Codes and Exemptions Before Dec. 4 Polysilicon Duties",
+    "why": "The deadline for clarifying exemptions on polysilicon duties is imminent, affecting semiconductor supply chains.",
+    "sectors": [
+      "commoditymarkets",
+      "strategicpartnershipsma"
+    ],
+    "ref": "u-20261203-bis-clarifies-proclamation-11052-tariff-codes-and-"
+  },
+  {
+    "id": "c-20261204-pernod-ricard-takes-india-to-court-over-scotch-whi",
+    "d": "2026-12-04",
+    "approx": false,
+    "title": "Pernod Ricard Takes India to Court Over Scotch Whisky Tariff Dispute",
+    "why": "A legal challenge is underway regarding tariffs on imported Scotch whisky in India.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261203-pernod-ricard-takes-india-to-court-over-scotch-whi"
+  },
+  {
+    "id": "c-20261204-mexico-s-ambassador-seeks-tariff-cuts-on-autos-and",
+    "d": "2026-12-04",
+    "approx": false,
+    "title": "Mexico's Ambassador Seeks Tariff Cuts on Autos and Metals, Suggests Possible Mid-December Deal",
+    "why": "Negotiations for potential tariff exemptions or cuts are expected to conclude by mid-December.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261203-mexico-s-ambassador-to-us-seeks-tariff-cuts-on-aut"
+  },
+  {
+    "id": "c-20261205-interim-trade-deal-with-u-s-could-be-announced-at-",
+    "d": "2026-12-05",
+    "approx": true,
+    "title": "Interim Trade Deal with U.S. Could Be Announced at G20",
+    "why": "Sources suggest an interim trade agreement might be finalized during the upcoming G20 summit.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261202-interim-trade-deal-with-u-s-could-be-announced-at-"
+  },
+  {
+    "id": "c-20261205-new-u-s-tariffs-on-china-goods-set-up-another-tran",
+    "d": "2026-12-05",
+    "approx": true,
+    "title": "New U.S. Tariffs on China Goods Set Up Another Trans-Pacific Shipping Rush",
+    "why": "Proposed tariffs could lift ocean freight rates, impacting shipping logistics and trade costs.",
+    "sectors": [
+      "logisticsfreightrates",
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261202-new-u-s-tariffs-on-china-goods-sets-up-another-tra"
+  },
+  {
     "id": "c-20261209-china-extends-suspension-of-24-tariff-on-us-import",
     "d": "2026-12-09",
     "approx": false,
@@ -1335,6 +1392,18 @@
       "commoditymarkets"
     ],
     "ref": "u-20261120-zimbabwe-mandates-local-sourcing-and-a-sulphate-ba"
+  },
+  {
+    "id": "c-20271231-infineon-ceo-power-chip-supply-for-ai-data-centers",
+    "d": "2027-12-31",
+    "approx": true,
+    "title": "Infineon CEO: Power Chip Supply for AI Data Centers Tight Through 2027",
+    "why": "Supply constraints for power chips are expected to persist through the end of 2027, affecting AI infrastructure.",
+    "sectors": [
+      "commoditymarkets",
+      "strategicpartnershipsma"
+    ],
+    "ref": "u-20261203-infineon-ceo-power-chip-supply-for-ai-data-centers"
   },
   {
     "id": "c-20281231-canada-chinese-aluminium-tariff-relief-extension",

@@ -1,5 +1,38 @@
 [
   {
+    "id": "i-20261203-geopolitical-supply-risks-trade-policy",
+    "t": "Geopolitical Supply Risks & Trade Policy",
+    "what": "Monitor BIS clarifications on Proclamation 11052 exemptions and track the India-US trade pact discussions to anticipate which tariff codes will face immediate relief or escalation.",
+    "why": "With the US Ambassador seeking mid-December deals on autos and metals, and BMW recently settling a $24M tariff fraud case, understanding the specific exemption logic is critical before competitors adjust pricing.",
+    "sectors": [
+      "tradepolicytariffs",
+      "geopoliticalsupplyrisks"
+    ],
+    "at": "2026-12-03"
+  },
+  {
+    "id": "i-20261203-logistics-freight-rates",
+    "t": "Logistics & Freight Rates",
+    "what": "Prioritize diversifying inbound routes away from congested US lanes toward emerging hubs like Liverpool, Chennai, and Malmö while validating new tracking capabilities.",
+    "why": "Major shipping lines are already pivoting to avoid congestion, and proposed trans-Pacific tariffs could lift ocean freight rates, making visibility into alternative ports essential for cost control.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "at": "2026-12-03"
+  },
+  {
+    "id": "i-20261203-retail-inventory-stockouts",
+    "t": "Retail Inventory & Stockouts",
+    "what": "Accelerate local production or regional sourcing strategies for apparel and steel components to bypass potential 35% tariff tests and supply shocks.",
+    "why": "Vietnam is testing its own tariff barriers, and retailers are already facing Christmas stock delays due to Durban port congestion, indicating a systemic risk of localized bottlenecks.",
+    "sectors": [
+      "retailinventorystockouts",
+      "regionalsupplychains"
+    ],
+    "at": "2026-12-03"
+  },
+  {
     "id": "i-20261126-tradepolicytariffs",
     "t": "tradepolicytariffs",
     "what": "Anticipate that China and India will accelerate near-shoring to bypass potential 40% tariffs, while the EU may seek deeper integration with Asia to mitigate supply chain fragmentation.",
@@ -100,38 +133,5 @@
       "commoditymarkets"
     ],
     "at": "2026-11-12"
-  },
-  {
-    "id": "i-20261105-geopolitical-supply-risks",
-    "t": "Geopolitical Supply Risks",
-    "what": "Monitor the link between US midterm election results and potential tariff reversals, specifically targeting sectors like Canadian cabinet makers and craft brewers currently facing doubled duties.",
-    "why": "Recent reports show Trump's midterm rout has given allies like South Africa hope for a trade reset, suggesting current protectionist policies are fragile and could shift within weeks.",
-    "sectors": [
-      "Retail Inventory & Stockouts",
-      "Trade Policy & Tariffs"
-    ],
-    "at": "2026-11-05"
-  },
-  {
-    "id": "i-20261105-logistics-freight-rates",
-    "t": "Logistics & Freight Rates",
-    "what": "Prepare contingency plans for a 30% drop in ocean freight rates by late 2027 while simultaneously hedging against immediate port strikes at Los Angeles and Long Beach.",
-    "why": "Analysts predict capacity flooding will lower costs, but ongoing labor disputes and the AI buildout driving current congestion mean short-term volatility remains high.",
-    "sectors": [
-      "Logistics & Freight Rates",
-      "Port Activity & Infrastructure"
-    ],
-    "at": "2026-11-05"
-  },
-  {
-    "id": "i-20261105-strategic-partnerships-m-a",
-    "t": "Strategic Partnerships & M&A",
-    "what": "Evaluate supply chain software vendors that are acquiring AI capabilities, such as OpenAI's recent moves, to future-proof inventory management against tariff-induced disruptions.",
-    "why": "The convergence of geopolitical instability and digital transformation means companies with integrated AI-driven logistics tools will be better positioned to navigate complex trade routes.",
-    "sectors": [
-      "Strategic Partnerships & M&A",
-      "Retail Strategy & Pricing"
-    ],
-    "at": "2026-11-05"
   }
 ]
