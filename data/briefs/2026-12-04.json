@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-04",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "75 new stories since the last brief. The busiest areas: trade policy & tariffs and geopolitical supply risks.",
+  "stories": [
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Seaborne trade to flatline in 2026 on geopolitics, port congestion, UNCTAD warns",
+      "what": "UNCTAD projects zero growth in global maritime trade in 2026 after a 1.9% gain in 2025, and blames chokepoint disruptions, higher costs and trade uncertainty.",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261204-seaborne-trade-to-flatline-in-2026-on-geopolitics-"
+    },
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
+      "what": "Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261204-walmart-cut-prices-tjx-funded-bonuses-how-19-compa"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "Natural Gas Supply Association Lobbies $280,000 In-House",
+      "what": "Natural Gas Supply Association Lobbies $280,000 In-House",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261204-natural-gas-supply-association-lobbies-280-000-in-"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "Amazon negotiates with Samsung and SK Hynix for Trainium4 memory chip supply; analysts bullish on memory industry approaching a \"Taiwan Semiconductor moment\"",
+      "what": "Amazon negotiates with Samsung and SK Hynix for Trainium4 memory chip supply; analysts bullish on memory industry approaching a \"Taiwan Semiconductor moment\"",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261204-amazon-negotiates-with-samsung-and-sk-hynix-for-tr"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "News Ocean freight reliability on major east-west trades worsens",
+      "what": "News Ocean freight reliability on major east-west trades worsens",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261204-news-ocean-freight-reliability-on-major-east-west-"
+    }
+  ],
+  "watch": {
+    "h": "BIS Clarifies Proclamation 11052 Tariff Codes and Exemptions Before Dec. 4 Polysilicon Duties",
+    "why": "December 4. The deadline for clarifying exemptions on polysilicon duties is imminent, affecting semiconductor supply chains."
+  },
+  "idea": {
+    "h": "logisticsfreightrates",
+    "why": "Analyze the surge in freight rates and port congestion reports for Asia-Europe routes to anticipate delays before they impact inventory levels. The pre-Lunar New Year peak is hitting amid poor reliability, and Durban port backlog is already causing medicine shortages, indicating systemic friction that will ripple into retail stockouts."
+  },
+  "auto": true
+}

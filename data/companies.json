@@ -12,7 +12,7 @@
     "aliases": [
       "AMZN"
     ],
-    "latest": "2026-11-10: Amazon, alternative carriers gained parcel volume in 2026’s first half"
+    "latest": "2026-12-04: Amazon negotiates with Samsung and SK Hynix for Trainium4 memory chip supply; analysts bullish on memory industry approaching a \"Taiwan Semiconductor moment\""
   },
   {
     "id": "walmart",
@@ -27,7 +27,7 @@
     "aliases": [
       "WMT"
     ],
-    "latest": "2026-11-17: Walmart Gets $2.9 Billion in Tariff Refunds, Ford $1.3 Billion, and Apple $2.2 BillIion: The Average Household Paid an Estimated $700 and Got Nothing"
+    "latest": "2026-12-04: Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds"
   },
   {
     "id": "maersk",
@@ -204,7 +204,7 @@
     ],
     "about": "Political party in the U.S. context (as referenced in trade war discussions) influencing trade policy and tariff debates.",
     "aliases": [],
-    "latest": "2026-12-01: CONTE: Republicans Must Reclaim Congress’s Tariff Authority",
+    "latest": "2026-12-03: The tariff powers Congress has delegated to the president",
     "addedAt": "2026-11-05T16:33:20.336Z"
   },
   {
@@ -215,7 +215,7 @@
     "sectors": [],
     "about": "Major electronics and semiconductor manufacturer facing chip supply constraints while expanding retail strategy and AI partnerships.",
     "aliases": [],
-    "latest": "2026-11-27: Samsung’s Lee Presses Musk for More in Memory Chip Supply Talks",
+    "latest": "2026-12-04: Amazon negotiates with Samsung and SK Hynix for Trainium4 memory chip supply; analysts bullish on memory industry approaching a \"Taiwan Semiconductor moment\"",
     "addedAt": "2026-11-05T18:49:53.034Z"
   },
   {
@@ -284,7 +284,7 @@
     "sectors": [],
     "about": "Leading semiconductor manufacturer whose leadership uncertainty and supply chain issues with Korean partners are impacting global chip availability.",
     "aliases": [],
-    "latest": "2026-11-23: US spy chief confirms probe into Nvidia-linked chip supply network involving Alice Huang, China",
+    "latest": "2026-12-04: UBS says geopolitics returns to AI trade as Washington scrutinises NVIDIA and chip exports",
     "addedAt": "2026-11-12T18:51:59.428Z"
   },
   {
@@ -311,7 +311,7 @@
     ],
     "about": "Freight analytics firm whose benchmarking data is being integrated into major ocean freight platforms, influencing logistics rate transparency.",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-04: Drewry WCI surges 6.8% due to strong demand, port congestion",
     "addedAt": "2026-11-13T18:35:38.251Z"
   },
   {
@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-12-02: New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
+    "latest": "2026-12-04: China chip smuggling: How 'leakages' in the chip supply chain occur",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-12-02: U.S. Natural Gas Supplies Look Ample Ahead of Winter",
+    "latest": "2026-12-04: Natural Gas Supply Association Lobbies $280,000 In-House",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -392,7 +392,7 @@
     ],
     "about": "Generic term for news outlets; excluded as it is not a specific entity like a company, port, or country.",
     "aliases": [],
-    "latest": "2026-12-01: News Ocean freight shippers brace for bunker price rise next quarter",
+    "latest": "2026-12-04: News Ocean freight reliability on major east-west trades worsens",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -447,7 +447,7 @@
     ],
     "about": "Major US retailer receiving significant tariff refunds that boosted quarterly profits and sales outlook.",
     "aliases": [],
-    "latest": "2026-12-01: Target sees profits skyrocket thanks in part to $1.3B in tariff refunds",
+    "latest": "2026-12-04: Target Stock Leads A Tariff Refund Story Retail Investors May Want To Track",
     "addedAt": "2026-11-19T19:38:50.924Z"
   },
   {
@@ -461,7 +461,7 @@
     ],
     "about": "US retail company allocating substantial tariff refund funds to executive bonuses while maintaining store expansion plans.",
     "aliases": [],
-    "latest": "2026-11-21: Is TJX using tariff refunds for employee bonuses? Yes, $167 million of $463 million so far",
+    "latest": "2026-12-04: Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
     "addedAt": "2026-11-19T19:38:50.924Z"
   },
   {
@@ -475,7 +475,7 @@
     ],
     "about": "A financial instrument tracking the price of natural gas, reflecting supply-demand dynamics and influencing energy-related retail costs and logistics pricing.",
     "aliases": [],
-    "latest": "2026-11-30: Weak Weather, Strong Supply Sink Natural Gas Futures",
+    "latest": "2026-12-03: See-sawing Natural Gas Futures Weaken Ahead of Weekly Inventory Data",
     "addedAt": "2026-11-20T19:15:36.933Z"
   },
   {
@@ -545,7 +545,7 @@
     ],
     "about": "Major US freight railroad facing a proposed merger with Norfolk Southern that could impact shipping costs and supply chain stability for small shippers.",
     "aliases": [],
-    "latest": "2026-11-30: Georgia Ports Authority backs Union Pacific-Norfolk Southern merger",
+    "latest": "2026-12-04: UK Trade Union Rights: Standard Statement Published Ahead of January Duty",
     "addedAt": "2026-11-25T20:38:58.307Z"
   },
   {
@@ -602,7 +602,7 @@
     ],
     "about": "Major automotive manufacturer receiving significant tariff refunds alongside Walmart and Apple, impacting household costs.",
     "aliases": [],
-    "latest": "2026-11-28: Ford, GM among Michigan companies in line for tariff refunds",
+    "latest": "2026-12-04: Rhone names first president and apparel faces new tariff woes",
     "addedAt": "2026-11-29T19:07:14.274Z"
   },
   {
@@ -659,5 +659,19 @@
     "aliases": [],
     "latest": "2026-12-03: Copenhagen Malmö Port launches new container terminal in Copenhagen",
     "addedAt": "2026-12-03T13:24:12.680Z"
+  },
+  {
+    "id": "unctad",
+    "name": "UNCTAD",
+    "kind": "tradegroup",
+    "type": "Trade Group",
+    "sectors": [
+      "tradepolicytariffs",
+      "geopoliticalsupplyrisks"
+    ],
+    "about": "United Nations Conference on Trade and Development; warns of zero growth in global maritime trade due to geopolitical chokepoints and congestion.",
+    "aliases": [],
+    "latest": "2026-12-04: Seaborne trade to flatline in 2026 on geopolitics, port congestion, UNCTAD warns",
+    "addedAt": "2026-12-04T19:40:59.264Z"
   }
 ]
