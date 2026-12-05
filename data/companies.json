@@ -215,7 +215,7 @@
     "sectors": [],
     "about": "Major electronics and semiconductor manufacturer facing chip supply constraints while expanding retail strategy and AI partnerships.",
     "aliases": [],
-    "latest": "2026-12-04: Amazon negotiates with Samsung and SK Hynix for Trainium4 memory chip supply; analysts bullish on memory industry approaching a \"Taiwan Semiconductor moment\"",
+    "latest": "2026-12-05: Samsung Galaxy S25 Faces US Import Ban Over A Single Camera Feature",
     "addedAt": "2026-11-05T18:49:53.034Z"
   },
   {
@@ -244,7 +244,7 @@
     ],
     "about": "Indian shipping firm focusing on gas carriers, with recent dividend declarations and profit jumps.",
     "aliases": [],
-    "latest": "2026-12-02: The Great Eastern Shipping Company Ltd. (GESHIP) Share Price Rise Streak extends in second straight session",
+    "latest": "2026-12-04: Great Eastern Shipping Company Ltd is Rated Strong Buy",
     "addedAt": "2026-11-07T16:59:35.572Z"
   },
   {
@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-12-04: China chip smuggling: How 'leakages' in the chip supply chain occur",
+    "latest": "2026-12-05: China, US trading partners hit back at Trump’s new tariff plans",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -673,5 +673,19 @@
     "aliases": [],
     "latest": "2026-12-04: Seaborne trade to flatline in 2026 on geopolitics, port congestion, UNCTAD warns",
     "addedAt": "2026-12-04T19:40:59.264Z"
+  },
+  {
+    "id": "great-eastern-shipping-company-ltd",
+    "name": "Great Eastern Shipping Company Ltd",
+    "kind": "containerline",
+    "type": "Container Line",
+    "sectors": [
+      "logisticsfreightrates",
+      "strategicpartnershipsma"
+    ],
+    "about": "A shipping company receiving strong buy ratings and experiencing rising share prices, indicating market confidence in its operational performance.",
+    "aliases": [],
+    "latest": "2026-11-05: Great Eastern Shipping Company Ltd Hits Intraday Low Amid Price Pressure",
+    "addedAt": "2026-12-05T19:13:13.929Z"
   }
 ]

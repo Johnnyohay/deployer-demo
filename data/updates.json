@@ -1,5 +1,207 @@
 [
   {
+    "id": "u-20261205-harmonized-tariff-schedule",
+    "d": "2026-12-05",
+    "title": "Harmonized Tariff Schedule",
+    "body": "Harmonized Tariff Schedule",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "United States International Trade Commission (.gov)",
+      "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TSWFqS085NXdXczNVXy1fZVFiVExQdEdSTFd2YmttbF9DN0RzY3VURXhzWDJMWkxfbkN5djBJNlhlalRvSHpZR09Ub2FzLVNWc2Fz?oc=5",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-china-us-trading-partners-hit-back-at-trump-s-new-",
+    "d": "2026-12-05",
+    "title": "China, US trading partners hit back at Trump’s new tariff plans",
+    "body": "China, US trading partners hit back at Trump’s new tariff plans",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "China"
+    ],
+    "src": {
+      "t": "The North State Journal",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGVMamNwSE9vNHZNZmI3X1A4Y3U5a0pzZDNaT19lVGZraldvQkI3NllkR1pkbTZJS3RaUmJvdW9xaDJFTW5YZEFoVnFWTzRncU1sRS1uVHVYQUMwamZvb0hNWXpLN3ZUMDZnaWFmNUZPemV4MExjcTVkN2NwaWpVZHdjdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-samsung-galaxy-s25-faces-us-import-ban-over-a-sing",
+    "d": "2026-12-05",
+    "title": "Samsung Galaxy S25 Faces US Import Ban Over A Single Camera Feature",
+    "body": "Samsung Galaxy S25 Faces US Import Ban Over A Single Camera Feature",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Samsung"
+    ],
+    "src": {
+      "t": "Engadget",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGV0TndvLWIwMW9QbERXczNqOU1RTmxWMTVXQUtGZ0hIb1VTR3oyTWZ2THJNUnNEY2xFSjAzYTdmbUNmeU0yU19lMmMwaEtjUU9OSTZ6S3hvWVZJX2JjUjZkV2RMSlhkazc5TENscE1BWmFoZ1ZON2hpQlJRUTJXTm9zYk5Vem42QVJmMlM3QWZ0eFVt?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-lamborghini-s-us-tariff-rise-hit-buyers-who-had-al",
+    "d": "2026-12-05",
+    "title": "Lamborghini's US tariff rise hit buyers who had already ordered",
+    "body": "Lamborghini's US tariff rise hit buyers who had already ordered",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Lamborghini"
+    ],
+    "src": {
+      "t": "AutoNext.co",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSVJWMG1JMG5WblI1NnlpWmpWM0ZLRDV1ZFAtR0JhcW1HTzg0dFhTSGpMaHlrb0M3ejI5UUcxMTRvd1lKRTZyOEpyUHI5dVNlOGZFUlpYcmhMR1Q1czJpOWg2ei1OV0xTSHVsdE93N0JRazdYZlM5T2t0X2RmUVZzVWl3cw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Lamborghini"
+    ]
+  },
+  {
+    "id": "u-20261205-u-s-auto-tariff-bill-on-pace-to-exceed-100-billion",
+    "d": "2026-12-05",
+    "title": "U.S. auto tariff bill on pace to exceed $100 billion in 2026 + Ken Garff Automotive Group buys 2 Toyota stores",
+    "body": "U.S. auto tariff bill on pace to exceed $100 billion in 2026 + Ken Garff Automotive Group buys 2 Toyota stores",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Ken Garff Automotive Group",
+      "Toyota"
+    ],
+    "src": {
+      "t": "Car Dealership Guy News",
+      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOUFUcWdEWmdpWkltQ0lDNk41ckZNSjIxZm5ZZ2U2UmJ3WXR2N3ZHTkFEdjh2WTRyUDVqeFhpRXhLcVlUQzN2TjZkc2VoRWFTaENmR1Z2WFFWUFd3S3pzdkNqQ1B3Q2F0RnBwaUl0b3lXQjBEcDhyVGZLaWhxbW0zUjlRVm9jXzVyOWIwdWkwaHJRMGJfOWRfTTJ2Xy1zY3VVUDl0RDAyUS0tQ3FTQTFQUlpfQ2JuQnpRZkE1ZjNSVHdRZGxHbUZubG9lNHc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Ken Garff Automotive Group",
+      "Toyota"
+    ]
+  },
+  {
+    "id": "u-20261205-tighten-chip-supply-chain-titus-says",
+    "d": "2026-12-05",
+    "title": "Tighten chip supply chain, Titus says",
+    "body": "Tighten chip supply chain, Titus says",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "KTNV Las Vegas",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83MDFUb1ZPYUFzalhPVzg3bUJybmYtZzVXUzdoWHVEYm1pcEtVTzl6YjAwNVRpcXhGUkdvZU0xSVRRNE54TU00Yjdvcy1pRjhJdXpRTnVaMURVTGZsSkZMUlRHQ01MeC1VUXV0SElYTQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-east-container-terminal-straddle-carrier-tender-st",
+    "d": "2026-12-05",
+    "title": "East Container Terminal: Straddle carrier tender stalled for over 400 days",
+    "body": "East Container Terminal: Straddle carrier tender stalled for over 400 days",
+    "why": "Port bottlenecks are the physical manifestation of supply chain friction.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The Morning",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJSVEzYUYwR1FYcTRTMnhaVTF0ZmZNMllxdmFSckFJMjNHSk05WGRiOHc4VVZoY3ROSlg0U0ptSm9vb0I4d0RwY1kxbDIwLS15LThWMWpOWVZwbG1lcFhuT3hwQUh0UQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-the-national-shipping-company-of-saudi-arabia-4030",
+    "d": "2026-12-05",
+    "title": "The National Shipping Company of Saudi Arabia (4030.SR) Seasonal returns chart",
+    "body": "The National Shipping Company of Saudi Arabia (4030.SR) Seasonal returns chart",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "National Shipping Company of Saudi Arabia"
+    ],
+    "src": {
+      "t": "Yahoo Finance UK",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MYU91TTBhLXFGalNFV1dvMl85M2lBeFBDX2FSYktBNkhpSUIwWHg4VDRGTXF6akZOZHF1cTM3Ynozdm42bjZZV1p3QWNNNWJzRTJpQTQtTmlieFo3dFpHcnZmeDdXQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "National Shipping Company of Saudi Arabia"
+    ]
+  },
+  {
+    "id": "u-20261205-ukraine-s-largest-state-owned-shipping-company-to-",
+    "d": "2026-12-05",
+    "title": "Ukraine's Largest State-Owned Shipping Company to Appoint a New CEO: Competition Announced",
+    "body": "Ukraine's Largest State-Owned Shipping Company to Appoint a New CEO: Competition Announced",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "Owned Shipping Company"
+    ],
+    "src": {
+      "t": "LIGA.net",
+      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdUMwbVRHdmg4amotQ2p5c2tiR2RDN3VSNGhOLXh1S3NIMUI3WmloUmtkZE1iQzU3SHhMODV5akxXZnBkalhkaVc4ZHlOdG9PbkFuY0dvUHM3RHA2dF9DWmpNTWFRb2NpVHRXVHZobjVPWVY1QWt2WWh4WFBVdGliejRkMmJWTF9mVFpQT2dua29XX3V5X0I4QTlzakNmdGZoekVvZ3lQUDl3aktSeVpOWTdOVFBJZnZvb2FJRTkyQ05GUXRESEHSAcsBQVVfeXFMT0tXbVhDVXJuYzJwOEktZWQwdm9MWE9jc25VRF9pMEJVNHpOTFpPN0dzb3Y0U1RJTEJ2NzhrT1ktSWNvQ0EwNWJvVElCZnNITFZyVnQxaEdub0x3QmoxcUNDT3pCUmppQldOQm9TQlhhR3dHZDAzZE9yb3FqVnFDbjdWWEJOa2NjWmVQTUVONmVCSlRmY3NpVnF2UzhONGZMVFZ2R3VEZG55ZDJOYXI0MVZTbXl0RXpzU1JNeHN1c3B4MnF1bXFpUFdyRnc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Owned Shipping Company"
+    ]
+  },
+  {
     "id": "u-20261204-rhone-names-first-president-and-apparel-faces-new-",
     "d": "2026-12-04",
     "title": "Rhone names first president and apparel faces new tariff woes",
@@ -904,6 +1106,190 @@
     "orgs": [
       "SanDisk"
     ]
+  },
+  {
+    "id": "u-20261204-from-mission-ready-to-retirement-ready-brandy-and-",
+    "d": "2026-12-04",
+    "title": "From Mission Ready to Retirement Ready: Brandy and Llorna Trade Duty for Downtime",
+    "body": "From Mission Ready to Retirement Ready: Brandy and Llorna Trade Duty for Downtime",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Peterson SFB (.mil)",
+      "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOb2YyNXl5bFp1MWMzM2l3TXFIbUxQRzBvdndWYnpRR2x3UEJnZWQtV1Vfc0JXVExIalpobWc4UGEzWXdZbnBRY1hvZkI0aWVGcXVwM1dvM2dNcml6SFExV2ZLbzRZT1cyXzE4Q3NQLWJtREluYlJhaGhHeThrRXdtZXdGR2t6R0E1UC1WMV9VeVd5eWZUdGlvbHBzZmJMRmJiRjJwNHFUUXc1ZHpJYm12TXJfbXVqNTFWR3oxcEtqUWtpdl9qLXF5cFY0M1VzaDByWWZYdDFkNWdFZ0xNVmZUX3l4TS1XTDlwRkl0a1Z3eXhDRVRKYlAw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261204-port-authority-s-newest-k-9-recruits-prepare-for-d",
+    "d": "2026-12-04",
+    "title": "Port Authority's newest K-9 recruits prepare for duty at Newark Airport, busy travel hubs",
+    "body": "Port Authority's newest K-9 recruits prepare for duty at Newark Airport, busy travel hubs",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Port Authority"
+    ],
+    "src": {
+      "t": "ABC7 New York",
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmFxLTQwNE9sZzQ2Y2Foem1fa0ZrUklsdVhkMVlhLWV6SmVHeGpxenlFempYTnRMdGVlNXB0OE90ZUZ5X0c1UUR3SmF2TkdLRnlUNF9nSGZXbUNQM0Z2Q2lCYVNVa21RaHZkWUdBaTZsS0VyZHR2cGlvUlJEU3R3eVZEMTVoU3JNVDc1SllFakxzSzljazQwbllHdll1bUw0VjN5UDVQaVprYXRGcTJvQXBR0gG3AUFVX3lxTE5PY0JQazZFU2dzbHZINk9VelRQT0QzQmZJSzJuUEVwc3JaNkdDNGIzc05udFY3WGx1V2hxc3FGS0dFTENicm5WSFRaWndPd2g2bVoycFlYUFh6V1VvZEZ2NjJJU3o1RXFuZ2ZYdmQ3dkN5RkluVWRYU0dEQlZ5UmF1Z0Z6aW82QnhwMFhzTThkQ0xYM3BIRUc1WGszaEpRS19GcFVMUlNncEZnNWNJSVBtS3RPQTEyOA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Port Authority"
+    ]
+  },
+  {
+    "id": "u-20261204-tariff-refunds-top-ed-markey-s-agenda-as-new-senat",
+    "d": "2026-12-04",
+    "title": "Tariff Refunds Top Ed Markey’s Agenda as New Senate Small Business Chair",
+    "body": "Tariff Refunds Top Ed Markey’s Agenda as New Senate Small Business Chair",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Inc.com",
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQU90WTRFdHFwbUJiWmhRT1dxaFROQlhKTG9fSEU1N1ZyUmxzQXIwM25sdnFSdWJsa2dOSUdobzZfY283WVo5cjBRMHJXT1ZCWnFJOHpOa3RCTEFuT2lSM1AxM3c1YmtuZVRzbDk4VVFOZGd6LWxfUE91RmVMUFJLSVkzQzlkekVvRU5ueXlmTUdnd0sxcHJ5YmtTUnc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Senate"
+    ]
+  },
+  {
+    "id": "u-20261204-blumenthal-blasts-firms-over-tariff-refunds-going-",
+    "d": "2026-12-04",
+    "title": "Blumenthal blasts firms over tariff refunds going toward bonuses",
+    "body": "Blumenthal blasts firms over tariff refunds going toward bonuses",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Blumenthal"
+    ],
+    "src": {
+      "t": "Yahoo",
+      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1YyVXFpeGFNSXB3UEdxTjFrVFRZaGlNdTRrSEJaQTRMdzBGWlB5U2dtWlAzZU55LVRUTFFwLVRFTWtjMHlRX3M3T3JNMlN6ZFRrb3dUWTRiOEFMaHY2MDdTYjdPMUdMRzhVemczRTNGSmFqYW5QYnZwWmhwb0dVUWQ1Y1l2WGxWQm5oM3RiOGdlU0N5eVpzSDRBdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Blumenthal"
+    ]
+  },
+  {
+    "id": "u-20261204-major-shipping-lines-turn-to-liverpool-as-port-con",
+    "d": "2026-12-04",
+    "title": "Major shipping lines turn to Liverpool as port congestion puts pressure on UK supply chains",
+    "body": "Major shipping lines turn to Liverpool as port congestion puts pressure on UK supply chains",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [],
+    "src": {
+      "t": "MultiModal UK",
+      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb2s3Nmt1VFpUU0xIMzktcmMtS0hsN2lDS1FuS0k5a1hGLTJYSTRIYldjNWl3d1BkTjA5RUdrMlB0TmRURVU0QS03QjZBcWpHYXc3Z1lpY2ZORlpoQ0h4ejBydVlmcFk1bEFDclhlczFXZ0xXXzU2ekNxTWk0TEd3MEpld3NjQjJxaTFiNWszbDlBQXJUSGsxOWhsMzZsaTlOSXE5c1Z2YmR3NHdSZy1TdW9KY1lPWG0tYl9fLW90c0FKajIwdm9xZA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261204-national-fuel-seeks-approval-to-expand-natural-gas",
+    "d": "2026-12-04",
+    "title": "National Fuel Seeks Approval to Expand Natural Gas Supply to Shippingport Power",
+    "body": "National Fuel Seeks Approval to Expand Natural Gas Supply to Shippingport Power",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Natural Gas",
+      "Shippingport Power",
+      "National Fuel Seeks",
+      "Gas Supply"
+    ],
+    "src": {
+      "t": "Natural Gas Intelligence",
+      "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOXZqa3RRY21zTEZ0X1NiOVhoNWhFSGxla0Z1VWZCQjd4QWhBUDNYWkJSSFhhVFJ2VVZsRHNPRUx4M21seWVaRUNBOWV0QXhNYzRMbUcxNlJoeU9ocnBpTmItRDdpcXI3Y2VzelNhS2ZueVQyR2VpamozY1lEbmF3cGlMSDFVVFBWRXpocUotb2RmeVg4YTBTbnVlckdGTG1SZ3ByNE1SNUMzbUFoV1U3OFNRTQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Shippingport Power",
+      "National Fuel Seeks",
+      "Gas Supply"
+    ]
+  },
+  {
+    "id": "u-20261204-great-eastern-shipping-company-ltd-is-rated-strong",
+    "d": "2026-12-04",
+    "title": "Great Eastern Shipping Company Ltd is Rated Strong Buy",
+    "body": "Great Eastern Shipping Company Ltd is Rated Strong Buy",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "Great Eastern Shipping Company"
+    ],
+    "src": {
+      "t": "MarketsMojo",
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU2lyVERjU3BNa2ZiZWdVNWRVTTJaWExUWkY5dDN0R0VCQ0VZRW80enhmRkNpWEhKUnNYSC1CZzdPeW40NFdKNDdGUHNpZFFzdllQRDhpRTFsT2J6a3BValRoamQ2VmF4OUc2aHhXc0w4N1ljb1pNYmNVdTN4SkFXZGxwamgxckROdlh6ZkVMMmJ3anhwT010X0lUd0hxX01SeGw1NVAwcFdMNzBVSGZiWlZFTGVEN2c?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Great Eastern Shipping Company Ltd"
+    ]
+  },
+  {
+    "id": "u-20261204-estee-lauder-nyse-el-advances-its-premium-beauty-r",
+    "d": "2026-12-04",
+    "title": "Estee Lauder (NYSE:EL) Advances Its Premium Beauty Retail Strategy",
+    "body": "Estee Lauder (NYSE:EL) Advances Its Premium Beauty Retail Strategy",
+    "why": "Understanding retail strategy helps anticipate how supply shocks will be priced to consumers.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Kalkine Media",
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX21XekdoOWNUeFViYmk1TXY5ZVJ4ZnNjcG0teS1mQnJSVzlRUklvR0VLRU90a0dCbUc1Zzc5bUFoNEF5NmtTaUt5NXZUbWJpRTFaVGhnamp1X3NKb1JwRXFLMTAwZm1Ya01zZElldWUxUFRUQVRNOVlGeVpacjJsQ3M3bngtbU9GaDNJTzM1bVVYWUZFUDVrTnVIMVNhQ21QdlRwNHVjLV95VTA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261203-harmonized-tariff-schedule",
@@ -2033,6 +2419,122 @@
     ]
   },
   {
+    "id": "u-20261203-activision-qa-workers-on-call-of-duty-finalize-uni",
+    "d": "2026-12-03",
+    "title": "Activision QA Workers On Call of Duty Finalize Union Contract",
+    "body": "Activision QA Workers On Call of Duty Finalize Union Contract",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Activision QA"
+    ],
+    "src": {
+      "t": "Aftermath",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBESjg5bHVkNGV5RVhTSVQ5LVliQzBWbHJGaVQ3cWExVlFZWmUydWkzZVFhUkttVU1BTW82RmlEaW5HYWFOWmM2dVA4VF91N3FqR19HV28wWVJ2dG9DdjVJS25uRHJCZGJlM0tSUXFR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Activision QA"
+    ]
+  },
+  {
+    "id": "u-20261203-nearly-30-calgary-transit-trains-stuck-in-californ",
+    "d": "2026-12-03",
+    "title": "Nearly 30 Calgary Transit trains stuck in California over tariff concerns",
+    "body": "Nearly 30 Calgary Transit trains stuck in California over tariff concerns",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Calgary Transit"
+    ],
+    "src": {
+      "t": "Global News",
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXpRQjFZeTV2NHBJRjVuNm1tMUdlVUYyUl9saFNyVzc0TzVKSUZrd0hxb1puZ0w3c3RwWlg3dEIwNjBQV2xxbFN3REtUOXNkZURZUkMyVHQ4aVlldXJaRE5iRWRCLVN4aHY4bVRjdWhZR1pWS0FsQ0g4ZE1NaVpkOE05MEpUSUFSeDFGSFpKZ3A4d2lUSDZmWUNzOVhoNjBBX24tQmFsdVFYd2VhVjJ3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Calgary Transit"
+    ]
+  },
+  {
+    "id": "u-20261203-behind-the-scenes-at-australia-s-first-fully-autom",
+    "d": "2026-12-03",
+    "title": "Behind the scenes at Australia’s first fully automated international shipping container terminal",
+    "body": "Behind the scenes at Australia’s first fully automated international shipping container terminal",
+    "why": "Port bottlenecks are the physical manifestation of supply chain friction.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "create digital",
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQT1g5dWVHaDlCcmRGU2tBdDJrU2c4VWF0UHgxTTBhMkRaY0VKaHRYQVIyNHFmQ0xEcVBxM2sxNFlycDBDZmZxcUE2b2JSa3F0eTZuRnByVlFHVEpZRzdjSFlxbnRhd1dudkJjTGlha2VxSkRnMEJFbEVLcXVOZFpXUW1hOFlNb05RYkpIUEpBMHJiaHRLZkdhQzNtTkJZYm05bk9yeWxNaXNkeEdWWVBWSQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-great-eastern-shipping-company-ltd-is-rated-buy",
+    "d": "2026-12-03",
+    "title": "Great Eastern Shipping Company Ltd is Rated Buy",
+    "body": "Great Eastern Shipping Company Ltd is Rated Buy",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "Great Eastern Shipping Company"
+    ],
+    "src": {
+      "t": "MarketsMojo",
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWM2UGlab0RuYjNRN1ROblA1SnRSVnpsVElHdEJWOVAtc3FrYWtMWkl0MjVUQjdqVkVvVVctNmE1MlBTdlN2OGNQMklsZjUwSUlMOGlOZm1mSkxSaGFoS2pjR3hHcE5qaWpVbHdOS3pRMGdhVUdmUTJwa2c1b2ZBalVaU1dTMTY3dldYRUV3U1I2NHFHRlotczRhNFNIN2ZHLUNVMHRxZHZ2X20wemc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Great Eastern Shipping Company Ltd"
+    ]
+  },
+  {
+    "id": "u-20261203-what-does-beacon-lighting-s-asx-blx-fy26-result-me",
+    "d": "2026-12-03",
+    "title": "What Does Beacon Lighting's (ASX:BLX) FY26 Result Mean for Its Trade and Retail Strategy?",
+    "body": "What Does Beacon Lighting's (ASX:BLX) FY26 Result Mean for Its Trade and Retail Strategy?",
+    "why": "Understanding retail strategy helps anticipate how supply shocks will be priced to consumers.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "type": "News",
+    "companies": [
+      "Beacon Lighting"
+    ],
+    "src": {
+      "t": "Kalkine",
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSkRtcHhWS3J2NjEyLXozQU5Xd1pVakk5aDJqSHVucTdOQmxMR2VIaVFlWnd5ZXk3amxva2I3OW9JeDdiMzhIbjZjVWxtSHF0bnpualBwTmZ2dHBhQ014TlJqVzFzZ3dscUVNTUpfY3lvazhrSjdtSmhJUmNRSVJqUDJkMm5sUXViQ2k1ZlBUektNb0J3X2pxWnFMal9GNTFKWWpHLXJlcVViMjg0ZGMwWUc5MGtOOXpnMmtV?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Beacon Lighting"
+    ]
+  },
+  {
     "id": "u-20261202-canada-eyes-g20-summit-as-window-for-us-tariff-dea",
     "d": "2026-12-02",
     "title": "Canada Eyes G20 Summit as Window for US Tariff Deal, Globe and Mail Says",
@@ -3040,6 +3542,30 @@
       "El Niño",
       "Natural Gas",
       "Supply"
+    ]
+  },
+  {
+    "id": "u-20261202-home-depot-sued-for-keeping-730-million-in-tariff-",
+    "d": "2026-12-02",
+    "title": "Home Depot Sued for Keeping $730 Million in Tariff Refunds",
+    "body": "Home Depot Sued for Keeping $730 Million in Tariff Refunds",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Home Depot"
+    ],
+    "src": {
+      "t": "Law Commentary",
+      "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYnRLWngzMHY4dDlGM0tqcTlOaEVtYXpLMkRxMzNHYjhuSDFFbHU0Yk1ITlNRYWt2cm8yc3AyYTA0LU9GWVQ5ZWl3R1V4TFZQR0ZMYUYxZ3dvZVZTa2R3RV9kMTlrZmNLOXpQYUhiNzl1eUNnbTJDcmkwd25ERFVaTjZUQVFTc1BlTk9YNQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-05T19:03:31.588Z",
+    "auto": true,
+    "orgs": [
+      "Home Depot"
     ]
   },
   {

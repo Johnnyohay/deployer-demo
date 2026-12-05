@@ -881,6 +881,17 @@
     "ref": "u-20261202-new-u-s-tariffs-on-china-goods-sets-up-another-tra"
   },
   {
+    "id": "c-20261207-natural-gas-price-prediction-for-december-7-2026",
+    "d": "2026-12-07",
+    "approx": false,
+    "title": "Natural gas price prediction for December 7, 2026",
+    "why": "A commodities prediction market sets a specific price target for natural gas on this date.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261204-december-7-2026-natural-gas-price-on-dec-7-2026-at"
+  },
+  {
     "id": "c-20261209-china-extends-suspension-of-24-tariff-on-us-import",
     "d": "2026-12-09",
     "approx": false,

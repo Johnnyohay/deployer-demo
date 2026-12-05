@@ -2,10 +2,10 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "The US International Trade Commission finalized tariff codes and exemptions for Proclamation 11052, with the Bureau of Industry and Security clarifying specific criteria before the December 4 deadline. While a potential interim G20 trade deal remains unconfirmed, Mexico's Ambassador is actively seeking Section 301 exemptions on autos and metals, suggesting a possible mid-December agreement. Simultaneously, US companies have sued for $31 billion in tariff refunds, and steel continues to face 50% duties as the new plan tests EU-US relations.",
-    "money": "Target is leading retail investors' focus on tariff refund stories, while Walmart cut prices alongside TJX funding bonuses for 19 companies. US firms are collectively suing for $31 billion in refunds, contrasting with Kubota cutting its buyback program from ¥40 billion to ¥30 billion due to uncertainty over US tariff returns.",
+    "state": "The US International Trade Commission finalized tariff codes for Proclamation 11052 with BIS clarifying exemptions before the December 4 deadline, while a potential mid-December G20 deal remains unconfirmed. The U.S. auto tariff bill is on pace to exceed $100 billion in 2026, and steel continues facing 50% duties as Washington's new plan tests EU-US relations. Meanwhile, US companies are collectively suing for $31 billion in tariff refunds, contrasting with Kubota cutting its buyback program from ¥40 billion to ¥30 billion due to uncertainty.",
+    "money": "Target is leading retail investors' focus on tariff refund stories, while Walmart cut prices alongside TJX funding bonuses for 19 companies. US firms are collectively suing for $31 billion in refunds, whereas Kubota reduced its buyback program from ¥40 billion to ¥30 billion due to uncertainty over US tariff returns.",
     "watch": "The outcome of India-US trade talks and whether a mid-December G20 deal materializes will determine if Section 301 exemptions cover key sectors like autos and polysilicon. Retailers must monitor how specific codes in Proclamation 11052 dictate immediate import cost shifts for goods sourced from Asia and South America.",
-    "briefedAt": "2026-12-04T19:34:34.987Z"
+    "briefedAt": "2026-12-05T19:04:56.426Z"
   },
   {
     "id": "logisticsfreightrates",
@@ -19,9 +19,9 @@
     "id": "retailinventorystockouts",
     "heat": 2,
     "state": "Global energy crises are deepening as efforts to plug supply gaps fail, specifically affecting Mexico's natural gas reserves. Medicine shortages are worsening due to Durban port backlogs, while dairy suppliers adopt touchless retail tech for merchandising support. In travel retail, SKU growth continues to outpace available shelf space.",
-    "money": "WELCORP is winning with record H1 EBITDA driven by strong backlog orders that are currently tempering regional supply-chain risks.",
+    "money": "WELCORP is winning with record H1 EBITDA driven by strong backlog orders that are currently tempering regional supply-chain risks. Australian winemakers are capturing Canadian shelf space after U.S. wine exports plunged 78%.",
     "watch": "Industry leaders will monitor how the deepening energy crisis impacts future resolution of global supply gaps and if shelf space constraints force further SKU reductions in travel retail.",
-    "briefedAt": "2026-11-22T18:16:24.573Z"
+    "briefedAt": "2026-12-05T19:10:15.264Z"
   },
   {
     "id": "geopoliticalsupplyrisks",
@@ -50,26 +50,26 @@
   {
     "id": "portactivityinfrastructu",
     "heat": 3,
-    "state": "Global maritime trade is projected to flatline in 2026 due to geopolitical chokepoint disruptions, while UK vessel delays hit 12-month highs and shipping lines are diverting to Liverpool. In Asia, Chennai's first private terminal celebrates its 25th anniversary despite a recent gate pass cancellation halting operations at its new Mooring Container Terminal, whereas India has approved a $465 million Kamarajar Port project. Meanwhile, Durban port congestion is delaying retail Christmas stock and prompting added security features, while the Suez Canal reopening has triggered European delays.",
-    "money": "Adani Ports is winning by leveraging congestion to exceed 1,000 TEU throughput with a 22% volume rise to 50 MMT in November, whereas Williams-Sonoma absorbs rising freight costs caused by US port delays and expedited shipping needs.",
-    "watch": "Monitor the impact of Tema-Mpakadan rail freight targets on alleviating Ghanaian congestion before it cascades into solar equipment delays, and track whether Nekundi's dismissal of Walvis Bay claims holds up against UNCTAD warnings regarding Ho Chi Minh City logistics potential.",
-    "briefedAt": "2026-12-04T19:38:47.621Z"
+    "state": "Global maritime trade is projected to flatline in 2026 with zero growth, while UK vessel delays hit 12-month highs and major lines divert to Liverpool. Durban port congestion continues delaying retail Christmas stock and prompting added security features, whereas Chennai's new Mooring Container Terminal halted operations after a gate pass cancellation. Adani Ports leveraged this congestion to exceed 1,000 TEU throughput with a 22% volume rise to 50 MMT in November.",
+    "money": "Adani Ports is winning by capitalizing on congestion to surge cargo volume to 50 MMT, while Williams-Sonoma absorbs rising freight costs and expedited shipping expenses caused by US port delays.",
+    "watch": "Monitor the impact of Tema-Mpakadan rail freight targets on alleviating Ghanaian congestion before it cascades into solar equipment delays, and track whether Chennai's Mooring Container Terminal resumes operations following its gate pass cancellation.",
+    "briefedAt": "2026-12-05T19:09:40.575Z"
   },
   {
     "id": "freightlinesshipping",
-    "heat": 3,
-    "state": "Trans-Pacific and Asia-US East Coast rates remain elevated despite a weekly decline, with the latter exceeding $10,000 per container. UNCTAD forecasts zero growth in 2026 due to simultaneous chokepoint disruptions, while service reliability is now cited as the top ocean freight risk over capacity. Shippers are bracing for a bunker price rise next quarter alongside potential supply chain reliability threats.",
+    "heat": 4,
+    "state": "Trans-Pacific and Asia-US East Coast rates remain elevated despite a weekly decline, with the latter exceeding $10,000 per container. UNCTAD forecasts zero growth in 2026 due to simultaneous chokepoint disruptions, while service reliability is now cited as the top ocean freight risk over capacity.",
     "money": "Great China Metal Ind. is winning with first-three-quarter profits surging 49% and EPS at NT$1.43, whereas Ta Chen Stainless Pipe saw gross margins eroded by 8 percentage points from soaring freight costs.",
     "watch": "New U.S. tariffs on China goods are proposed to restore emergency rates struck down by the Supreme Court, which could lift ocean freight rates on the busiest trade lane. Ocean freight spot rates are projected to fall 30% by 2027 as fleet capacity outpaces trade demand.",
-    "briefedAt": "2026-12-04T19:37:05.985Z"
+    "briefedAt": "2026-12-05T19:08:30.534Z"
   },
   {
     "id": "regionalsupplychains",
     "heat": 3,
     "state": "Zimbabwe has mandated local miner sourcing and added a 15% tax component, threatening a 2027 ban on 1.4 million tonnes of stockpiled material via a new sulphate-based export tax; Maputo Port is expanding with a $200 million container terminal to strengthen regional trade, though power transformer sourcing remains globalized despite Ukraine's capacity to supply over 50% of reconstruction materials domestically; Azerbaijan increased tea imports by 8.8% as domestic production declined, while Kyrgyzstan plans to increase domestic production and reduce import dependence.",
     "money": "Kraft Heinz is winning by securing Egypt as a regional export hub targeting 100% local tomato sourcing, while Guinness Nigeria and South Korea's MFDS are capitalizing on domestic production mandates for industrial competitiveness and essential medicines respectively.",
-    "watch": "The outcome of upcoming US elections regarding strategic tariffs will determine nearshoring factory growth and Thai energy producers' ability to secure lower rates for data center expansion, alongside the resolution of Zimbabwe's potential 2027 lithium export ban.",
-    "briefedAt": "2026-12-03T13:12:09.940Z"
+    "watch": "Zimbabwe's potential 2027 lithium export ban resolution and the outcome of upcoming US elections regarding strategic tariffs will determine nearshoring factory growth and Thai energy producers' ability to secure lower rates for data center expansion.",
+    "briefedAt": "2026-12-05T19:07:21.977Z"
   },
   {
     "id": "retailstrategypricing",
@@ -77,6 +77,6 @@
     "state": "Truckload demand has retreated to the 13th percentile while intermodal rates remain elevated at the 65th percentile, with SONAR's Pricing Power Index falling to 66 as Thanksgiving slowed freight volumes. FedEx and UPS are deploying another 5.9% average price increase, whereas DHB revenue fell 52% due to shipment disruptions driving margin compression. Global supply chain disruptions in phosphorus and copper wire exports are hindering cost pass-throughs despite tariff refunds helping Lowe's avoid total margin collapse.",
     "money": "Lowe's is winning by leveraging Pro-Gro digital gains to capture market share and beat earnings expectations, whereas DHB faces an Adjusted EBITDA loss from severe shipment disruptions and luxury retailer Cettire is the only one climbing double digits.",
     "watch": "Monitor whether Brazil's proposed tariffs shift market share between China and India suppliers, and observe if high premiums on copper wire exports force retailers to pull back pricing power.",
-    "briefedAt": "2026-12-03T13:16:07.485Z"
+    "briefedAt": "2026-12-05T19:06:09.748Z"
   }
 ]

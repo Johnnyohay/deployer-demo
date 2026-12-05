@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-05",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "23 new stories since the last brief. The busiest areas: trade policy & tariffs and freight lines & shipping.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "China, US trading partners hit back at Trump’s new tariff plans",
+      "what": "China, US trading partners hit back at Trump’s new tariff plans",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261205-china-us-trading-partners-hit-back-at-trump-s-new-"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Major shipping lines turn to Liverpool as port congestion puts pressure on UK supply chains",
+      "what": "Major shipping lines turn to Liverpool as port congestion puts pressure on UK supply chains",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261204-major-shipping-lines-turn-to-liverpool-as-port-con"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "National Fuel Seeks Approval to Expand Natural Gas Supply to Shippingport Power",
+      "what": "National Fuel Seeks Approval to Expand Natural Gas Supply to Shippingport Power",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261204-national-fuel-seeks-approval-to-expand-natural-gas"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "Great Eastern Shipping Company Ltd is Rated Strong Buy",
+      "what": "Great Eastern Shipping Company Ltd is Rated Strong Buy",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261204-great-eastern-shipping-company-ltd-is-rated-strong"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "Tighten chip supply chain, Titus says",
+      "what": "Tighten chip supply chain, Titus says",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261205-tighten-chip-supply-chain-titus-says"
+    }
+  ],
+  "watch": {
+    "h": "Interim Trade Deal with U.S. Could Be Announced at G20",
+    "why": "Around December 5. Sources suggest an interim trade agreement might be finalized during the upcoming G20 summit."
+  },
+  "idea": {
+    "h": "geopoliticalsupplyrisks",
+    "why": "Track the shifting trade agreements between India, China, and Canada to predict which commodity imports (like canola oil or lithium) will face sudden duty increases. While new deals like the $400M Canada-China pact are expanding, specific items still face massive tariffs (e.g., 165% on Scotch), creating unpredictable supply shocks for retailers dependent on these regions."
+  },
+  "auto": true
+}
