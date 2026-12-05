@@ -1,0 +1,68 @@
+# The data desk: the numbers behind the news, refreshed every day from public sources that need
+# no account. Each series belongs to a theme (an id from topic.yaml) so its page can show it.
+# kinds: fred (a FRED code), worldbank (indicator + country), csv or json (any public URL).
+
+series:
+  - id: retail-sales
+    name: US retail sales (excl. food services)
+    unit: $M
+    theme: retailstrategypricing
+    why: The demand side of every supply decision; a slowdown here shows up in orders weeks later.
+    better: up
+    source: { kind: fred, code: RSXFS }
+
+  - id: retail-inventory-ratio
+    name: Retailers' inventories to sales
+    unit: ratio
+    theme: retailinventorystockouts
+    why: Months of stock on hand; a falling ratio is the earliest sign of stockouts, a rising one of discounting ahead.
+    better: neither
+    source: { kind: fred, code: RETAILIRSA }
+
+  - id: import-prices
+    name: US import price index (all commodities)
+    unit: index
+    theme: tradepolicytariffs
+    why: What imported goods cost before duties; tariff and currency moves pass through to landed cost here.
+    better: down
+    source: { kind: fred, code: IR }
+
+  - id: deep-sea-freight
+    name: Deep sea freight producer prices
+    unit: index
+    theme: logisticsfreightrates
+    why: What ocean carriers charge; it leads shelf prices by one to three months.
+    better: down
+    source: { kind: fred, code: PCU483111483111 }
+
+  - id: brent
+    name: Brent crude oil
+    unit: $/bbl
+    theme: commoditymarkets
+    why: Fuel is the biggest swing cost in freight, packaging and store operations.
+    better: down
+    source: { kind: fred, code: DCOILBRENTEU }
+
+  - id: imports-china
+    name: US goods imports from China
+    unit: $M
+    theme: regionalsupplychains
+    why: How fast sourcing is actually moving away from China, beyond the announcements.
+    better: neither
+    source: { kind: fred, code: IMPCH }
+
+  - id: imports-mexico
+    name: US goods imports from Mexico
+    unit: $M
+    theme: regionalsupplychains
+    why: Nearshoring in numbers; it rises as sourcing shifts closer to the US.
+    better: neither
+    source: { kind: fred, code: IMPMX }
+
+  - id: world-port-traffic
+    name: World container port traffic
+    unit: TEU
+    theme: portactivityinfrastructu
+    why: The total volume moving through the world's ports, the backdrop for congestion and rate swings.
+    better: up
+    source: { kind: worldbank, indicator: IS.SHP.GOOD.TU, country: WLD }
