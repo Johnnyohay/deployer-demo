@@ -355,3 +355,6 @@ ask:
         - "{company} vs {company}"
         - "{scope} industry response"
         - "{entity} market share"
+learn:
+  goal: understand how ocean freight pricing and chokepoints feed into landed cost, well enough to challenge our suppliers' quotes
+  level: intermediate

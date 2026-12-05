@@ -1,0 +1,6 @@
+# Public pages and PDFs to learn from. Each is read like a file in library/.
+# Add one with a "Change my setup" issue (paste the link) or `deployer library --add <url>`.
+
+links:
+  - url: https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf
+  - url: https://unctad.org/system/files/official-document/rmt2024_en.pdf
