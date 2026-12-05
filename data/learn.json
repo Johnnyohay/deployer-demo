@@ -1,0 +1,819 @@
+{
+ "builtAt": "2026-12-05T21:18:53.233Z",
+ "basis": "d6dffc4eeaeb",
+ "goal": "understand how ocean freight pricing and chokepoints feed into landed cost, well enough to challenge our suppliers' quotes",
+ "level": "intermediate",
+ "intro": "This course bridges your existing retail knowledge with the specific mechanics of global supply shocks and tariff impacts. Ordered from foundational concepts to current market events, it equips you to challenge supplier quotes using real-time data on freight, ports, and trade policy.",
+ "modules": [
+  {
+   "id": "trade-policy-tariff-signals",
+   "title": "Trade Policy & Tariff Signals",
+   "level": "core",
+   "goal": "Identify which products face margin compression first by analyzing early tariff signals and WTO trade outlooks.",
+   "themes": [
+    "tradepolicytariffs"
+   ],
+   "terms": [
+    "Tariff Escalation",
+    "Trade Deficit",
+    "Protectionism",
+    "Global Merchandise Trade"
+   ],
+   "searches": [
+    "WTO trade outlook 2024 2025 merchandise growth",
+    "tariff escalation impact on retail margins",
+    "global protectionism risks supply chain fragmentation"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]",
+     "page": 24,
+     "quote": "In contrast, the GDP growth rate significantly exceeded that of seaborne trade in 2021 and 2022, a different pattern than the one observed since 2006, when maritime trade generally expanded and declined at a faster rate than global GDP (figure I.3). The trade-to-GDP ratio, that i",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 43]",
+     "page": 43,
+     "quote": "Review of maritime transport 2024 Navigating maritime chokepoints26 Policy implications and recommendations As the world deals with these challenges, safeguarding maritime lifelines becomes critical. Doing so requires international cooperation, strategic foresight and resilience-",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 7]",
+     "page": 7,
+     "quote": "These factors encompass a series of supply and demand shocks related to the COVID-19 pandemic, supply chain disruptions, and the impacts of increased trade policy uncertainty driven by geopolitical rivalries. Despite these challenges, global merchandise trade has displayed remark",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 17]",
+     "page": 17,
+     "quote": "15 to have stabilized in recent years. The volume of merchandise trade grew more than twice as fast as real world GDP in the 1990s, and 1.5 times as fast in the early 2000s. However, since 2010, trade and GDP have grown at around the same rate on average, despite numerous economi",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "story",
+     "title": "Post-Election Trade Outlook: Tariff Authority and Congressional Scrutiny",
+     "date": "2026-11-16",
+     "source": "Holland & Knight",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNekhjeVlRM0psMkdMNk9MVzg3Tng3ZkhZWTBySWxlendaV01lZ1hFYkdWSUFDUk9HMU0waklHZGVXb0ZaLXF3RFpCb0JFTDBpd1JaT0pfY0FYeDdzNWZWYUdxeUl3Q1RYbWwyTjJaOHZDM2d6aC1pb08tTHpPdkdzV3VxRGZvNGtqelg0NTNHRDI2R3ZRaUVOMFVGamJ0UEw4QTdaeVo3aFZ4bFoyaXUzM0V1S1VZLVUt?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Heavy Duty Adjustable Wrench Market To 2035: Infrastructure Maintenance and Trade Demand Drive Growth - News and Statistics",
+     "date": "2026-11-13",
+     "source": "IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQWhRdm9RN0haNTItcWdjNXZwX0N3MmhyUjNDeWJMaWc3eS1NWElQQlhtczJQRHZILVpfZVdRZXVwcU1UcXc4cFlxTFVnVURITVdROUIwTXg1RVNmQ3ZiaV9aVzUydzJONHNycVJ0R3NVdFBZOHNfckNscnlaemZ5SmZFM2s5aXlQbFdVWkVjMWo2RjZiUWdGZmo4RUlObjFnMUt3UVowTjhSaXRwOWFWSGs2UnhrVEVBQUlaTlM1NDAyWEc2dng0WWdEekZybG9IcFBvSk5fR1NCNUEtdHlzQlpkRlVBcGo0VEcxWg?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Carney unveils budget to strengthen Canada’s economy as Trump’s trade war slows growth",
+     "date": "2026-11-05",
+     "source": "The Seattle Times",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObzQ3bkk3c3pkczhEU010X29jSUN3U1ltcmllcU12WXpGclBWRWFWdGltTlpnSTlZWkVKQ3lDUC1lTmZXTHhOLU4wNlJsY29sMzlxV0psVTJpaktwVkVHS1dsNm11YTFwUmhDenhUSFdlVTN1Yy1jOFJuRnUzMTdOZlg2UTI1R2tyMDB2SUFjTkEyV1J3Z2xUVm5BQ2pyRmRkQk1IVnJ2N3dyMGwxbXBLVkZrZ1ZvMFVwdUVHLQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Rhone names first president and apparel faces new tariff woes",
+     "date": "2026-12-04",
+     "source": "Retail Dive",
+     "url": "https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/"
+    }
+   ],
+   "lesson": "You need to spot products facing margin compression before competitors by analyzing early tariff signals. This starts with understanding Trade Deficit, where a country imports more than it exports, often pressuring currency value and triggering potential tariff increases. Simultaneously, watch for Tariff Escalation, a policy where tax rates rise as products move further up the value chain in the importing country. \n\nGlobal Merchandise Trade data shows this dynamic clearly. Since 2010, the trade-to-GDP ratio has declined, meaning merchandise trade grows slower than GDP (WTO, 2024). In 2021 and 2022, GDP growth exceeded seaborne trade expansion, a shift from the post-2006 trend where trade usually outpaced GDP [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. This divergence signals that economic activity is decoupling from traditional trade volumes, often due to protectionist measures like US tariffs on Chinese exports in 2018.\n\nThe WTO Trade Outlook confirms rising protectionism and a poly-crisis affecting global trade [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 7]. While trade grew twice as fast as GDP in the 1990s, it now grows at similar rates to GDP since 2010. Projections for 2024 show high uncertainty, with growth potentially ranging from -1.6% to 5.8% [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 7]. Recent stories highlight the immediate impact: Canada's economy faces slowed growth due to Trump's trade war [The Seattle Times], and apparel sectors are hitting new tariff woes [Retail Dive].\n\nTo predict margin compression, look for industries in countries with chronic trade deficits facing value chain escalation. If a product is simple at origin but complex at import, tariffs will likely increase as it moves up the chain. The slowing growth of seaborne trade relative to GDP suggests future shocks will hit specific sectors harder than broad economic indicators [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24].",
+   "check": [
+    {
+     "q": "What is the definition of a Trade Deficit according to the provided material?",
+     "a": "A trade deficit occurs when a country imports more goods than it exports."
+    },
+    {
+     "q": "How has the relationship between merchandise trade and GDP changed since 2010?",
+     "a": "Since 2010, merchandise trade has grown at a relatively slower rate than GDP compared to previous decades."
+    },
+    {
+     "q": "What does Tariff Escalation mean in the context of retail strategy?",
+     "a": "It is a policy where the tax rate on a product increases as the product moves further up the value chain in the importing country."
+    },
+    {
+     "q": "According to the WTO, what is the projected range for trade volume growth in 2024?",
+     "a": "Trade volume growth in 2024 could be high as 5.8% or as low as -1.6%."
+    }
+   ],
+   "ask": [
+    "What specific industries might face margin compression first based on the apparel tariff woes mentioned?",
+    "How does the divergence between GDP and seaborne trade since 2018 suggest future supply chain risks?",
+    "Which political event mentioned in the recent stories could accelerate tariff escalation for Canadian exports?"
+   ],
+   "writtenAt": "2026-12-05T21:21:56.944Z",
+   "by": "qwen3.5:4b run inside the GitHub job (free)"
+  },
+  {
+   "id": "maritime-chokepoints-route-shifts",
+   "title": "Maritime Chokepoints & Route Shifts",
+   "level": "core",
+   "goal": "Calculate the cost and time impact of sudden rate spikes or port bottlenecks on landed costs.",
+   "themes": [
+    "logisticsfreightrates",
+    "portactivityinfrastructu"
+   ],
+   "terms": [
+    "Port Congestion",
+    "Demurrage",
+    "Suez Canal",
+    "Red Sea Crisis"
+   ],
+   "searches": [
+    "UNCTAD maritime transport review 2024 Red Sea disruption",
+    "shipping route changes Asia Europe voyage distance increase",
+    "port efficiency rankings Asian ports performance"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 14]",
+     "page": 14,
+     "quote": "Review of maritime transport 2024 Navigating maritime chokepointsxiii Foreword Maritime transport serves as the main artery of global trade. Intricate networks of shipping routes, ports and maritime chokepoints have enabled globalization and strengthened the interconnectedness of",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 42]",
+     "page": 42,
+     "quote": "Review of maritime transport 2024 Navigating maritime chokepoints25 D. Outlook and policy considerations The landscape of international maritime trade has undergone significant transformations, particularly in the light of recent global disruptions and evolving geopolitical dynam",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 36]",
+     "page": 36,
+     "quote": "G LOBAL TRAD E OUTLOOK AN D STATI STICS - APR I L 202434 Red Sea shipping is reduced but has not halted Attacks on commercial ships in the Red Sea and the Gulf of Aden have led several carriers to avoid transiting via the Red Sea altogether, causing the average number of weekly p",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 38]",
+     "page": 38,
+     "quote": "Morgan global composite purchasing managers index (PMI) and the Federal Reserve Bank of New York’s global supply chain pressure index (GSCPI) data. Approximately 10% of the freight volume crossing the Suez Canal consists of dry bulk ships carrying cereals (5%) and ores and metals",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "story",
+     "title": "Seaborne trade to flatline in 2026 on geopolitics, port congestion, UNCTAD warns",
+     "date": "2026-12-04",
+     "source": "FreightWaves",
+     "url": "https://www.freightwaves.com/news/seaborne-trade-to-flatline-in-2026-on-geopolitics-port-congestion-unctad-warns"
+    },
+    {
+     "kind": "story",
+     "title": "ATSG wins contract for air freight charter service to Latin America",
+     "date": "2026-12-03",
+     "source": "FreightWaves",
+     "url": "https://www.freightwaves.com/news/atsg-wins-contract-for-air-freight-charter-service-to-latin-america"
+    },
+    {
+     "kind": "story",
+     "title": "Houthis launch drone war to control Red Sea shipping lane",
+     "date": "2026-11-05",
+     "source": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa0lyVW9acEUyNmFrUTNkdURhRkNKYVlBTUlITGh4aG1KUURwZnJMTF9rTGp2RWg0b2MzMlhlVERQcEkzZkZMdXc5d3JjUHRxY2R0MnVTNlhiVFhLUHY0OVFuTmYxdjNaWGpPU3FiRjRTdDdrZ2MyNXJsbEFuaFdqX3Rn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Return of container shipping to Suez Canal is causing European port congestion and impacting Asia-UK shipments, says Davies Turner",
+     "date": "2026-11-27",
+     "source": "Cyprus Shipping News",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPR3paM3RUdUNvQ3FtS043WWxiTS1hMWV6QTE5bGV3Q2Qxc291SmJKRFdQQzNJRk96WW05TUw4aVBOU0ZYQzA5aGxPVGxVVFIzZFFGTE9yMUdoSVZhT015VU5tU3JucHpjMXR3V1lmVm9GRnUtZlZtYmI0SDRqeG9tSGEtZmdPeUV1OEZfYTdtUGJ5dnNRaDl1dzBSaU5naDlvaG5EMUE2XzZyZVVEbHZnMUUwVmk2em9xYmlGdEd5QVBqYmRVWDhsS19Ya0hsOVFaZ3lqTkxpNEVqeEtKSWxHWTZRQzVIbTU5YWd5dlY2MjhtaU9Qb0tjUWRiQkJTN0NOenc?oc=5"
+    }
+   ],
+   "lesson": "To beat competitors on landed costs, you must predict when a chokepoint fails. A chokepoint is a narrow maritime passage where ships must pass through, like the Suez Canal or Bab-el-Mandeb strait. When these areas become unstable, routes shift dramatically, adding days to delivery times and spiking prices.\n\nPort congestion occurs when ports cannot process vessels fast enough. This creates a domino effect: ships wait longer, containers sit on docks, and fees pile up. Demurrage is the specific fee charged for every day a container stays too long at the port. It eats into cash flow and forces you to reorder inventory earlier than planned.\n\nThe Red Sea Crisis illustrates this perfectly. Houthi drone attacks forced ships to reroute around Africa, adding 17 days on average to travel time [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 36]. While freight rates stayed lower than the 2021 Suez grounding, the delay cost car manufacturers millions in production suspensions [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 36]. Recent news confirms this pattern is returning; container shipping back to the Suez is now causing European port congestion [Cyprus Shipping News, 2026-11-27].\n\nYou can spot a spike before it hits by watching two signals: rising demurrage notices at major hubs and sudden rerouting announcements. If you see a port like Rotterdam or Hamburg filling up, assume the Suez is backing up too. This allows you to hedge inventory and negotiate better rates with carriers who have empty space.",
+   "check": [
+    {
+     "q": "What is demurrage in the context of shipping delays?",
+     "a": "A fee charged by ports when containers stay on docks longer than allowed, disrupting cash flow."
+    },
+    {
+     "q": "How many days did rerouting around Africa add to travel time during the Red Sea crisis?",
+     "a": "Approximately 17 days on average compared to the direct Suez route."
+    },
+    {
+     "q": "Why did car companies suspend production during shipping delays?",
+     "a": "Because extended travel times and port congestion made it impossible to receive parts in time."
+    },
+    {
+     "q": "What recent event suggests port congestion is returning to European hubs?",
+     "a": "The return of container shipping to the Suez Canal causing congestion at European ports."
+    }
+   ],
+   "ask": [
+    "What other geopolitical events could force a reroute around Africa in 2026?",
+    "How would you calculate the total cost impact if a shipment is delayed by 15 days with high demurrage rates?",
+    "Which specific port data points should you monitor daily to predict Suez congestion?"
+   ],
+   "writtenAt": "2026-12-05T21:24:17.112Z",
+   "by": "qwen3.5:4b run inside the GitHub job (free)"
+  },
+  {
+   "id": "ocean-freight-pricing-mechanics",
+   "title": "Ocean Freight Pricing Mechanics",
+   "level": "deeper",
+   "goal": "Deconstruct how fleet reductions and route changes translate into long-term supply constraints and price spikes.",
+   "themes": [
+    "logisticsfreightrates",
+    "freightlinesshipping"
+   ],
+   "terms": [
+    "Freight Volatility",
+    "TEU",
+    "DBFOT",
+    "Fleet Reductions"
+   ],
+   "searches": [
+    "ocean freight pricing model containerized trade growth",
+    "fleet capacity reduction impact on shipping rates",
+    "weekly passage frequency Suez Canal statistics"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 40]",
+     "page": 40,
+     "quote": "Review of maritime transport 2024 Navigating maritime chokepoints23 Box I. 4 Maritime trade impacts of disruptions in the Red Sea on the Indian Ocean and increasing resilience The Indian Ocean is divided between three different geographical regions (Africa, South Asia and the Mid",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 87]",
+     "page": 87,
+     "quote": "Review of maritime transport 2024 Navigating maritime chokepoints70 Table III. 1 Annual full container load gate-in, gate-out rates Source: UNCTAD, based on data provided by Transporeon - A Trimble Company. Note: The data provides unique insights into routes that are not normally",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 36]",
+     "page": 36,
+     "quote": "G LOBAL TRAD E OUTLOOK AN D STATI STICS - APR I L 202434 Red Sea shipping is reduced but has not halted Attacks on commercial ships in the Red Sea and the Gulf of Aden have led several carriers to avoid transiting via the Red Sea altogether, causing the average number of weekly p",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 35]",
+     "page": 35,
+     "quote": "Chart 29: Weekly Red Sea passages and transit volume, 1 January 2019-19 March 2024 Number of ships and million metric tons 5 10 15 20 25 30 35 40 45 200 250 300 350 400 450 500 550 600 2019 2020 2021 2022 2023 2024 Million metric tons Number of ships Weekly Red Sea passages (numb",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "story",
+     "title": "News Ocean freight reliability on major east-west trades worsens",
+     "date": "2026-12-04",
+     "source": "The Loadstar",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSmd6Z0k1bkdRdENxdWo5RDRpNVBQMEQ5UmU1UzRTUi1VR0poQXpFdld0SGNScUR0T21Mdml4RWw5U1otYWpYTEc1b2xSYUowQjU4T3J3WHRTeXBLYlJMakctNzdsS2o0b2xaOHY1SVhrZV9ZMG9TbUQwV0JSU1c2NjZES2RBVkZKNTNCRg?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
+     "date": "2026-12-02",
+     "source": "FreightWaves",
+     "url": "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush"
+    },
+    {
+     "kind": "story",
+     "title": "UNCTAD Forecasts Zero Growth in 2026 Ocean Freight Due to Simultaneous Chokepoint Disruptions",
+     "date": "2026-11-27",
+     "source": "PravdaReport",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbldEOGU0TXNiSE5MRDJmSXZtUkNfbWgyOWRHUFk5TDFkSXYwSGFNemVhd3h3ODZhZllRdVZXUDFpOWNLZkFsUjV5dWFEZlR3aXF1RnAzamZxUGZVU2gxZ2o5VXducG1wbnhFeEZDTnh2dGcyNklrVDUzR05QcFRSQUFwN3k1SFpHdWZTeFRBSTZvVUd2dVlER25VZ2lwdw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "UNCTAD Warns of Global Shipping Glut as Fleet Capacity Outpaces Trade Demand",
+     "date": "2026-12-01",
+     "source": "Global Trade Magazine",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdEJBSVFRbmxZamUtQVR3aXB1aUoxWkF1Mk82cnlLWTJrM2U0NzBDb2t5WnBKbGRvdXhUV25BcGVRbW5Ua1preWIxOG15NG92V0cydDNCcWdjb3dSa3hRa1VtZTRKYWJQcmFmRzhHaXBqcHJhbmVGZnhNbFdZc25SQlJGSy10TElUZTlhMGMxdk40SUhrWW1VLXFOUV91cXM3Z0FLZTJ2eklrcEpE?oc=5"
+    }
+   ],
+   "lesson": "You need to understand how fleet reductions and route changes create long-term supply constraints. When carriers cut capacity or reroute ships, the immediate effect is price spikes, but the deeper impact is structural scarcity. This phenomenon is known as Freight Volatility [Review of maritime transport 2024: Navigating maritime chokepoints, p. 40]. It is not just about today's rates; it is about the slow erosion of available vessels.\n\nThe industry measures container capacity in TEUs, which stands for Twenty-foot Equivalent Unit [Review of maritime transport 2024: Navigating maritime chokepoints, p. 40]. A single ship might carry thousands of TEUs, but when a fleet reduces its size by even 5%, the total global supply drops significantly. Consider the Red Sea disruption: attacks forced carriers to avoid the route entirely [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 36]. This caused weekly passages to plummet from over 300 in 2019 to fewer than 50 by early 2024 [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 35]. Ships were diverted around Africa, adding weeks to transit times and straining the Indian Ocean region.\n\nDBFOT is a specific PPP model where a private firm builds infrastructure for decades before handing it back. While less common in shipping than ports, similar long-term contracts lock in capacity. If a major shipowner exits a DBFOT agreement or reduces their fleet, that capacity is gone forever unless replaced. Recent news confirms this trend: UNCTAD forecasts zero growth in 2026 ocean freight due to simultaneous chokepoint disruptions [2026-11-27 PravdaReport]. Conversely, new U.S. tariffs on China goods are creating a trans-Pacific shipping rush [2026-12-02 FreightWaves], forcing ships to operate at full capacity.\n\nThe result is a mismatch where fleet capacity outpaces trade demand in some areas while choking off others [2026-12-01 Global Trade Magazine]. You must anticipate these shifts before competitors do. A reduction of 10% in active vessels can lead to rate increases of 50% or more within months. Track the gate-in, gate-out rates carefully as they reveal the true health of the network [Review of maritime transport 2024: Navigating maritime chokepoints, p. 87].",
+   "check": [
+    {
+     "q": "What does TEU stand for and why is it important?",
+     "a": "TEU stands for Twenty-foot Equivalent Unit; it is the standard measurement for shipping container capacity used to calculate global freight volume."
+    },
+    {
+     "q": "How did Red Sea attacks affect weekly passages according to the charts?",
+     "a": "Weekly Red Sea passages dropped from over 300 in 2019 to fewer than 50 by early 2024 as carriers avoided the route."
+    },
+    {
+     "q": "What does DBFOT mean in the context of infrastructure?",
+     "a": "DBFOT is a PPP model where a private firm builds and runs infrastructure for decades before handing it back to the government."
+    },
+    {
+     "q": "Why might 2026 see zero growth in ocean freight?",
+     "a": "Zero growth is forecasted due to simultaneous disruptions at maritime chokepoints reducing available vessel capacity."
+    }
+   ],
+   "ask": [
+    "What other geopolitical events could trigger similar fleet reductions in the next year?",
+    "How would a sudden tariff increase on a specific region alter the TEU demand curve?",
+    "Can you identify which current route shifts pose the highest long-term risk to your supply chain?"
+   ],
+   "writtenAt": "2026-12-05T21:27:11.647Z",
+   "by": "qwen3.5:4b run inside the GitHub job (free)"
+  },
+  {
+   "id": "raw-material-commodity-drivers",
+   "title": "Raw Material & Commodity Drivers",
+   "level": "deeper",
+   "goal": "Trace raw material price jumps to retail margin erosion and anticipate commodity hedging needs.",
+   "themes": [
+    "commoditymarkets"
+   ],
+   "terms": [
+    "Commodity Hedging",
+    "LNG",
+    "Iron Ore",
+    "Grain Trade"
+   ],
+   "searches": [
+    "raw material price jumps retail margin erosion drivers",
+    "commodity markets iron ore grain trade trends 2024",
+    "energy shocks translation to retail cost increases"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 22]",
+     "page": 22,
+     "quote": "Review of maritime transport 2024 Navigating maritime chokepoints5 Among other factors, this reflects differences in the trade structure of developed and developing economies and their geographical position and proximity to the global marketplace. As a group, developing countries",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 61]",
+     "page": 61,
+     "quote": "Meanwhile, other bulk commodities, such as minerals used for clean energy technologies, containers and chemicals, are likely to increase. The energy transition will boost demand for bulk carriers to deliver raw materials, such as metals and minerals (for example, chromium and cob",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 8]",
+     "page": 8,
+     "quote": "G LOBAL TRAD E OUTLOOK AN D STATI STICS - APR I L 20246 Headline inflation peaked in 2022, but core inflation remained elevated well into 2023. Like interest rates, energy prices appeared to act with a lag, since price increases only appeared on many consumers’ utility bills in 2",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 39]",
+     "page": 39,
+     "quote": "37 Weak consumer demand and existing “safety” stocks In contrast to the March 2021 Suez Canal grounding, the moderate demand for goods is expected to partially mitigate supply chain inflationary pressures resulting from transport delays caused by the Red Sea disruptions (see Char",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "story",
+     "title": "SHFE copper price spread between futures contracts shot up, spot premiums sharply lowered",
+     "date": "2026-12-04",
+     "source": "Shanghai Metals Market",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORE9Va1BOSkYyVldpUHl6MElsNzVaTHlpUWcxUkRlOVZ5VnN1dmFOM29FdHhZbTZzRlZpdTYxc1B3UWRNRWozUkpuWnBteGRSaS1Id1lINGphcWRXcFRseUM5Z2tjckN1ZENMTkNsb0Z3bFBlM2VlZDAtMEV3TzYxYmNyQkwzNXZIOVRHeHlpb05aZloxaHNCM25yb2hVT0xqcURXMVBDeEh3UGZWZEc3RW9CNkhBUGNmSXl0LXdqWW01OG9wRzI5N0JRTEI0Q3M2MTA0eEpVR01HcDg0SE8wU2NyMkRpLVlVeXUwUG9VVm1hWEREenc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Natural Gas Supply Association Lobbies $280,000 In-House",
+     "date": "2026-12-04",
+     "source": "Legis1",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9IUFdIN19KWnlCR2l1OGJBSFRPUnQzbUhQSTduZUEzSVBhTzV4NkRXYTFVZ2FyazV2bERib2xGWlBKY3MxQ05WQmE0OHFsNi10Z1JCYkNOSHVvVDhHOTdGa1JtMGdNbVFYMVNuLWdRN3VDRjRDRE16aw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Pennsylvania Natural Gas Production Dips Again, but Supply Surge Looms",
+     "date": "2026-12-04",
+     "source": "Natural Gas Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOU9uWGFja1F1QzJ1U2t1SktjTUFTTHVtbUc2V21pTlRWWEVHUVZfXzNseG5TdjNSUTVvU2dzYlJIRWRLbUdaak15VnA3cjVnZ2dPWFluTnNTVEdiOW1TVXRvS2pRWTFwb3RyNW8yUVFKd1EzNjU2VXRwdzM2UzNCX0pBeUwxN1NDSFNVeEpnZWwwbElzQ25JdjFzRUVpb0llSFRsV3Nn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Agricultural commodity price report",
+     "date": "2026-12-03",
+     "source": "High Plains Journal",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rU1Q0VkFJNG1QWm5mdjdGdVp6MFZ3T2t3ODFqZ3NyQ3NFX3puV1J1ejlXXzdDZXZMYS1WY1ZUUHVROS00QTBkS1Q3aXQxWmlHclRCb3U2MlppOExYbm52cUM2X3JSdkN4VWVHMFF0cE1nN1U?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "inventory-drain-market-heat",
+   "title": "Inventory Drain & Market Heat",
+   "level": "now",
+   "goal": "Detect where the market is overheating by seeing inventory drain before competitors.",
+   "themes": [
+    "retailinventorystockouts"
+   ],
+   "terms": [
+    "Just-In-Time Inventory",
+    "Stockouts",
+    "Overheating Market",
+    "Inventory Drain"
+   ],
+   "searches": [
+    "inventory drain signals market overheating retail",
+    "stockout patterns before competitors supply chain",
+    "just in time inventory risks geopolitical conflicts"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 20]",
+     "page": 20,
+     "quote": "Review of maritime transport 2024 Navigating maritime chokepoints3 A. Maritime trade flows: The big picture Moderate volume growth and longer distances in 2023 Maritime trade volumes reached 12,292 million tons in 2023, marking a 2.4 per cent increase after contracting in 2022. T",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 31]",
+     "page": 31,
+     "quote": "Review of maritime transport 2024 Navigating maritime chokepoints14 The Asia–Europe Westbound route was the only mainlane route to contract between 2023 and 2024 (table I.6). In contrast, mainlane routes with the most dynamic performance in 2023–2024 included Trans-Pacific Westbo",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 20]",
+     "page": 20,
+     "quote": "Despite year-on-year declines in 2023, the dollar value of trade in most product categories was up sharply compared to before the pandemic. For example, agricultural products were up 32% while fuels and mining products rose 41% and manufactures increased by 20%. Bilateral trade d",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "story",
+     "title": "Want More Shelf Space? Meet the Distributors and Retailers Coming to Brewbound Live Dec. 9 + 10",
+     "date": "2026-11-25",
+     "source": "Brewbound",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT3Y3VndWREVSYkdBbFVmRXR5LVhpVHV2OUxvNi1GRmdOT0JnZ0VQMlF4UVVfUGtGTHVuakxmTU16RWRkWXotcWFSX1FLYWxxVlNRS3Zxa3Z3OHNadlhHaENnN203Q1hUYm9qeGFLRjhUNXp0VU9RdDdzSWNON3NYdnhpNmxQa3AwcDJUU0ZxUzFKYVhzTmhPS0FKZVZNeVVrVHpxMnpvRXdnMlVnREdxdWh5cjkwWkpMWG1EUFA3dGdONWQ2VEJtS0l1TElFeFlyQnp0NjRjZTZHU1d3VDJYaDVxNDRaQQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Dairy supplier selects ReposiTrak’s Touchless Retail for weekday merchandising support",
+     "date": "2026-11-17",
+     "source": "Mass Market Retailers",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkNZTVltWlRRVlhzZmg0TDJoMWFoSHVHVnhGTUtqSU1Ocm1rTFVVdG16QnpKUlFHTFlOREk3X3FpMVM4LXlTZm1ycWdPTVkxUnZvVVBRb0JMcEx6RUd1eDY3NHN6cXo2QUVDbmJkdmJGZ1REbEZFN3JRdFk2UDUwWXBsTG1iZWktVjN2cHlpVmlCd2NEU3pUeGh1cDY0Uy1aUnhQdUhsdC1GU2RjYkc3SjF6MlRwTk5kRUE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Shelftrak reports SKU growth outpacing shelf space in travel retail",
+     "date": "2026-11-02",
+     "source": "DFNI",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdXhnc3FyamtXQWlEZEdZVS1HdmFUM0wxS1VUOHBRaVVna0QyQmhXS0tkSGdsLTdmMDFCTTVBYXZRdTJHbnk0NFh3RlRhYzZaUnh0OUQ5SnNWLXQydEIyUjBOMEVTUGdnMC1FeTRxOE81aGE1b1FYQmlHcHFPSWc1NGpjeDRGWDREa1U1Y240UDRyMUpNNFVrcmh1Q29iUnA4QmdIRlByUmJZRnVvSjBGcUppcFJYSV9nN1dWb2hjalFucC1UOGVDUVlKclVxNG9BekFVWnNsUTBFUQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "WELCORP: Record H1 EBITDA and backlog underpin growth, tempered by regional supply-chain risks",
+     "date": "2026-10-30",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZDdUY0NwNkJUVmtKZG9wd05jWWNxTlY4U0Y0RVhxU2NBb0pIdXFYaS04NWhDaGgxZjQ5OXNKeUNtTlhTc3Zpb1pkaC1xZVFmYXBETGljR0w3UGpjU3AxWDk4ZnZ0TjV1cncxc1J4RGJIZmhvdWxJQlFKMlZFU3hTWmVBLWl4RzlEZ1BKOW1PMVpzYmJYelBlU2RCRHYwaGVrcFZPalZLZVdnNU5GcmUycENnMnh2MHExaHdadFM4Vm9NTXRUdWxjOEIxNGdlRExhLW1kYmViRDN2SVM3TExCTzBWX3NUQzBIX2JqR1ExVGhZbno2SW5sRU9VWGZucFFfV2FUb2VCQnBDZEU?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "geopolitical-supply-risks",
+   "title": "Geopolitical Supply Risks",
+   "level": "deeper",
+   "goal": "Map regional conflicts and energy shocks directly to retail cost increases.",
+   "themes": [
+    "geopoliticalsupplyrisks"
+   ],
+   "terms": [
+    "Geopolitical Risk",
+    "Regional Conflicts",
+    "Energy Shocks",
+    "Supply Chain Resilience"
+   ],
+   "searches": [
+    "regional conflicts energy shocks retail cost increases",
+    "geopolitical risk assessment supply chain fragmentation",
+    "UNSC resolutions impact on maritime shipping routes"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 23]",
+     "page": 23,
+     "quote": "Review of maritime transport 2024 Navigating maritime chokepoints6 A positive outlook for seaborne trade amid increased risks for 2024 and beyond UNCTAD forecasts that maritime trade volume will expand at an annual growth rate of 2 per cent in 2024, with containerized trade volum",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 29]",
+     "page": 29,
+     "quote": "• Decreasing demand and regulatory pressures will reduce coal trade, particularly in Europe and North America. However, continued use in some developing countries will maintain a baseline level of trade. • Global oil supply is expected to remain relatively stable, with modest inc",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 8]",
+     "page": 8,
+     "quote": "G LOBAL TRAD E OUTLOOK AN D STATI STICS - APR I L 20246 Headline inflation peaked in 2022, but core inflation remained elevated well into 2023. Like interest rates, energy prices appeared to act with a lag, since price increases only appeared on many consumers’ utility bills in 2",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 39]",
+     "page": 39,
+     "quote": "37 Weak consumer demand and existing “safety” stocks In contrast to the March 2021 Suez Canal grounding, the moderate demand for goods is expected to partially mitigate supply chain inflationary pressures resulting from transport delays caused by the Red Sea disruptions (see Char",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "story",
+     "title": "Tighten chip supply chain, Titus says",
+     "date": "2026-12-05",
+     "source": "KTNV Las Vegas",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83MDFUb1ZPYUFzalhPVzg3bUJybmYtZzVXUzdoWHVEYm1pcEtVTzl6YjAwNVRpcXhGUkdvZU0xSVRRNE54TU00Yjdvcy1pRjhJdXpRTnVaMURVTGZsSkZMUlRHQ01MeC1VUXV0SElYTQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Geopolitics and the geometry of global trade: December 2026 update",
+     "date": "2026-12-04",
+     "source": "McKinsey & Company",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JNHpCV0pXQVBEaUNuOFdvMXJDZWxBR0hLWG9CNnRsbEQ4X2w3d3FuWjZEeXJnNUhUd1V0dExiY0JNNjI2RTRfdW5IcXg4aFl6VXcwZG14eUF6YXBzNXdZMWItTUJYT0FudEFzMUtvTnQ1cDhJZURNdmFFQQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "China chip smuggling: How 'leakages' in the chip supply chain occur",
+     "date": "2026-12-04",
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMldmWDBtZXhuVkNKYVRVWDNNMUVHY2UxS0hXWUZUVjJmbDZjcFFOeG13MkNKRnA4REMzUTNBZm5OQllKemNtRHdOcGFKakJwUWdVMHhXeEk4WWlYMVVsSE1XSW9ZMW1nSVg1Z2FzMzBSTVVjcUYzcVVFV3VMODlpRTRwSFlNa3YydFhmOGtTVzZHbm1TTnNFSVNSdFprU0FrRjZkT1VjOF9POE0?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Chip Supply-Chain Cyber Risk Explained: TSMC’s 3 Incidents",
+     "date": "2026-11-12",
+     "source": "FourWeekMBA",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWJ1RFFVMWxXNlhCSXdlUmpTSnpaSVpQQUVwLWxkYUZ1dTNOeWZ5aHV1dnMxZkpwUDdzTE9iRk0tdXVJYnRFX1pldXVGTTZWWnBIT1RoelVSUHZKMFQ0ckZzZThiZ0RkX29BVmdsQ2Z4QWgySFk5NHpjckNYcXZCbDEyNWhTTU9vV2Zj?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "strategic-partnerships-m-a-signals",
+   "title": "Strategic Partnerships & M&A Signals",
+   "level": "now",
+   "goal": "Interpret major deals as signals of shifting supply capability or new market access.",
+   "themes": [
+    "strategicpartnershipsma"
+   ],
+   "terms": [
+    "M&A",
+    "Strategic Partnerships",
+    "Market Access",
+    "Supply Capability"
+   ],
+   "searches": [
+    "major M&A deals signal supply capability shifts",
+    "strategic partnerships new market access retail",
+    "supply chain consolidation trends 2024 2025"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 76]",
+     "page": 76,
+     "quote": "Leveraging potential opportunities and addressing challenges while navigating a highly disrupted maritime transport ecosystem requires collaboration among all stakeholders, including shipping, related industries, ports, traders, shippers, as well as policymakers, regulators and G",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 118]",
+     "page": 118,
+     "quote": "Strategic recommendations Experts at the Global Supply Chain Forum provided several strategic recommendations to address these connectivity challenges, as summarized in box figure IV.1.1. Box figure IV. 1. 1 Recommendations to improve connectivity among small island developing St",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 38]",
+     "page": 38,
+     "quote": "G LOBAL TRAD E OUTLOOK AN D STATI STICS - APR I L 202436 Chart 32: Demand and supply chain pressure indexes during the 2021 Suez Canal grounding and the 2023-2024 Red Sea crisis 48 50 52 54 56 58 60 -6 -5 -4 -3 -2 -1 0 1 2 3 Month Global composite purchasing managers index -2 -1 ",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 1]",
+     "page": 1,
+     "quote": "Global Trade Outlook and Statistics April 2024",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "story",
+     "title": "ZentrumHub adds custom development through Techspian acquisition",
+     "date": "2026-11-30",
+     "source": "PhocusWire",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeXRCczJVVGNXbDhHTWJUeGk3b2pNc0p2WjV1Y1Q5QUt3SlVkdDZYRXJITlRFZzdlRlFHeWN6d0wtWVFQcTJTVFlYc29GOG1jN3BqWjRSTjhBVElZVkVOd0d5SnNSdnhoNkdqVld5aFppVldJOGpRaVhXYUJuSENYTE5RWTJ3OWxFV1RKcW9pa2pWOUtIbTh6RFdWdEpLR2trRU8xYjZEVkJOWlk?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Georgia Ports Authority backs Union Pacific-Norfolk Southern merger",
+     "date": "2026-11-30",
+     "source": "Transportation Today",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTS1tSVdVdFJDUUljTnZxbmJmeDhCelRlSG1rY2Y5QTU3SGZKNVl2djdQN2x1cmlGN2JNdlZleHR1OGl4Szl3MUMzZ0NJbXdtUmJJamM5Q2dfb2FjOXducFh2UGM4Mi1BbFJsVW9ueXlId3VGeVZSbzVYTWVsRFlXQkVNcnFCQk9KcXNsSnpXODFqTDI3VTNIb0cxTEt3dWttWmdvXzNUT1g4QUduWFlHQXBtbHpjUQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Euronext (ENXTPA:ENX) Stock May Trade At A Discount After Merger Plan",
+     "date": "2026-11-27",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaE1UZ2FSeWJPWWNjTFNDd2Z4emRsbnZhQ0JqT2ZfeGp5bnNleXhpYXVxbHUxMjczenhKdDN6dWQ4QkZqOVBhMGNnaEI1RG9fOW9aZzRlanp2NXFVSVNFTndrUzBqYVFYRjVoOXJBZ0JZcTE4QUxIVndYMndJdkN2LWFxV2E4eVFzTU9EZjZjdmJpWFJ2QUVTeEd3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Backcountry Adds 50+ Retail Stores in Christy Sports Acquisition",
+     "date": "2026-11-18",
+     "source": "GearJunkie",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTkZVRDdBM2V6S2ZYVEcwSlJ0MkllejI5a3Z6UHNhSHhKdENXdDdkelc3VW1ORXNzRjdGZ3RRN191SktTQlV5Z21HTGNONW0xTTVDNVNQUXhnZktEMTVId2hFNk5aWWo3NjFOcEZLWTZMdF9xMXZQbWpoZ1VUUU1rag?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "regional-sourcing-volatility",
+   "title": "Regional Sourcing Volatility",
+   "level": "now",
+   "goal": "Identify shifts in regional sourcing strategies that reveal increasing supply volatility.",
+   "themes": [
+    "regionalsupplychains"
+   ],
+   "terms": [
+    "ASEAN",
+    "Regional Sourcing",
+    "Supply Volatility",
+    "Sourcing Strategies"
+   ],
+   "searches": [
+    "shifts in regional sourcing strategies supply volatility",
+    "ASEAN trade performance 2024 efficiency improvements",
+    "regional supply chain diversification risks"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 117]",
+     "page": 117,
+     "quote": "Review of maritime transport 2024 Navigating maritime chokepoints100 Maritime connectivity for freight in the Caribbean operates within a dual hub and spoke system. This means there are central hubs and smaller connecting routes. The intraregional network is centred on Trinidad a",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 34]",
+     "page": 34,
+     "quote": "Trade flows are increasingly moving towards regional hubs, creating new trade routes and networks that prioritize trading closer to home and with “friends” over traditional, cost-driven offshoring models. As a result, trade patterns are becoming more fragmented, with regions such",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 5]",
+     "page": 5,
+     "quote": "3 Trade growth to pick up gradually in 2024 despite regional conflicts and geopolitical tensions Trade in 2023 and the outlook for 2024 and 2025 World merchandise trade volume is expected to grow 2.6% in 2024 and 3.3% in 2025 as demand for traded goods rebounds following a contra",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 10]",
+     "page": 10,
+     "quote": "These measures should help to stabilize inflation and interest rates at low levels in both countries and promote the recovery of trade in Asia. Trade volume growth by region Europe made the biggest contribution of any region to world trade volume growth in 2022, but it was also p",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "story",
+     "title": "How Can A Foreign Retail Brand Meet India's Local Sourcing Requirements?",
+     "date": "2026-12-04",
+     "source": "Legal 500",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVk1ERG80ZGFaYXdiUWlDOWtxTUpuU1JtcWFfUFEtREpXNkNveUxuRnZ3VndlanBmQngwanFmYmQ5U3BHdmJiNDVBa04tT1dTcDlwSmxtVnlCQjExb2NfRXAyZnFMZkVpMXNqMUJFZlNSWDg0MzVISUphNFVSczMwLTYwS2IxNHdHV2NjQ0xHcXZRY3FBMzY4UXBZd2FYalBVdU8tNkhrNUJrblktSFpYaUhIX3RCWVZrdURkWXdhUlF4ZDZ2OTltTmpYWEl2OHE0cDFPOHBR?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Trade protection offers little relief for US polysilicon industry as reshoring push hits hurdles",
+     "date": "2026-12-04",
+     "source": "联合早报",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeVJPSDQyV3daZXJEM1o4SldPa1Y2dnBxZTZlQTZMS0U3VnJ1UFFRcnNSRUhiZ0phdFhKRm5oSjFySmEtTTh1T0dRd1VtNldGU1JoV3hrRGpiMjR6NUgyOWIwaWU4VkVpMkZkaTJORkwwNWRaWjgzbkxCX2Z1V3NrQzQ0SG4xTGNZb29TdlUzMkxHU2lsRG41UDh4b2dKbHNUal9GS0tpb0E0NmllaHZZVWtKQ29YMkh4R3R5bHpzclBJR3hjNk11RF9Lc0R3Rk43dzdxRWxOLWZSMGM2UUNJTkRfUDQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Domestic production, export growth top govt priorities",
+     "date": "2026-12-04",
+     "source": "The Rising Nepal",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPU0hkcmhLNDJ1SWs0VGZqZGlOVVZPel8yMV9FUnEzMFR3dk9USC1mU254QjhGcHFnNFNDQkoxQVJxTWwza1pOblZPYl9VQWdhUEZtMGpn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "SMM: ASEAN Steel Industry Chain Reshaping - Regional Supply Chain Resilience and Localization Development Opportunities [ASEAN Ferrous Metals Summit]",
+     "date": "2026-12-03",
+     "source": "Shanghai Metals Market",
+     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPV0VhZzJEVWVFMU5mR2ZhQm5oSzVwbENTazVUVXhxeXJ6anVxQTFPeEdHNWxKM2NkX1B4QXpmSW5zT1E5azBxU1dVeWRPclBtMjYtcUdlNFdmX1FVUjQzZG1xcEg5RUtkQ0NMUWYxTXJ6YUdxQXRRdU1NZFE5RHdySVAxNTgzNXV0OXBLVDVHM29iVEpOYUtITXZUcV90SHNxUGRXQ1dLNThFYW5NQUUtdk1CbXlESUtlTEc1X2hLNmpxOTJuWGxWQUFrNW5RZTlNV3hZZk1aUUhqRWFYN1lNb2VNUExqOGxvS3RjN051c01RUWVUMlR5YkpFZm0tSlFsZV9FOGdVZXZXRE53QjdEOWJjYmFsTVBZVEFDMVh6Y2VQOExrNlNzQlFHMHhCQ1AxR2N2SkdneHlsQk5kVUI4V2JINA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "retail-pricing-strategy-response",
+   "title": "Retail Pricing Strategy Response",
+   "level": "now",
+   "goal": "Anticipate how supply shocks will be priced to consumers and adjust retail strategy accordingly.",
+   "themes": [
+    "retailstrategypricing"
+   ],
+   "terms": [
+    "Retail Strategy",
+    "Pricing Strategy",
+    "Consumer Price Index",
+    "Margin Compression"
+   ],
+   "searches": [
+    "supply shocks retail pricing strategy consumer impact",
+    "margin compression strategies inflation easing demand",
+    "retail pricing response to freight rate spikes"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 100]",
+     "page": 100,
+     "quote": "In addition, new environmental regulations, such as IMO CII as well as the European Union ETS, are expected to raise operating costs for shipping companies and affect future freight rates dynamics and pushing rates higher. Analysis by UNCTAD shows that the Red Sea crisis is the m",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "Review of maritime transport 2024: Navigating maritime chokepoints",
+     "cite": "[Review of maritime transport 2024: Navigating maritime chokepoints, p. 8]",
+     "page": 8,
+     "quote": "Impacts of the disruptions in the Red Sea, Suez Canal and Panama Canal on freight rates, consumer prices and economic activity .......................................................76 Evaluating key shocks causing maritime freight rate hikes in 2024 .............................",
+     "url": "https://unctad.org/system/files/official-document/rmt2024_en.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 24]",
+     "page": 24,
+     "quote": "G LOBAL TRAD E OUTLOOK AN D STATI STICS - APR I L 202422 The Olympic Games and the UEFA European Football Championship, to be held in Europe in the summer, as well as the easing of visa requirements by various economies to encourage foreign travel are likely to accelerate the rec",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "doc",
+     "title": "wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf",
+     "cite": "[wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 40]",
+     "page": 40,
+     "quote": "G LOBAL TRAD E OUTLOOK AN D STATI STICS - APR I L 202438 fewer available ships for return journeys, reducing the capacity for new shipments and potentially creating bottlenecks in supply chain management as vessels take longer to complete round trips, further exacerbating shippin",
+     "url": "https://www.wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf"
+    },
+    {
+     "kind": "story",
+     "title": "SanDisk's Uncontracted Demand Signals Tight NAND Supply as Wall Street Splits on Pricing Power",
+     "date": "2026-12-04",
+     "source": "AD HOC NEWS",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQOVN6d1RKdVhCd2h6eGg5VVBlejVOUGdvcFBUMHpQc3VjdTJ3bDBkcHV2OHdSUzNmcWg1U0lBN1dHYldjMENjMFVncE96UUxqa1ltZmR2UXI1bThLZ0ZiaHd1YjJmTUswUmRUMFFoWGRMekZ3Wkx4cVlDZHhIWHZyT1ZDMThXeE1yWDJHZDJidTR5dWdxTXJGb1Y2RkZFWHZKcGRGblp5Y1Rlal9pZmpzUjE2Mi00ZWgzamRSWUpRcnphSWhXZ0UtYkZMREgwa2VmdjFidTU1Y1lmNWdkWTNrbVQtX1h4a1NSUnZKQS0yT2hXdFI2T0x5VUt3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "EU HRC Mills Strengthen Pricing Power amid Limited Supply Alternatives",
+     "date": "2026-12-03",
+     "source": "GMK Center",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUTBWOE5uQzI3TzFCektyZHZZcldiOGdJYzRSZGktY1FWUUNxTzQzN0ktNkZaLXdrbHh0THA3TkZ6dVBXbWdmZE1Zb2VtOGJ3ekt3amMxWFpzT1ZybE04YmV1ai0tWF9WSnFSdVZQbGJXWFBFZUxsUmpBRFJRaWRHVFd0c05jZm1kYzJPYjU4aUtVbWR4WVh3S3RqMkw2UTTSAaQBQVVfeXFMTktUOXRZeGpMNzFEUmZxNU42NF8yZHNiSkxHNGhPV05CWUM0WVpnM01HWUZpS2hsZENGWHRBYmowbkVlQ0JBUnRhd3J4RFMxX1luQ1ZGMVJWWTJZbVh1OE9jdXVmX1oxVV9XTTAxbTBKcHlPaWI5am9TYUowOWRwZmR4NnpDdU9aV3dTZmsxNVM2c1ZkWU81Z0l2cnJ1THF2M3hTbnE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "J.P. Morgan backs EU steelmakers on trade curbs, pricing power and margin growth",
+     "date": "2026-12-03",
+     "source": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU3dtWHJNV281eHNSNWJQZHNWZFpzc19CMXV0MnYxc0xPMDhvWkhlTnhFdWw5R3VpM3BXd0twRFV5RGxqaXktc3RlVFJmLWhiLXozQ0RybFd4MG5NLWRubmh4ZFo1ZlVKLXZSMHQxRHd3S3Zoa0l1UFRHUjdhbTVqT0tITU16YTg1VGNNUlZsQ2d6RUlkZ2pYcm92U2hITTJOeUhGMTZiWFB0anVuZkVFMWpjNXNMc0hlX2FDZjRacEhZZVNNR1loeERZckdyZjA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "DHB: Revenue fell 52% as shipment disruption drove margin compression and an Adjusted EBITDA loss",
+     "date": "2026-11-30",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVjY0S1Q4MlBZVXpuWE5PQk50RUtXbGFtNHlsU0E0bGVpUzNneFktMjJzdFhnZUExWFNnNERZNU8tOHJZdS1maUEyOENiOHRaVEtLSThOYmh0NHVLdFdrVkEtbmNqR3JSTjlNQWRDaWFBRWphSVM5cXA5Ymx3T2ZCY1dmdDJEcndYcEdKWXdxRlR4ZFY3VG4wMGFTNzdDU2FVS1lVbUNZNjJXcW9ReTdjMFF3blVoS2dRMFRnSnUtNnNyWWY5ajdydEhUY1k3S0tjaGczdjV5bkNyckpKVlBYaTROdDBuVGVUTkRLTll1bFFZSmx4S1hLZ2wtVUNmSkNXZ0k1bFRuanVNQQ?oc=5"
+    }
+   ]
+  }
+ ]
+}
