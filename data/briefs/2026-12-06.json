@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-06",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "9 new stories since the last brief. The busiest areas: trade policy & tariffs and logistics & freight rates.",
+  "stories": [
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "Great Eastern Shipping Company Ltd Sees Technical Momentum Shift Amid Price Correction",
+      "what": "Great Eastern Shipping Company Ltd Sees Technical Momentum Shift Amid Price Correction",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261206-great-eastern-shipping-company-ltd-sees-technical-"
+    },
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Suit seeks $31B in tariff refunds before entries close",
+      "what": "Suit seeks $31B in tariff refunds before entries close",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261203-suit-seeks-31b-in-tariff-refunds-before-entries-cl"
+    },
+    {
+      "tag": "Port Activity & Infrastructure",
+      "h": "Adani Ports Q1FY27 cargo volume rises 15% to 138.1 MMT",
+      "what": "Adani Ports Q1FY27 cargo volume rises 15% to 138.1 MMT",
+      "you": "Port bottlenecks are the physical manifestation of supply chain friction.",
+      "ref": "u-20261204-adani-ports-q1fy27-cargo-volume-rises-15-to-138-1-"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "No Rain, No Ships Can Sail... Signs of Sharp Freight Rate Hikes Amid Panama Canal Drought",
+      "what": "No Rain, No Ships Can Sail... Signs of Sharp Freight Rate Hikes Amid Panama Canal Drought",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261206-no-rain-no-ships-can-sail-signs-of-sharp-freight-r"
+    },
+    {
+      "tag": "Regional Supply Chains",
+      "h": "Philippines increases corn imports amid declining domestic production",
+      "what": "Philippines increases corn imports amid declining domestic production",
+      "you": "Shifts in regional sourcing strategies reveal where supply is becoming more volatile.",
+      "ref": "u-20261206-philippines-increases-corn-imports-amid-declining-"
+    }
+  ],
+  "watch": {
+    "h": "Natural gas price prediction for December 7, 2026",
+    "why": "December 7. A commodities prediction market sets a specific price target for natural gas on this date."
+  },
+  "idea": {
+    "h": "Monitor the bipartisan push to curb presidential tariff power alongside ongoing US-China liaison on cuts.",
+    "why": "Retailers should prepare contingency plans assuming potential tariff reductions could lower import costs for key categories like electronics and apparel. Congressional bills restricting Trump's tariff authority combined with China-US diplomatic efforts suggest a high probability of trade policy shifts that will directly impact pricing strategies soon."
+  },
+  "auto": true
+}

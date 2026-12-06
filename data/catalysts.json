@@ -971,6 +971,18 @@
     "ref": "u-20261129-ustr-s-sec-301-report-isn-t-about-trade-it-s-geopo"
   },
   {
+    "id": "c-20261215-panama-canal-drought-continues-threatening-freight",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Panama Canal Drought Continues, Threatening Freight Rates",
+    "why": "Ongoing water levels in the Panama Canal are causing delays and increasing costs for global shipping.",
+    "sectors": [
+      "logisticsfreightrates",
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261206-no-rain-no-ships-can-sail-signs-of-sharp-freight-r"
+  },
+  {
     "id": "c-20261220-brazil-aircraft-tariff-decision",
     "d": "2026-12-20",
     "approx": true,
@@ -1127,6 +1139,17 @@
     "ref": "u-20261127-why-south-korea-s-chip-boom-is-now-a-us-tariff-tra"
   },
   {
+    "id": "c-20270115-us-trade-negotiators-return-from-india-after-new-t",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "US Trade Negotiators Return from India After New Tariff Announcement",
+    "why": "Negotiations regarding new tariffs announced in India are ongoing as US trade negotiators return.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261130-us-trade-negotiators-land-in-india-after-new-tarif"
+  },
+  {
     "id": "c-20270131-six-month-operating-contract-for-chittagong-contai",
     "d": "2027-01-31",
     "approx": true,
@@ -1148,6 +1171,30 @@
       "tradepolicytariffs"
     ],
     "ref": "u-20261125-r-calf-usa-seeks-four-year-tariff-on-imported-lamb"
+  },
+  {
+    "id": "c-20270131-potential-us-import-ban-on-samsung-galaxy-s25",
+    "d": "2027-01-31",
+    "approx": true,
+    "title": "Potential US Import Ban on Samsung Galaxy S25",
+    "why": "A single camera feature in the Samsung Galaxy S25 may trigger a US import ban scheduled for January 2027.",
+    "sectors": [
+      "strategicpartnershipsma",
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261205-samsung-galaxy-s25-faces-us-import-ban-over-a-sing"
+  },
+  {
+    "id": "c-20270131-potential-us-import-ban-on-samsung-galaxy-s25-phon",
+    "d": "2027-01-31",
+    "approx": true,
+    "title": "Potential US Import Ban on Samsung Galaxy S25 Phones",
+    "why": "Reports indicate a possible US import ban for the Samsung Galaxy S25 line effective in January 2027.",
+    "sectors": [
+      "strategicpartnershipsma",
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261130-samsung-galaxy-s25-phones-face-possible-us-import-"
   },
   {
     "id": "c-20270201-bipartisan-permitting-bill-impact-on-natural-gas-e",

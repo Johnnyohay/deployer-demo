@@ -2,18 +2,18 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "The US International Trade Commission finalized tariff codes for Proclamation 11052 with BIS clarifying exemptions before the December 4 deadline, while a potential mid-December G20 deal remains unconfirmed. The U.S. auto tariff bill is on pace to exceed $100 billion in 2026, and steel continues facing 50% duties as Washington's new plan tests EU-US relations. Meanwhile, US companies are collectively suing for $31 billion in tariff refunds, contrasting with Kubota cutting its buyback program from ¥40 billion to ¥30 billion due to uncertainty.",
-    "money": "Target is leading retail investors' focus on tariff refund stories, while Walmart cut prices alongside TJX funding bonuses for 19 companies. US firms are collectively suing for $31 billion in refunds, whereas Kubota reduced its buyback program from ¥40 billion to ¥30 billion due to uncertainty over US tariff returns.",
-    "watch": "The outcome of India-US trade talks and whether a mid-December G20 deal materializes will determine if Section 301 exemptions cover key sectors like autos and polysilicon. Retailers must monitor how specific codes in Proclamation 11052 dictate immediate import cost shifts for goods sourced from Asia and South America.",
-    "briefedAt": "2026-12-05T19:04:56.426Z"
+    "state": "The USITC finalized tariff codes for Proclamation 11052 with BIS clarifying exemptions before the December 4 deadline, while a potential mid-December G20 deal remains unconfirmed. The U.S. auto tariff bill is on pace to exceed $100 billion in 2026, and steel continues facing 50% duties as Washington's new plan tests EU-US relations. US companies are collectively suing for $31 billion in tariff refunds, contrasting with Kubota cutting its buyback program from ¥40 billion to ¥30 billion due to uncertainty.",
+    "money": "Target is leading retail investors' focus on tariff refund stories, while Walmart cut prices alongside TJX funding bonuses for 19 companies that received the refunds.",
+    "watch": "Samsung faces a US import ban over a single camera feature, and Lamborghini buyers who had already ordered vehicles are hit by rising tariffs. The outcome of India-US trade talks and whether a mid-December G20 deal materializes will determine if Section 301 exemptions cover key sectors like autos and polysilicon.",
+    "briefedAt": "2026-12-06T16:15:32.966Z"
   },
   {
     "id": "logisticsfreightrates",
     "heat": 3,
-    "state": "Global maritime trade is projected to flatline in 2026 with zero growth following a 1.9% gain in 2025, driven by geopolitical disruptions and persistent port congestion. UK vessel delays have reached a 12-month high, forcing major container lines to divert traffic to Liverpool, while Durban port congestion continues to block Christmas stock deliveries. UNCTAD warns that visible congestion is masking underlying overcapacity issues, and the Suez Canal return traffic is exacerbating European port bottlenecks.",
-    "money": "Major container lines are capitalizing on the freight rate rally caused by global congestion and capacity uncertainty ahead of 2027. Drewry's WCI index surged 6.8% due to strong demand, while retailers like Williams-Sonoma absorb costs by raising expedited shipping fees.",
-    "watch": "Shipping lines will likely continue diverting volume to Liverpool as UK port delays persist, potentially straining regional supply chains further. UNCTAD's warning that congestion masks overcapacity suggests hidden capacity issues could worsen delays in the coming months.",
-    "briefedAt": "2026-12-04T19:37:57.034Z"
+    "state": "Global maritime trade is projected to flatline in 2026 with zero growth following a 1.9% gain in 2025, driven by geopolitical disruptions and persistent port congestion including UK vessel delays at a 12-month high and Durban blocking Christmas stock. A Panama Canal drought threatens sharp freight rate hikes, while UNCTAD warns visible congestion masks underlying overcapacity issues that could worsen delays. Major container lines are capitalizing on this uncertainty by diverting volume to Liverpool, though US port congestion and Suez Canal return traffic continue to strain European bottlenecks.",
+    "money": "Shipping lines are winning the near-term rate rally as Drewry's WCI index surged 6.8% due to strong demand and capacity uncertainty ahead of 2027, allowing them to absorb costs passed to retailers like Williams-Sonoma via higher expedited shipping fees.",
+    "watch": "The Panama Canal drought could trigger sharp freight rate hikes if water levels drop further, and UNCTAD's warning that congestion masks overcapacity suggests hidden capacity issues may exacerbate delays in the coming months.",
+    "briefedAt": "2026-12-06T16:16:44.214Z"
   },
   {
     "id": "retailinventorystockouts",
@@ -26,10 +26,10 @@
   {
     "id": "geopoliticalsupplyrisks",
     "heat": 3,
-    "state": "Global maritime trade is projected to flatline in 2026 due to geopolitical chokepoints and congestion, while US export controls have cut advanced chips to seven Southeast Asian firms. Nvidia CEO Jensen Huang admitted 'leakages' in the supply chain to Congress, prompting a Senate probe into networks linked to Alice Huang and the Prince Group. Meanwhile, Amazon is negotiating memory chip supplies with Samsung and SK Hynix as analysts compare the sector's trajectory to the Taiwan Semiconductor moment.",
-    "money": "Samsung faces pressure from Tesla's failed negotiation for memory supply talks, while Micron shares corrected sharply amid storage demand concerns. Conversely, SanDisk stock surged over 12% driven by AI storage demand, and Intel tested resistance between $63 and $65 despite broader strain.",
-    "watch": "The outcome of the US Senate probe into Nvidia-linked networks will determine if major alliances fracture, while UNCTAD warns that port congestion and trade uncertainty could keep seaborne trade flat in 2026. Rising complexity in AI chip supply chains threatens to slow accelerator growth through 2027 as geopolitical risks blur shipping divides.",
-    "briefedAt": "2026-12-04T19:35:27.041Z"
+    "state": "Global maritime trade is projected to flatline in 2026 with zero growth due to geopolitical chokepoints and port congestion, while US export controls have restricted advanced chips to seven Southeast Asian firms. Nvidia CEO Jensen Huang admitted 'leakages' in the supply chain to Congress, prompting a Senate probe into networks linked to Alice Huang and the Prince Group, which UBS says marks a return of geopolitics to AI trade scrutiny. Amazon is negotiating memory chip supplies with Samsung and SK Hynix as analysts compare the sector's trajectory to the Taiwan Semiconductor moment, while Tesla failed to sway Samsung in recent supply talks.",
+    "money": "SanDisk stock surged over 12% driven by AI storage demand, whereas Micron shares corrected sharply amid storage demand concerns. Intel tested resistance between $63 and $65 despite broader strain, and Nvidia's outcome with the Senate probe will determine if major alliances fracture.",
+    "watch": "The US Senate probe into Nvidia-linked networks and whether it leads to fractured alliances or strengthened security protocols. UNCTAD warnings that port congestion and trade uncertainty could keep seaborne trade flat in 2026 and rising complexity in AI chip supply chains threatening growth through 2027.",
+    "briefedAt": "2026-12-06T16:17:59.969Z"
   },
   {
     "id": "commoditymarkets",

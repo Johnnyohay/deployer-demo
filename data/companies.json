@@ -190,7 +190,7 @@
     ],
     "about": "Major Indian port operator reporting significant cargo volume growth and share gains, relevant to logistics infrastructure and freight rates.",
     "aliases": [],
-    "latest": "2026-12-02: Adani Ports Reports 22% Rise in November Cargo Volume to 50 MMT; Shares Rise 0.82%",
+    "latest": "2026-12-04: Adani Ports Q1FY27 cargo volume rises 15% to 138.1 MMT",
     "addedAt": "2026-11-05T16:33:20.336Z"
   },
   {
@@ -244,7 +244,7 @@
     ],
     "about": "Indian shipping firm focusing on gas carriers, with recent dividend declarations and profit jumps.",
     "aliases": [],
-    "latest": "2026-12-04: Great Eastern Shipping Company Ltd is Rated Strong Buy",
+    "latest": "2026-12-06: Great Eastern Shipping Company Ltd Sees Technical Momentum Shift Amid Price Correction",
     "addedAt": "2026-11-07T16:59:35.572Z"
   },
   {
@@ -685,7 +685,21 @@
     ],
     "about": "A shipping company receiving strong buy ratings and experiencing rising share prices, indicating market confidence in its operational performance.",
     "aliases": [],
-    "latest": "2026-11-05: Great Eastern Shipping Company Ltd Hits Intraday Low Amid Price Pressure",
+    "latest": "2026-12-06: Great Eastern Shipping Company Ltd Sees Technical Momentum Shift Amid Price Correction",
     "addedAt": "2026-12-05T19:13:13.929Z"
+  },
+  {
+    "id": "senate",
+    "name": "Senate",
+    "kind": "tradegroup",
+    "type": "Trade Group",
+    "sectors": [
+      "tradepolicytariffs",
+      "geopoliticalsupplyrisks"
+    ],
+    "about": "Influential legislative body shaping trade policy, tariff refunds, and supply chain regulations through recent agendas on tariffs and chip security.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-06T16:21:03.256Z"
   }
 ]
