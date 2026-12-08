@@ -1005,6 +1005,18 @@
     "ref": "u-20261127-endy-expands-canadian-store-network-as-small-forma"
   },
   {
+    "id": "c-20261225-pre-christmas-reefer-shutoff-risk",
+    "d": "2026-12-25",
+    "approx": true,
+    "title": "Pre-Christmas Reefer Shutoff Risk",
+    "why": "Port congestion and overstaying cargo pose a risk to the pre-Christmas reefer shutoff.",
+    "sectors": [
+      "logisticsfreightrates",
+      "regionalsupplychains"
+    ],
+    "ref": "u-20261207-port-congestion-overstaying-cargo-clogs-mict-yard-"
+  },
+  {
     "id": "c-20261230-ghana-logistics-hub-completion",
     "d": "2026-12-30",
     "approx": true,
@@ -1093,6 +1105,207 @@
       "tradepolicytariffs"
     ],
     "ref": "u-20261130-minister-says-progress-made-towards-a-us-tariff-ex"
+  },
+  {
+    "id": "c-20270101-xeneta-2027-ocean-freight-outlook",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Xeneta 2027 Ocean Freight Outlook",
+    "why": "Industry analysts predict a 30% drop in spot rates, though shippers remain concerned about service reliability and risk.",
+    "sectors": [
+      "logisticsfreightrates",
+      "strategicpartnershipsma"
+    ],
+    "ref": "u-20261207-cheaper-ocean-freight-is-coming-in-2027-shippers-a"
+  },
+  {
+    "id": "c-20270101-eu-tariff-export-curb-plan-launch",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "EU Tariff Export Curb Plan Launch",
+    "why": "The EU intends to launch a plan to curb exports and reduce dependence on China.",
+    "sectors": [
+      "tradepolicytariffs",
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261207-eu-to-launch-tariff-export-curb-plan-to-break-chin"
+  },
+  {
+    "id": "c-20270101-usitc-harmonized-tariff-schedule-modifications",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "USITC Harmonized Tariff Schedule Modifications",
+    "why": "The USITC has submitted a report to the President recommending changes to the nomenclature.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261207-usitc-submits-report-to-president-recommending-cer"
+  },
+  {
+    "id": "c-20270101-assessment-of-trump-s-china-1-tariff-offensive",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Assessment of Trump's 'China+1' Tariff Offensive",
+    "why": "Analysis suggests the end of the 'China+1' loophole following new tariff measures in Asia.",
+    "sectors": [
+      "tradepolicytariffs",
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261207-the-end-of-the-china-1-loophole-assessing-trump-s-"
+  },
+  {
+    "id": "c-20270101-singapore-refusal-of-washington-tariff-deal",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Singapore Refusal of Washington Tariff Deal",
+    "why": "Singapore is taking a firm stance against proposed tariff deals from the U.S.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261207-singapore-is-right-to-refuse-washington-s-tariff-d"
+  },
+  {
+    "id": "c-20270101-eu-tariff-measures-against-tech-sector",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "EU Tariff Measures Against Tech Sector",
+    "why": "The EU is launching tariff measures that are causing market volatility and affecting hearings.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261207-watch-stocks-waver-as-huang-faces-more-hearings-eu"
+  },
+  {
+    "id": "c-20270101-lula-eyes-canada-trade-talks-outside-mercosur",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Lula Eyes Canada Trade Talks Outside Mercosur",
+    "why": "Brazilian President Lula is planning trade discussions with Canada outside the Mercosur framework.",
+    "sectors": [
+      "strategicpartnershipsma"
+    ],
+    "ref": "u-20261207-lula-eyes-canada-trade-talks-outside-mercosur-geop"
+  },
+  {
+    "id": "c-20270101-chip-supply-chain-shift-to-vietnam",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Chip Supply Chain Shift to Vietnam",
+    "why": "Vietnam is emerging as a new center of gravity for the chip supply chain.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261207-chip-supply-chain-finds-a-new-center-of-gravity-in"
+  },
+  {
+    "id": "c-20270101-sk-hynix-scraps-45-billion-ny-chip-plan",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "SK Hynix Scraps $45 Billion NY Chip Plan",
+    "why": "The company is abandoning its New York chip plan due to U.S. export curbs undermining reshoring.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261207-sk-hynix-scraps-45-billion-new-york-chip-plan-expe"
+  },
+  {
+    "id": "c-20270101-chronoscale-gpu-capacity-price-increase",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "ChronoScale GPU Capacity Price Increase",
+    "why": "A significant price increase has been secured on existing GPU compute capacity through an 18-month contract.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261207-chronoscale-secures-72-price-increase-on-existing-"
+  },
+  {
+    "id": "c-20270101-home-depot-leadership-shake-up",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Home Depot Leadership Shake-Up",
+    "why": "A leadership change at Home Depot is putting retail strategy in focus.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "ref": "u-20261207-home-depot-nyse-hd-leadership-shake-up-puts-blue-c"
+  },
+  {
+    "id": "c-20270101-panama-canal-drought-impact-on-freight-rates",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Panama Canal Drought Impact on Freight Rates",
+    "why": "Drought conditions are leading to sharp freight rate hikes.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261206-no-rain-no-ships-can-sail-signs-of-sharp-freight-r"
+  },
+  {
+    "id": "c-20270101-philippines-corn-import-increase",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Philippines Corn Import Increase",
+    "why": "The Philippines is increasing corn imports due to declining domestic production.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "ref": "u-20261206-philippines-increases-corn-imports-amid-declining-"
+  },
+  {
+    "id": "c-20270101-port-congestion-costs-for-shipping-lines",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Port Congestion Costs for Shipping Lines",
+    "why": "Vessel delays are costing shipping lines millions of dollars.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261206-port-congestion-costs-shipping-lines-millions-of-d"
+  },
+  {
+    "id": "c-20270101-ennore-port-container-terminal-foundation-laid",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Ennore Port Container Terminal Foundation Laid",
+    "why": "The foundation stone for a new container terminal has been laid.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "ref": "u-20261206-foundation-stone-laid-for-container-terminal-at-en"
+  },
+  {
+    "id": "c-20270101-trump-trade-war-with-canada",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Trump Trade War with Canada",
+    "why": "A trade war between the U.S. and Canada could rattle economies in states with key Senate races.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261205-trump-s-trade-war-with-canada-could-rattle-economi"
+  },
+  {
+    "id": "c-20270101-sen-blumenthal-pushes-for-tariff-refunds",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Sen. Blumenthal Pushes for Tariff Refunds",
+    "why": "Senator Blumenthal is advocating for tariff refunds to consumers.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261205-sen-blumenthal-pushes-for-tariff-refunds-to-consum"
+  },
+  {
+    "id": "c-20270101-projectile-targets-indian-flagged-tanker-near-uae-",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Projectile Targets Indian-Flagged Tanker Near UAE Port",
+    "why": "A geopolitical incident involving a projectile targeting an Indian-flagged tanker near a UAE port.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261205-geopolitics-projectile-targets-indian-flagged-tank"
   },
   {
     "id": "c-20270103-potential-us-tariff-escalation-targeting-canada",

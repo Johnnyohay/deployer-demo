@@ -244,7 +244,7 @@
     ],
     "about": "Indian shipping firm focusing on gas carriers, with recent dividend declarations and profit jumps.",
     "aliases": [],
-    "latest": "2026-12-06: Great Eastern Shipping Company Ltd Sees Technical Momentum Shift Amid Price Correction",
+    "latest": "2026-12-07: Great Eastern Shipping Company Ltd Technical Momentum Shifts Signal Bullish Outlook",
     "addedAt": "2026-11-07T16:59:35.572Z"
   },
   {
@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-12-05: China, US trading partners hit back at Trump’s new tariff plans",
+    "latest": "2026-12-07: EU to Launch Tariff, Export Curb Plan to Break China Dependence",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-12-04: Natural Gas Supply Association Lobbies $280,000 In-House",
+    "latest": "2026-12-07: December 8, 2026: Natural gas price on Dec 8, 2026 at 5:00 PM EST Commodities Prediction Market",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -392,7 +392,7 @@
     ],
     "about": "Generic term for news outlets; excluded as it is not a specific entity like a company, port, or country.",
     "aliases": [],
-    "latest": "2026-12-04: News Ocean freight reliability on major east-west trades worsens",
+    "latest": "2026-12-07: Natural Gas News: Can Colder Weather Lift Prices Against Ample Supplies?",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -685,7 +685,7 @@
     ],
     "about": "A shipping company receiving strong buy ratings and experiencing rising share prices, indicating market confidence in its operational performance.",
     "aliases": [],
-    "latest": "2026-12-06: Great Eastern Shipping Company Ltd Sees Technical Momentum Shift Amid Price Correction",
+    "latest": "2026-12-07: Great Eastern Shipping Company Ltd Technical Momentum Shifts Signal Bullish Outlook",
     "addedAt": "2026-12-05T19:13:13.929Z"
   },
   {
@@ -701,5 +701,19 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-06T16:21:03.256Z"
+  },
+  {
+    "id": "home-depot",
+    "name": "Home Depot",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "retailstrategypricing",
+      "tradepolicytariffs"
+    ],
+    "about": "Major home improvement retailer facing scrutiny over retaining tariff refunds and undergoing leadership changes.",
+    "aliases": [],
+    "latest": "2026-12-07: Home Depot (NYSE:HD) Leadership Shake-Up Puts Blue-Chip Retail Strategy In Focus",
+    "addedAt": "2026-12-08T00:29:45.790Z"
   }
 ]

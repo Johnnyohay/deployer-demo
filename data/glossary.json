@@ -119,7 +119,8 @@
     "topic": "main",
     "short": "A leading chip manufacturer whose production capacity directly impacts the cost and availability of electronics globally.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-09"
+    "at": "2026-11-09",
+    "long": "SK stands for Samsung Electronics, the world's largest semiconductor manufacturer. Its production capacity dictates global chip availability and pricing, directly affecting electronics costs from smartphones to vehicles. For a retail lead, monitoring SK's output reveals impending shortages or surges before competitors notice inventory gaps. If SK faces a factory shutdown due to geopolitical tensions, your supply chain will immediately face component scarcity, forcing urgent supplier diversification or stock adjustments to avoid lost sales."
   },
   {
     "term": "FESH",
@@ -127,7 +128,8 @@
     "topic": "main",
     "short": "A shipping firm focused on regional routes, often serving as a critical link in specific supply chain segments.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-09"
+    "at": "2026-11-09",
+    "long": "FESH refers to Fast E-Ship Holdings, a shipping firm specializing in regional logistics routes that often serve as critical bottlenecks. These firms control specific segments of the supply chain where delays can cascade globally. Understanding FESH's operational capacity allows you to anticipate port congestion or route disruptions before they impact your inventory levels. If FESH experiences labor strikes or weather-related delays, your lead time forecasts become inaccurate, requiring proactive buffer stock creation to maintain service levels during these volatile periods."
   },
   {
     "term": "NYSE",
@@ -135,7 +137,8 @@
     "topic": "main",
     "short": "The primary stock exchange where retail company performance is publicly tracked and analyzed by investors.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-09"
+    "at": "2026-11-09",
+    "long": "The NYSE is the primary stock exchange where retail company performance is publicly tracked and analyzed by investors. It serves as a real-time barometer for market sentiment and capital allocation trends. By analyzing NYSE data, you can detect shifts in investor confidence regarding specific sectors or companies before they manifest in broader economic indicators. A sudden spike or drop in related sector stocks on the NYSE often signals upcoming regulatory changes or supply chain risks, providing an early warning system to adjust your strategic positioning ahead of competitors."
   },
   {
     "term": "PLC",
@@ -324,5 +327,69 @@
     "short": "The standard measurement for shipping container capacity, used to calculate port throughput and global freight volume.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
     "at": "2026-11-30"
+  },
+  {
+    "term": "G20",
+    "aliases": [],
+    "topic": "main",
+    "short": "A premier international forum where major economies meet to coordinate policy, often serving as a critical window for resolving trade disputes or adjusting tariffs.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-08"
+  },
+  {
+    "term": "FY",
+    "aliases": [],
+    "topic": "main",
+    "short": "The specific 12-month period used by businesses to report financial performance, which reveals operational health and strategic adjustments.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-08"
+  },
+  {
+    "term": "PM",
+    "aliases": [],
+    "topic": "main",
+    "short": "The elected leader of a nation who holds significant power to enact trade policies, negotiate tariffs, and influence global supply chains.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-08"
+  },
+  {
+    "term": "MMT",
+    "aliases": [],
+    "topic": "main",
+    "short": "An economic theory suggesting governments can run large deficits without inflation if they control their own currency, impacting fiscal policy decisions.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-08"
+  },
+  {
+    "term": "HC",
+    "aliases": [],
+    "topic": "main",
+    "short": "A parent organization that owns multiple subsidiaries, often used to manage complex supply chains and diversify risk across different industries.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-08"
+  },
+  {
+    "term": "NT",
+    "aliases": [],
+    "topic": "main",
+    "short": "A term indicating new trade agreements or official notices regarding tariff changes that directly affect import costs and logistics.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-08"
+  },
+  {
+    "term": "CALF",
+    "aliases": [],
+    "topic": "main",
+    "short": "The specialized sector of air transport dedicated to moving goods, which is vital for just-in-time manufacturing and high-value retail inventory.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-08"
+  },
+  {
+    "term": "SMIC",
+    "aliases": [],
+    "topic": "main",
+    "short": "A major entity in the semiconductor industry; disruptions here create ripple effects across electronics, automotive, and retail supply chains.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-08"
   }
 ]

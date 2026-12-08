@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "36 new stories since the last brief. The busiest areas: trade policy & tariffs and freight lines & shipping.",
+  "stories": [
+    {
+      "tag": "Commodity Markets",
+      "h": "Natural Gas News: Can Colder Weather Lift Prices Against Ample Supplies?",
+      "what": "Natural Gas News: Can Colder Weather Lift Prices Against Ample Supplies?",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261207-natural-gas-news-can-colder-weather-lift-prices-ag"
+    },
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
+      "what": "EU to Launch Tariff, Export Curb Plan to Break China Dependence",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261207-eu-to-launch-tariff-export-curb-plan-to-break-chin"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Port congestion is a shared industry challenge – shipping lines say",
+      "what": "Port congestion is a shared industry challenge – shipping lines say",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261207-port-congestion-is-a-shared-industry-challenge-shi"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "Great Eastern Shipping Company Ltd Technical Momentum Shifts Signal Bullish Outlook",
+      "what": "Great Eastern Shipping Company Ltd Technical Momentum Shifts Signal Bullish Outlook",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261207-great-eastern-shipping-company-ltd-technical-momen"
+    },
+    {
+      "tag": "Port Activity & Infrastructure",
+      "h": "News Hydrogen pipeline fire shuts down port activity at Maasvlakte",
+      "what": "News Hydrogen pipeline fire shuts down port activity at Maasvlakte",
+      "you": "Port bottlenecks are the physical manifestation of supply chain friction.",
+      "ref": "u-20261207-news-hydrogen-pipeline-fire-shuts-down-port-activi"
+    }
+  ],
+  "watch": {
+    "h": "China extends suspension of 24% tariff on US imports",
+    "why": "December 9. The two-month extension delays the imposition of a significant trade barrier, affecting supply chain planning and pricing strategies for US retailers importing from China."
+  },
+  "idea": {
+    "h": "Leverage the $166 billion tariff refund opportunity to optimize working capital for import-dependent retailers.",
+    "why": "Analyze which specific import categories will benefit most from the universal refunds and adjust stock levels accordingly. Fortune reports that American importers are one step closer to receiving massive refunds, creating a window to reduce cash flow constraints and potentially lower consumer prices."
+  },
+  "auto": true
+}
