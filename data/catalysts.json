@@ -914,6 +914,17 @@
     "ref": "u-20261128-new-us-tariff-proposal-puts-the-fragile-washington"
   },
   {
+    "id": "c-20261214-geopolitical-risk-conference",
+    "d": "2026-12-14",
+    "approx": false,
+    "title": "Geopolitical Risk Conference",
+    "why": "Industry leaders will convene to discuss ongoing geopolitical tensions and their impact on global trade flows.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261208-geopolitical-risk-conference-monday-14-december-fr"
+  },
+  {
     "id": "c-20261215-india-tariff-cap-finalization",
     "d": "2026-12-15",
     "approx": true,
@@ -981,6 +992,17 @@
       "geopoliticalsupplyrisks"
     ],
     "ref": "u-20261206-no-rain-no-ships-can-sail-signs-of-sharp-freight-r"
+  },
+  {
+    "id": "c-20261215-sme-cost-pass-through-analysis",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "SME Cost Pass-Through Analysis",
+    "why": "Public sector contracts are expected to trail private ones in cost pass-through rates, impacting small business margins.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "ref": "u-20261208-issue-2026-12-08-sme-cost-pass-through-reaches-57-"
   },
   {
     "id": "c-20261220-brazil-aircraft-tariff-decision",
@@ -1361,6 +1383,28 @@
       "tradepolicytariffs"
     ],
     "ref": "u-20261130-us-trade-negotiators-land-in-india-after-new-tarif"
+  },
+  {
+    "id": "c-20270115-cheaper-ocean-freight-outlook",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Cheaper Ocean Freight Outlook",
+    "why": "Industry analysts predict a significant drop in ocean spot rates for 2027, though shippers remain cautious about service reliability.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "ref": "u-20261207-cheaper-ocean-freight-is-coming-in-2027-shippers-a"
+  },
+  {
+    "id": "c-20270115-eu-tariff-and-export-curb-plan-launch",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "EU Tariff and Export Curb Plan Launch",
+    "why": "The European Union plans to introduce new measures to reduce dependence on China through tariff adjustments and export restrictions.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261207-eu-to-launch-tariff-export-curb-plan-to-break-chin"
   },
   {
     "id": "c-20270131-six-month-operating-contract-for-chittagong-contai",
