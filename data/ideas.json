@@ -1,5 +1,38 @@
 [
   {
+    "id": "i-20261210-geopolitical-supply-risks-trade-policy",
+    "t": "Geopolitical Supply Risks & Trade Policy",
+    "what": "Proactively map supply chain routes through Vietnam and India as they rapidly finalize trade deals with the US to bypass potential tariff barriers, rather than waiting for official announcements.",
+    "why": "News indicates Modi is converting Trump's trade war into actual deals for India, while Vietnam has fast-tracked a $920 million Trump Tower project, signaling these nations are positioning themselves as immediate alternatives before competitors react.",
+    "sectors": [
+      "Geopolitical Supply Risks",
+      "Trade Policy & Tariffs"
+    ],
+    "at": "2026-12-10"
+  },
+  {
+    "id": "i-20261210-logistics-freight-rates",
+    "t": "Logistics & Freight Rates",
+    "what": "Shift inventory buffers from congested US West Coast ports to regional hubs in the Middle East and Southeast Asia due to rising dwell times and port infrastructure bottlenecks.",
+    "why": "Port of Los Angeles dwell times hit nearly 30% at nine days or longer, while import cargo volumes defy forecasts by extending peak season, suggesting current logistics models are already failing under tariff-induced delays.",
+    "sectors": [
+      "Logistics & Freight Rates",
+      "Retail Inventory & Stockouts"
+    ],
+    "at": "2026-12-10"
+  },
+  {
+    "id": "i-20261210-strategic-partnerships-m-a",
+    "t": "Strategic Partnerships & M&A",
+    "what": "Initiate confidential discussions with automotive and tech manufacturers in Georgia and China to secure tariff relief agreements before the administration's 'no compromise' stance hardens.",
+    "why": "The Trump administration has already outlined proposed tariff relief for Audi's $4 billion Georgia plant, indicating a pattern of selective support that can be leveraged through strategic partnerships rather than public lobbying.",
+    "sectors": [
+      "Strategic Partnerships & M&A",
+      "Retail Strategy & Pricing"
+    ],
+    "at": "2026-12-10"
+  },
+  {
     "id": "i-20261203-geopolitical-supply-risks-trade-policy",
     "t": "Geopolitical Supply Risks & Trade Policy",
     "what": "Monitor BIS clarifications on Proclamation 11052 exemptions and track the India-US trade pact discussions to anticipate which tariff codes will face immediate relief or escalation.",
@@ -100,38 +133,5 @@
       "commoditymarkets"
     ],
     "at": "2026-11-19"
-  },
-  {
-    "id": "i-20261112-monitor-the-bipartisan-push-to-curb-presidential-t",
-    "t": "Monitor the bipartisan push to curb presidential tariff power alongside ongoing US-China liaison on cuts.",
-    "what": "Retailers should prepare contingency plans assuming potential tariff reductions could lower import costs for key categories like electronics and apparel.",
-    "why": "Congressional bills restricting Trump's tariff authority combined with China-US diplomatic efforts suggest a high probability of trade policy shifts that will directly impact pricing strategies soon.",
-    "sectors": [
-      "tradepolicytariffs",
-      "geopoliticalsupplyrisks"
-    ],
-    "at": "2026-11-12"
-  },
-  {
-    "id": "i-20261112-diversify-logistics-networks-to-mitigate-risks-fro",
-    "t": "Diversify logistics networks to mitigate risks from the Black Sea becoming the world's deadliest shipping lane.",
-    "what": "Secure alternative routes and increase inventory buffers for goods transiting through high-risk zones like the Black Sea and Hormuz.",
-    "why": "Recent reports of intensified conflict in the Black Sea and Maersk's data breach highlight escalating geopolitical supply chain vulnerabilities that threaten freight reliability.",
-    "sectors": [
-      "logisticsfreightrates",
-      "geopoliticalsupplyrisks"
-    ],
-    "at": "2026-11-12"
-  },
-  {
-    "id": "i-20261112-leverage-the-166-billion-tariff-refund-opportunity",
-    "t": "Leverage the $166 billion tariff refund opportunity to optimize working capital for import-dependent retailers.",
-    "what": "Analyze which specific import categories will benefit most from the universal refunds and adjust stock levels accordingly.",
-    "why": "Fortune reports that American importers are one step closer to receiving massive refunds, creating a window to reduce cash flow constraints and potentially lower consumer prices.",
-    "sectors": [
-      "retailstrategypricing",
-      "commoditymarkets"
-    ],
-    "at": "2026-11-12"
   }
 ]

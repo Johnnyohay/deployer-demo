@@ -1005,6 +1005,116 @@
     "ref": "u-20261208-issue-2026-12-08-sme-cost-pass-through-reaches-57-"
   },
   {
+    "id": "c-20261215-us-mexico-trade-deal-framework-expected-to-be-fina",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "US-Mexico Trade Deal Framework Expected to Be Finalized",
+    "why": "An Atlantic Council report outlines the path to a US-Mexico trade deal, suggesting a likely conclusion by mid-December as negotiations continue.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261209-path-to-us-mexico-trade-deal-outlined-in-atlantic-"
+  },
+  {
+    "id": "c-20261215-us-vietnam-trade-agreement-anticipated-to-close",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "US-Vietnam Trade Agreement Anticipated to Close",
+    "why": "Vietnam states a US trade deal is done days after unveiling Trump Tower, implying a finalization expected within the week.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261209-vietnam-says-us-trade-deal-done-days-after-unveili"
+  },
+  {
+    "id": "c-20261215-eu-trade-kill-switch-mechanism-to-be-unveiled",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "EU Trade 'Kill Switch' Mechanism to Be Unveiled",
+    "why": "The EU is set to unveil a rapid-action trade war tool, including a 'kill switch,' likely to be operational or announced by the end of the month.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261209-eu-set-to-unveil-kill-switch-in-case-of-trade-war-"
+  },
+  {
+    "id": "c-20261215-ferc-large-load-tariff-proposals-refinement-deadli",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "FERC Large-Load Tariff Proposals Refinement Deadline",
+    "why": "NAM urges the Federal Energy Regulatory Commission to refine large-load tariff proposals, suggesting a decision or revised proposal timeline within the week.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261210-nam-urges-ferc-to-refine-large-load-tariff-proposa"
+  },
+  {
+    "id": "c-20261215-peak-import-cargo-season-expected-to-extend-beyond",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Peak Import Cargo Season Expected to Extend Beyond Mid-December",
+    "why": "Import cargo volumes are defying forecasts and extending the peak season, with tariff front-loading cited as a contributing factor.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261210-import-cargo-volume-defies-forecasts-extending-pea"
+  },
+  {
+    "id": "c-20261215-port-newark-solar-system-operational-excellence-re",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Port Newark Solar System Operational Excellence Review",
+    "why": "Following the award for its solar energy system, Port Newark may face further scrutiny or operational reviews regarding its environmental initiatives.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "ref": "u-20261210-port-newark-container-terminal-wins-2026-governor-"
+  },
+  {
+    "id": "c-20261215-la-long-beach-rail-backlog-and-container-dwell-rev",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "LA/Long Beach Rail Backlog and Container Dwell Review",
+    "why": "With nearly 30% of containers at the Port of Los Angeles dwelling for nine days or longer, a review of rail backlog solutions is imminent.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "ref": "u-20261209-port-of-los-angeles-container-dwell-hits-29-7-at-9"
+  },
+  {
+    "id": "c-20261215-uk-finance-minister-india-visit-and-scotch-tariff-",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "UK Finance Minister India Visit and Scotch Tariff Dispute Resolution",
+    "why": "A dispute over Scotch tariffs is expected to dominate the UK finance minister's visit to India, potentially impacting bilateral trade relations.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261209-why-a-scotch-tariff-dispute-will-dominate-the-uk-f"
+  },
+  {
+    "id": "c-20261215-china-trade-war-response-measures-implementation",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "China Trade War Response Measures Implementation",
+    "why": "Following the EU's announcement of new powers in case of a trade war with China, implementation or further escalation is expected by mid-month.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261209-eu-arms-itself-with-new-powers-in-case-of-china-tr"
+  },
+  {
+    "id": "c-20261215-audi-georgia-plant-tariff-relief-decision",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Audi Georgia Plant Tariff Relief Decision",
+    "why": "The US details proposed tariff relief for Audi's $4 billion Georgia plant, with a final decision expected within the week.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261209-trump-administration-outlines-proposed-tariff-reli"
+  },
+  {
     "id": "c-20261220-brazil-aircraft-tariff-decision",
     "d": "2026-12-20",
     "approx": true,

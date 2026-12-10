@@ -117,7 +117,7 @@
     "aliases": [
       "USA"
     ],
-    "latest": "2026-12-01: R-CALF USA seeks four-year tariff on imported lamb to help rebuild U.S. flocks"
+    "latest": "2026-12-09: USA punishes a shipping company network accused of moving Iranian oil with shell companies"
   },
   {
     "id": "world-trade-organization",
@@ -244,7 +244,7 @@
     ],
     "about": "Indian shipping firm focusing on gas carriers, with recent dividend declarations and profit jumps.",
     "aliases": [],
-    "latest": "2026-12-07: Great Eastern Shipping Company Ltd Technical Momentum Shifts Signal Bullish Outlook",
+    "latest": "2026-12-09: The Great Eastern Shipping Company - Crompton Greaves among 4 stocks closing below VWAP",
     "addedAt": "2026-11-07T16:59:35.572Z"
   },
   {
@@ -273,7 +273,7 @@
     ],
     "about": "German automotive manufacturer facing potential US tariff relief agreements for its new Georgia manufacturing facility.",
     "aliases": [],
-    "latest": "2026-11-10: Toyota Wants Audi’s Rumored Sweetheart Tariff Deal: TDS",
+    "latest": "2026-12-09: Trump administration outlines proposed tariff relief for Audi’s $4 billion Georgia plant, Sen. Bernie Moreno says",
     "addedAt": "2026-11-11T18:27:52.460Z"
   },
   {
@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-12-08: China's export machine is still humming, so what of the US trade war?",
+    "latest": "2026-12-09: EU set to unveil ‘kill switch’ in case of trade war with China",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-12-08: EIA Sees Soaring LNG Exports, Lower Natural Gas Prices in 2027",
+    "latest": "2026-12-09: Natural Gas Price Forecast: EIA Sees US Supply Outpacing Demand",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -392,7 +392,7 @@
     ],
     "about": "Generic term for news outlets; excluded as it is not a specific entity like a company, port, or country.",
     "aliases": [],
-    "latest": "2026-12-07: Natural Gas News: Can Colder Weather Lift Prices Against Ample Supplies?",
+    "latest": "2026-12-09: In the News: Tariff Refunds, Carbon Tax, Transshipment",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -405,7 +405,7 @@
     ],
     "about": "Generic term for statistical data providers; excluded as it is not a specific entity relevant to supply chain strategy.",
     "aliases": [],
-    "latest": "2026-11-27: U.S. Freight Update: Port Congestion, Rail Performance, Barge Rates and Diesel Prices - News and Statistics",
+    "latest": "2026-12-09: Egypt Opens Expanded Ain Sokhna Port with Red Sea Container Terminal - News and Statistics",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -715,5 +715,19 @@
     "aliases": [],
     "latest": "2026-12-07: Home Depot (NYSE:HD) Leadership Shake-Up Puts Blue-Chip Retail Strategy In Focus",
     "addedAt": "2026-12-08T00:29:45.790Z"
+  },
+  {
+    "id": "national-shipping-company-of-saudi-arabia",
+    "name": "National Shipping Company of Saudi Arabia",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "about": "State-owned shipping enterprise in Saudi Arabia focused on maritime logistics and cargo transport.",
+    "aliases": [],
+    "latest": "2026-12-09: The National Shipping Company of Saudi Arabia (4030/SAR) Stock Price Prediction for 2027, 2030-2040",
+    "addedAt": "2026-12-10T01:35:05.438Z"
   }
 ]

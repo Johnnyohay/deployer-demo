@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-10",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "55 new stories since the last brief. The busiest areas: trade policy & tariffs and port activity & infrastructure.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Yang Ming's November Revenue Hits NT$21.17 Billion, Up Over 66% Year-on-Year; US Section 301 Tariffs and Port Congestion Emerge as Two Major Variables",
+      "what": "Yang Ming's November Revenue Hits NT$21.17 Billion, Up Over 66% Year-on-Year; US Section 301 Tariffs and Port Congestion Emerge as Two Major Variables",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261209-yang-ming-s-november-revenue-hits-nt-21-17-billion"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Customer advisory: UK port congestion and Christmas delivery disruption",
+      "what": "Customer advisory: UK port congestion and Christmas delivery disruption",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261209-customer-advisory-uk-port-congestion-and-christmas"
+    },
+    {
+      "tag": "Port Activity & Infrastructure",
+      "h": "Egypt Opens Expanded Ain Sokhna Port with Red Sea Container Terminal - News and Statistics",
+      "what": "Egypt Opens Expanded Ain Sokhna Port with Red Sea Container Terminal - News and Statistics",
+      "you": "Port bottlenecks are the physical manifestation of supply chain friction.",
+      "ref": "u-20261209-egypt-opens-expanded-ain-sokhna-port-with-red-sea-"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "Natural Gas Price Forecast: EIA Sees US Supply Outpacing Demand",
+      "what": "Natural Gas Price Forecast: EIA Sees US Supply Outpacing Demand",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261209-natural-gas-price-forecast-eia-sees-us-supply-outp"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "China’s Smart-Car Chip Supply Chain Is Running Out of Time",
+      "what": "China’s Smart-Car Chip Supply Chain Is Running Out of Time",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261209-china-s-smart-car-chip-supply-chain-is-running-out"
+    }
+  ],
+  "watch": {
+    "h": "U.S. tariff proposal deadline for Washington-Beijing trade truce pressure",
+    "why": "December 10. A new U.S. tariff proposal is threatening to disrupt the fragile trade truce between Washington and Beijing before January 10."
+  },
+  "idea": {
+    "h": "Logistics & Freight Rates",
+    "why": "Prioritize diversifying inbound routes away from congested US lanes toward emerging hubs like Liverpool, Chennai, and Malmö while validating new tracking capabilities. Major shipping lines are already pivoting to avoid congestion, and proposed trans-Pacific tariffs could lift ocean freight rates, making visibility into alternative ports essential for cost control."
+  },
+  "auto": true
+}
