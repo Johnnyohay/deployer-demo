@@ -1,5 +1,51 @@
 [
   {
+    "id": "u-20261211-market-rider-who-really-pays-for-the-philippines-p",
+    "d": "2026-12-11",
+    "title": "[Market Rider] Who really pays for the Philippines’ port congestion problem?",
+    "body": "[Market Rider] Who really pays for the Philippines’ port congestion problem?",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [],
+    "src": {
+      "t": "Rappler",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWk5oZGFhZUFnbTlpVTQtZmI4UERRb0ZLYnJZNW1WemJTMVlKbjZweHBvVVM4RGxCYWJSZzB2TWNTeHpIZ0JJMEZvR0FTcDMxbHN1dDI2QkNhUy1RVHFDWnBCbUdnTTdEQXpFWUNreGxrdGVMVFRjOXpuWFdKcmllbXJzVi1FVTVJV2JrYlpETmVxRTJHYW44SjRQXzNwbGs?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-nvidia-unveils-ai-chip-supply-overhaul-to-stop-chi",
+    "d": "2026-12-11",
+    "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+    "body": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "Nvidia",
+      "China"
+    ],
+    "src": {
+      "t": "NZ Herald",
+      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclc5RF94VFJoQ1ZvVUV4MnZfZzBraDRxVlhQYVNCd2xnQ1hzdkNyYWVneGhjWDNxMGYxa1JsSktkSmczTE9PNHFuLWdSVV9kdWpIZVo5Ymk0cjFaYnBVRlJXbDdwTUFlakl6eTF0U3BqV1M0ZTZuUkFtYkxBSDdYeGxSdHhMLWt0SkQ1ZXJVQTRZcUVXamVpTElhWjVWZVhaajZwT0NMUnJBTjRvb0N3ekJka0ttTy1rVlZoOVlfb3Y?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Nvidia"
+    ]
+  },
+  {
     "id": "u-20261210-inside-india-newsletter-modi-is-turning-trump-s-tr",
     "d": "2026-12-10",
     "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
@@ -82,6 +128,982 @@
     "addedAt": "2026-12-10T01:14:49.713Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261210-factory-reshoring-push-draws-64m-to-metals-supplie",
+    "d": "2026-12-10",
+    "title": "Factory reshoring push draws $64M to metals supplier Nox",
+    "body": "Investors are funding the supply chain behind U.S. reindustrialization. Nox Metals raised $64 million to expand a business that cuts and ships metal to American manufacturers The post Factory reshoring push draws $64M to metals supplier Nox appeared first on…",
+    "why": "Shifts in regional sourcing strategies reveal where supply is becoming more volatile.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "type": "News",
+    "companies": [
+      "Nox Metals"
+    ],
+    "src": {
+      "t": "FreightWaves",
+      "u": "https://www.freightwaves.com/news/nox-metals-64m-series-a-khosla-reindustrialization",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Nox Metals"
+    ]
+  },
+  {
+    "id": "u-20261210-empire-pulls-profit-outlook-amid-economic-volatili",
+    "d": "2026-12-10",
+    "title": "Empire Pulls Profit Outlook Amid Economic Volatility, Tariff Risks",
+    "body": "Empire Pulls Profit Outlook Amid Economic Volatility, Tariff Risks",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "WSJ",
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDM5WF8yN2lzeWU3cUdQNVdkOWtkV2IyQmhqWXVLLWxCcXFxSUdydEJRR0hWYTZmNlIxNGtQQlhVc0wtUmxhV2FQbTJ6cUV5VjhCMEhXMC1VQ3NHdjQ4dWltQUNMMnBaNXJYa3FlU09VYjVSQUFNNlpfbEhvU1RYU1c4c3Njd0d4Tk1kVUstY2hwX0NMamJHMjl0Vm14bDZqa2I2c3BrY091VUhZRjRj?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-southport-acquisition-corp-ii-cl-a-port-stock-pric",
+    "d": "2026-12-10",
+    "title": "Southport Acquisition Corp. II Cl. A (PORT) Stock Price Today - The Wall Street Journal",
+    "body": "Southport Acquisition Corp. II Cl. A (PORT) Stock Price Today - The Wall Street Journal",
+    "why": "Major deals often signal shifts in supply capability or new market access.",
+    "sectors": [
+      "strategicpartnershipsma"
+    ],
+    "type": "Strategic Partnership",
+    "companies": [
+      "Southport Acquisition Corp",
+      "The Wall Street Journal"
+    ],
+    "src": {
+      "t": "WSJ",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwVlZnWWMzbXgzYmtMNDZ1Nm1kdU5pZVprbm5mbkUtZ05GZm8ycDVUOHlCWTB1VFNZS2dlVXlVTXlIeWtRMkNFZFR3bWpqQl9PcnpNaQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Southport Acquisition Corp",
+      "The Wall Street Journal"
+    ]
+  },
+  {
+    "id": "u-20261210-britain-secures-717-million-in-india-deals-presses",
+    "d": "2026-12-10",
+    "title": "Britain secures $717 million in India deals, presses for lower tariff on all Scotch",
+    "body": "Britain secures $717 million in India deals, presses for lower tariff on all Scotch",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Reuters",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFFUX2g3S0wxUkRiSC1ZWjhMU3lCR0FlSWVFd3hSMV96TS1uQzZNcnRWR3FaaTV5TEpfRE5iVmhkVW1aQTZocUl5R2N4c2FGNl9aeUVtS0pqNWNrTk1DQUJCYW5yRUJLc0JiZHJLSHZNNmI5dmh3TkNkOXB1dVpGcUhLQ05PVXRBZjVRSWl3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-costco-profit-tops-wall-street-estimates-on-tariff",
+    "d": "2026-12-10",
+    "title": "Costco Profit Tops Wall Street Estimates on Tariff Refunds",
+    "body": "Costco Profit Tops Wall Street Estimates on Tariff Refunds",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Costco"
+    ],
+    "src": {
+      "t": "Bloomberg",
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkZjN1RwNHhJWE1CbmREM29WWXh2RkxwYW15WXUyc2VJN196OXFmbjhha3RPMlNKbDB3ZlJQTFBCY19DUHZweXBrRkhMeWx0SzhaWm1weHZsbVhpa1I1RlYwMGY3dGROcWdTVG1wMFRTR2tjQW1TZFlzRXBkR1NaMFVkSlR2MUZFSWxQNld4czlDYUpxT2hSVTNCTlI0RVN0WGtiVEE1alczbkJXaGc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Costco"
+    ]
+  },
+  {
+    "id": "u-20261210-modi-heads-to-europe-canada-for-mega-trade-deals-u",
+    "d": "2026-12-10",
+    "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+    "body": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Al Jazeera",
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWNmZE1hVFFvM2dEMXkwMzJGNEttUzhyWmY0cUdYNHlDZ2lnTXRTNVVYVzFGZlB3WnNhZV9RTjZ3aUdGWFNGcWpQNF9weTdpdUk4T3o1NTU5U244U0UxczY3a2dHRWlFRHNQQ1o4LTlkdGd4aGcwSDhvNGtKZEZodmVOLWRQZmREYjZPWngxcEw2TUFCSGhCUTlGWmd4d1RFZWVkNl96Y0FSTWpoVVNnVk91QmI3WknSAbwBQVVfeXFMUHE4M0R6clFmeGh0dUN3TnRGdDRPS0ZpNmlFNVpkMlNMUzFDSGNJc2Q4QzZPUjJzYms4WC1qRE5sRG9ZYjdwc1FabWk4eDNvSjZwdkpQaVdkYlZjeFhlbFB0RHl1MHAxZUk1M2JXdWd0MWdWU2ppNE90dUd2Njl5MFd0S1pJSkFyX29jaEVmRXctZWlMTWV5SHFEV0VWRXBHVGt2cHl1QkduZE91dTlnVGhPbFRYM1ZvNENjblM?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-trump-s-failed-import-tariff-policy",
+    "d": "2026-12-10",
+    "title": "Trump’s Failed Import Tariff Policy",
+    "body": "Trump’s Failed Import Tariff Policy",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "American Enterprise Institute - AEI",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UMkdXdTFpQlZBWTZvM0pFdlFKb18tbnhUeXpYV1AwbE1naG5jSWNncmc0aVIycHd6U1phSThpOVJ5MXZuMGlEY3h2V1J4aXBJWkhFT1VVVFFFTWxFUU83TEllVEI0ZUJRb1Foa1JRR0JzalE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-ai-is-burning-a-hole-in-trump-s-tariff-agenda",
+    "d": "2026-12-10",
+    "title": "AI is burning a hole in Trump’s tariff agenda",
+    "body": "AI is burning a hole in Trump’s tariff agenda",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Lowy Institute",
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjhRcnpsTFhrZXQxWUpES3g1YVhyS0NvRXRZVGFuOFpDWTBLYVlXV05ueWpZR0RZdllVUkZPbWV4YmdPWkR2bHVxVlBMaWg0enRBUy1qWFI0N1BKdUp6N2p2dGlhaVBha0pWZlVTTXRzOFdpVUU0MVJGYUNQQUkyMzNhVWx5Z2I3ZzJUNWF5LXNBaS16U0E?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-this-small-business-is-still-waiting-on-its-full-t",
+    "d": "2026-12-10",
+    "title": "This small business is still waiting on its full tariff refund",
+    "body": "This small business is still waiting on its full tariff refund",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Marketplace.org",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMjUzMkhZaEpOT2RCYVpZM1NmaEhiRXBBcHVhdmE2MHdWdmMxYV9ETkxMZnJyTGN3c2FId0Q2VjZDbFNhbmpiOWlyby10R202ZjBtSU4wSGxxb19maGs2djYweFJIVW01X3otTjBvREFhRDg3YmJSaDE1Qjg0ZVZiT2ZHMXA5clRSRXQ5X1JWNVZFZXpVMmxPaGJrc3dCQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-costco-says-it-s-using-tariff-refunds-to-cut-price",
+    "d": "2026-12-10",
+    "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+    "body": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Costco"
+    ],
+    "src": {
+      "t": "MarketWatch",
+      "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRTd5b1NLYTZ4blc2Nmw0azEzbDZSTk9yazk3cTJqWEJFeE9xWmNMeEZPaVZleEpfdkpLRDFHQnNaR1l6MVRmaUZXQkdzaVBhMFBWOTB6cThjU1pWR0IwNlE4ajdfSXphenJLZG9VV21pbTV5Q2ZDY0dmUl96eHU0bEwxb1haY0RELS1LRUJpLWdVOVVKQ08xZGw4RXNyd0Q5ZEVRMENIcUZNc3BVbmUzT3hRR3ZVakVaZEU0U01PZ0JlR0lBZ0E1N0p6SDhkOGtneU9udFZuN2ZzWGZMTmdOdTNUTThtUE0?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Costco"
+    ]
+  },
+  {
+    "id": "u-20261210-my-new-unpopulist-article-on-how-to-curb-executive",
+    "d": "2026-12-10",
+    "title": "My New UnPopulist Article on How to Curb Executive Tariff Powers",
+    "body": "My New UnPopulist Article on How to Curb Executive Tariff Powers",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Reason Magazine",
+      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDlqSEFyOWtObnFVQm1PSk9jazE5ZzdDVGxuTkt6Ynh2WmloSjQ3YUJlRVJZRXhkbEZrdXdxRllvc1phNGV4eW1kSDg3andqN0xwVnlLbkVTS1FvRUJtR3NzT2tZN3BfZXF0YTRITlV2Q0pTLWVkV3Vmc3ZQdG9UQUExdkhUdUtnRzRYa2dMZ2N4UVJhR2JnN3g4dGI3eWVWR3Z5eQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-strip-presidents-of-their-tariff-power",
+    "d": "2026-12-10",
+    "title": "Strip Presidents of Their Tariff Power",
+    "body": "Strip Presidents of Their Tariff Power",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "The UnPopulist",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iT1c5cmw3aTZQcU1CaURLdnUybjVCTy1zWEZTUTZ3cDFCYTQ3cnNVck9OUHpmWERyVWxnX1pHSDFiRXNkQ24yMkx5cVVfU085U1NCWnNKVjRkYzNtQTIwVTN2aTZibTV2dnFHd2l4YmtDdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-propublica-finds-stanley-black-decker-using-tariff",
+    "d": "2026-12-10",
+    "title": "ProPublica finds Stanley Black & Decker using tariff refunds for bonuses",
+    "body": "ProPublica finds Stanley Black & Decker using tariff refunds for bonuses",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "ProPublica"
+    ],
+    "src": {
+      "t": "Connecticut Public",
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWlkTUJaelh4QXBQY1Mxa05DTU40U2ZRa3EtUDhPX2RWc3dQSnZkTFM0VVBlTDZLYU1TZzhkTGdlcHdRdFdNZW5vZ1ZoQ1Q3TGlOSnFQYW5mNlJVS2JBdlhmRm45MFR6Q2ZyZmktbm5UN3V0WFFyVldIdlQ2OFhlNlIxVGFqbXBCMkVfWXU4MnlsRExVWG1mNFpMUDRZNnltdDQwYmdTT1JVSnUzSl9mTg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "ProPublica"
+    ]
+  },
+  {
+    "id": "u-20261210-tariff-tensions-complicate-usmca-trade-negotiation",
+    "d": "2026-12-10",
+    "title": "Tariff tensions complicate USMCA trade negotiations",
+    "body": "Tariff tensions complicate USMCA trade negotiations",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "USMCA"
+    ],
+    "src": {
+      "t": "Brownfield Ag News",
+      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3BwLS1TeHhDN0hZcjBBc0dIVUZ5aW1XTUNhcXc0NmJsUmE5ak5hV2xHd3JrQm5yT3Q2eWhHUUtzVXhVajZwWEw1R1VHOXVRX3doY3VHMDlCQ3NtX0pabFhBQUxLNTM0Z05tSGN3bUVaOWhUQUQ1RENhTjliTWZZWFZqZHBXNFVkeWFOeEZWYw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "USMCA"
+    ]
+  },
+  {
+    "id": "u-20261210-commentary-the-tariff-rate-will-change-before-you-",
+    "d": "2026-12-10",
+    "title": "Commentary: The Tariff Rate Will Change Before You Graduate. Is Your MBA Ready?",
+    "body": "Commentary: The Tariff Rate Will Change Before You Graduate. Is Your MBA Ready?",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Poets&Quants",
+      "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQclRic0hzQ3VBNjFxSDg3OXZueVdwRkNtVlFoQ3V5Mng2WGlaRm9IZW12YUdSMTBNQ2RTUzlHS3hpVENYYzctbjBpZzRyMDREVG5sUkdueFByY0ZGTkFvTFFwQklPbVpDWGhwSHBuaUk4eEJhRnU1VUxla0hkemlhSGJQZDFVUEFBSTk2Ym8zaVY0Wm1zSXg0cW5pTHhSM1dvRWtYYXFsZm1DcDcxa1pEQXVQcGsxY3hfVGpfSnZqRnVGUHc0Y1FaWmVvREFXVUZYaUlUNFp4a0hWZUVVeVMw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-vi-t-nam-concludes-u-s-tariff-talks-as-h-n-i-fast-",
+    "d": "2026-12-10",
+    "title": "Việt Nam Concludes U.S. Tariff Talks as Hà Nội Fast-Tracks $920 Million Trump Tower Project",
+    "body": "Việt Nam Concludes U.S. Tariff Talks as Hà Nội Fast-Tracks $920 Million Trump Tower Project",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Project"
+    ],
+    "src": {
+      "t": "The Vietnamese Magazine",
+      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUE1vM3RocGlsOTlfTDhhNGV0UlVZdE55eC1VTmtRUWVrc25QTDh3QzQxbTJnTS0zODNSZmpnQ3BwMURlUDQ5dUc2elBFcGo1bGFLSWNxTlRnT0VnaF9ieF9LUFo2MVhldjdaZGFvUmJRUWg1MHpFX2dZcWlTa3d1XzIzR05vRG8zSmtYb0NXeF9NempTOU5oVTJUdV95VDBhYm9UZDIwVVFtcDVaZXJiZmZlcHJNR2lPUV83aU5iV2Z4UQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Project"
+    ]
+  },
+  {
+    "id": "u-20261210-courts-not-congress-may-offer-seafood-industry-s-b",
+    "d": "2026-12-10",
+    "title": "Courts, not Congress, may offer seafood industry’s best shot at tariff relief",
+    "body": "Courts, not Congress, may offer seafood industry’s best shot at tariff relief",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Congress",
+      "Courts"
+    ],
+    "src": {
+      "t": "IntraFish",
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHBueE1sNWtrQW05SkdmQy13V25ZN0FxOXpmUGxFbWZSLWNoVXdKbnZQSHF0dFd5YmtMYVZCTUhjQnRncG41VWpUWFVPajQ3NmxMdWI0TEFnYkpzSWdNU3hIUTZmSXRDSlczaDFaYVZLaTNoNWlCTDNzR3NpbW5QbF9oVk03LWhiTE1tUDRSSWFaRDF4b2Zva2pzSHFpX09rMjlmTjdVN0Y4U05BWGpqcTZkdnFDTDZ4WjVv?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Congress",
+      "Courts"
+    ]
+  },
+  {
+    "id": "u-20261210-global-port-congestion-remains-at-near-pandemic-le",
+    "d": "2026-12-10",
+    "title": "Global port congestion remains at near-pandemic levels",
+    "body": "Global port congestion remains at near-pandemic levels",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [],
+    "src": {
+      "t": "Splash247",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdkR4NktGQXhWZzNGTE1LVmpLOG0wdHFNb1lCbkExTzQ2Q2lSbTVvY3Q3WmU3cU55VmZjWWRESW5qajJtSlY2a245aFdhT1RWd3VOSTdhT2prX0hVQzFJTjNOMEppMEh6RG1scFo2VVEzNzJyWW5QVE1hOFROb3BBTkx3WQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-port-congestion-protecting-your-inventory-with-air",
+    "d": "2026-12-10",
+    "title": "Port Congestion: Protecting Your Inventory with Air Express Alternatives",
+    "body": "Port Congestion: Protecting Your Inventory with Air Express Alternatives",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [],
+    "src": {
+      "t": "DHL",
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMlVMbnlvQmFNa1d3RTBFYnFrNVdaS3FPTEw0OUhvWVVwVGc0ZjcyS3JSdjV2S2twazBrT2Njd2NsNl80bVk5WW9jQ1IyZWJPY19XM3BwdHB0VDRVRE9obnFUZFlqRzVLZzhZLWR0MGFvRUpjYm5SeXAyOUw5U3pSZ3FoOVhvYXBrYWc5MnVDN1R3anRZUVZQWU95NDlSNmxVVE5ndFZ3VVd4cFJkYUE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-how-durban-s-port-congestion-is-driving-gauteng-s-",
+    "d": "2026-12-10",
+    "title": "How Durban's port congestion is driving Gauteng's warehouse boom",
+    "body": "How Durban's port congestion is driving Gauteng's warehouse boom",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [],
+    "src": {
+      "t": "Mail & Guardian",
+      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTElsOEJENV95QlBiWUR2TFFraWdhQmlrbWNQRFZaU1U5VmZ2U2paUTVMMHgyYnlqQXgwdFlic1YzOVljY0x5YTdhVEZleFJYR0FJQmt3cVRKc2ZzN25tNTZiamZDS3kzODhiWERkYWhwRzU5SXRIRnpGbHdQWjg5bk9KRHJjdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-russia-will-respond-globally-to-ukrainian-attacks-",
+    "d": "2026-12-10",
+    "title": "Russia will respond 'globally' to Ukrainian attacks on its vessels outside conflict zone, warns Putin",
+    "body": "Russia will respond 'globally' to Ukrainian attacks on its vessels outside conflict zone, warns Putin",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Anadolu Ajansı",
+      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT3FYakVSRkc4UUxxWm5YUTdlQ05pQ2luLXpZZTZJZVYya1ZEZDcyQlFlWVFnM0hQV1dWNExDZTgzejRaRXYwV3o1WmkteG5qV0IybWJ3SkxiVmFrU0o3QUJNYVk5REFnbzVsbTFqcGxFNVlTQ2FlVDRaa1ZiVWczS0s1dXBydkxQZjJHNmVWcmJTSGMwS3VTRERfdmN5ZXhieV9GNzNvNWVtM0o2WjhIWVZVUW9Gd2FaWncyRUY4MHhXRDNiaUZSZjZzTFZILXV6YmxN?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-a-propos-nvidia-unveils-ai-chip-supply-overhaul-to",
+    "d": "2026-12-10",
+    "title": "A propos - Nvidia unveils AI chip supply overhaul to stop China diversion",
+    "body": "A propos - Nvidia unveils AI chip supply overhaul to stop China diversion",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "Nvidia",
+      "China"
+    ],
+    "src": {
+      "t": "France 24",
+      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGZGRk85bWxnUXEwSHRHeHhNVXFnZ01KT3ZWYnJ6dGNXWkllem9GdFJyX3psSFRidWVVWHAxXzc4aERDOWpzOGNMNTBYZHlRVnZnZGFHb3pkbDAyYVBBR3VUWUd0c0hyMEJrY0tVVGFzek1rNXV4eVhVdzBVVUpVb291M1ZEb2ZXQk1BdVJ4eDExbkFqbmd3Q3F2WlFwUHVtdXNwOXA0OVUyRmx4eUdFYkd2QzRBQm9p?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Nvidia"
+    ]
+  },
+  {
+    "id": "u-20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-chi",
+    "d": "2026-12-10",
+    "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+    "body": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "Nvidia",
+      "China"
+    ],
+    "src": {
+      "t": "France 24",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEs1QldMRDQ4bzdVekJtZGdwSkZVTzhlcUs0cFB1RHBuY2tRMTFOT1FvNnozODY3TU9aUXg0cmpwZG1zemozLWJVN216VWk2dkJ3NjJtTUFZMUJKZ2MtMVYyc3daYVF3c3dadWxGaW9wX1BZMHNoSnNCWXdkcnpFRUZtWU1fZjRYSDBFaWVZR0xLUlZk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Nvidia"
+    ]
+  },
+  {
+    "id": "u-20261210-nvidia-tightens-ai-chip-supply-chain-controls-shar",
+    "d": "2026-12-10",
+    "title": "Nvidia tightens AI chip supply chain controls, shares data with US authorities",
+    "body": "Nvidia tightens AI chip supply chain controls, shares data with US authorities",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "Nvidia"
+    ],
+    "src": {
+      "t": "Crypto Briefing",
+      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pUHB6QS0wbzdMejFKZTBmSWRveU9SSUtvRl9vdFlNdUJReS15eDhmdkdkXzdRdWQyM2RpaV83MmxvVzJHR2stSENnZDVNYnk3RGdpLVBNSkVPZDhYWEZ1S0pOcV8xeFJYV09Md3cwT244MXJkZXUya2RrSzI1QQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Nvidia"
+    ]
+  },
+  {
+    "id": "u-20261210-us-protection-of-chip-supply-chains-leaky-lawmaker",
+    "d": "2026-12-10",
+    "title": "US protection of chip supply chains 'leaky', lawmaker says after Huang hearing",
+    "body": "US protection of chip supply chains 'leaky', lawmaker says after Huang hearing",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "marketscreener.com",
+      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOFp4Y2syODV4VmZCU0ZIVXM2ckRMRHFEbzZzLXBZUnVobVN6aFJEaGhqRWZaX0RaNmc4cEFJb3oxcEd2RGJiM2trRXoyYWRRMW9IWHRZUTc3TjF1QURqeFB5VVNVa2k4U0U2WE5HWWZ5NXJnektOT2FPckpnODZLbnRvemJUaThZMUREQWgtSjdKM2JFR1FyOTNwdVQyN0hVSmR0OWxFMF9PNVZseUNyMnd2TmJLV05xQWpETUp3QnNmNlZXQ1Vz?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-oil-supply-is-growing-prices-are-falling-is-the-en",
+    "d": "2026-12-10",
+    "title": "Oil Supply Is Growing, Prices Are Falling. Is the Energy Crisis Really Over?",
+    "body": "Oil Supply Is Growing, Prices Are Falling. Is the Energy Crisis Really Over?",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Наша Ніва",
+      "u": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0xTFI2TGdkbFhvY1loY0ZGb0x3S2daYnE1MlhnS1RPS0M5YmpTLVpoWEZLOXljSWZhWm1XWE5UZDNIWGs0S1HSAUtBVV95cUxNdTRNWk5EdW9LRlRxXzliMWZzbDZ4VHNGVS1FUWFsdlgwdGY2bUw0VjN4V0xSN1ZDSkMwckZEeWlfUFBfcXBDRjNXSXM?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-us-natural-gas-exports-to-mexico-top-7-3-bcf-d-des",
+    "d": "2026-12-10",
+    "title": "US Natural Gas Exports to Mexico Top 7.3 Bcf/d Despite Cenagas Restrictions",
+    "body": "US Natural Gas Exports to Mexico Top 7.3 Bcf/d Despite Cenagas Restrictions",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Natural Gas",
+      "US Natural Gas Exports"
+    ],
+    "src": {
+      "t": "Natural Gas Intelligence",
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGJka3N1eW1CVks4UmJOMjdKTE41akg0elRnRk5zTHUtN3Z6U19zRVBNMHNBS3dDWWRiV0dndVZ5bDR6Tm5paVRzNUtPWGRzd1JNNHZPcEdzUlN2ZGlOTUVON2dLQUN0alUxTEVOcmZCY1J2LXA4SWNjeVM3bk9NYWNqWVI3eTZQSGlNSmhaUHd2STFPQy1Ec0F2U0NZWlJTWlFWTTJJTFd5Znc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "US Natural Gas Exports"
+    ]
+  },
+  {
+    "id": "u-20261210-russian-lng-races-to-europe-ahead-of-ban-as-natura",
+    "d": "2026-12-10",
+    "title": "Russian LNG Races to Europe Ahead of Ban as Natural Gas Supply Risks Loom",
+    "body": "Russian LNG Races to Europe Ahead of Ban as Natural Gas Supply Risks Loom",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Natural Gas",
+      "Supply"
+    ],
+    "src": {
+      "t": "Natural Gas Intelligence",
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYlgzMTBxWWEwaEdVTW9FQ1gwVVVPZVI5RFlmdEJnTHBuWThoS1VrQUQ5bE92dWJYcnJXSEdXZFZyVGpZelE1ZjU4RG0yX1g3b1RxNFRrV1BjeGhINFlrUU1GYjVubG5CQUc1bnYxZEItYWQ3Wk8tTTRVVzNMVHcwOEFlMXJBZll5V2dUMW11eEs1Q3F2UmRQSU5ZUWYyTVlBTGU1MkFIZ2Rfbzg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Natural",
+      "Supply"
+    ]
+  },
+  {
+    "id": "u-20261210-anr-eyes-canadian-natural-gas-supply-for-917m-nort",
+    "d": "2026-12-10",
+    "title": "ANR Eyes Canadian Natural Gas Supply for $917M Northwoods Pipeline Expansion",
+    "body": "ANR Eyes Canadian Natural Gas Supply for $917M Northwoods Pipeline Expansion",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Natural Gas",
+      "Eyes Canadian Natural Gas Supply",
+      "Northwoods Pipeline"
+    ],
+    "src": {
+      "t": "Natural Gas Intelligence",
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzQ3NHotcDhLT2ZtSkpOb1AxT3ZJY1RFb2VwZnFGZWpRYnVWeU9jMGdqQ3RnT0Y0a2JlVGNpMllOX2VhRW5DU3VnN05BSWUzRHpUUXIxOTczSk1xN0xrSGIwbVZhc0RiVFRvVXcxbUpDSkVTVTB5aGU2dFFic2Vjd3M0dndackZjbkdKeU9kMkpGM215dVpSS21TQmVNNHBQRENuam5ETDhsRmJ0Ymc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Eyes Canadian Natural Gas Supply",
+      "Northwoods Pipeline"
+    ]
+  },
+  {
+    "id": "u-20261210-port-newark-container-terminal-receives-2026-gover",
+    "d": "2026-12-10",
+    "title": "Port Newark Container Terminal Receives 2026 Governor’s Environmental Excellence Award",
+    "body": "Port Newark Container Terminal Receives 2026 Governor’s Environmental Excellence Award",
+    "why": "Port bottlenecks are the physical manifestation of supply chain friction.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "type": "News",
+    "companies": [
+      "Port Newark Container"
+    ],
+    "src": {
+      "t": "Maritime Logistics News",
+      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRUxNZjNiSkJzZnU5TVNZdXBqMEtOU1BwZUJ4U21ENjk1Umh6WnlLVk4xR3pCNklXV1ZqNmFPVDZJdThzV19mVGxyaExmQnd5UjcyNUhFQzhPSG84djNpWnJXZHpmV2tYNjlEZDhoSS1oZEdOeXoxMnJScHJMRHpwMGpXak1HM29yOTZEeTZ1NUxKZ9IBlwFBVV95cUxOOXZTREhBUzVtVU84ZnVkZEk1YWVLaFR3eUU1WnVma0EyTFBlNW41MUtNTjdielFZMC1aVlhWWnZuRHluenpzUkVNaXNTUjhpdlBTUUdiNnBzZWs4VFpXdTk1Y3oyQ1BkMnhzcDN5Q0FUWnM5YTRFeUxQdTlOX0RGNWlZdGZCUzBjVW5IdUxWblJkUjN0WGd3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Port Newark Container"
+    ]
+  },
+  {
+    "id": "u-20261210-port-newark-container-terminal-receives-new-jersey",
+    "d": "2026-12-10",
+    "title": "Port Newark Container Terminal receives New Jersey’s 2026 Governor’s Environmental Excellence Award",
+    "body": "Port Newark Container Terminal receives New Jersey’s 2026 Governor’s Environmental Excellence Award",
+    "why": "Port bottlenecks are the physical manifestation of supply chain friction.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "American Journal of Transportation",
+      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZHRqX0hManBibkVwYUdxNWVwdjc2UHF1Y0NEb0RlY3hVVE5GVlZ2TDBQaWNxeGk1VTZwTzlNbmMyN2VHaUZwUzBETnpaNTJJelZLeE1xNFFNMDRGbFcwdkx4ODVFQy16Um9vc3J3ZkQwa0k2Uy04X1p1aVJQWEl6MllYZE5mclQwdjV5czUzVTNSMjd0TzlmVExTSFNpaHhxSHRoZno4YmxaSjBWNFhMbENKT0FJcVp0a3NzanR3bWo?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-shanghai-port-completes-1-4-million-teu-container-",
+    "d": "2026-12-10",
+    "title": "Shanghai port completes 1.4 million TEU container terminal expansion",
+    "body": "Shanghai port completes 1.4 million TEU container terminal expansion",
+    "why": "Port bottlenecks are the physical manifestation of supply chain friction.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Container News",
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNakR5ajlkUzNSZjdBbFNqYUJaa0k5UUQzdElsbUx2dUZJVlo0dUpKQ21jOEFabGJrVFVNdUhYZVY1cGdteElMOGlWXzNxYkE1YTYzMDlVOVZaQW5RWHZTZ3ZhNUVVUTRxVE9VbUplZm9IbWVvTmFDWGIycDVudTVLMjdTNF9ST21qMTJ6SXZ6dFUzT0FKUTB3RUZqQ24?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-xiamen-port-development-to-bring-new-investor-into",
+    "d": "2026-12-10",
+    "title": "Xiamen Port Development to bring new investor into container terminal project",
+    "body": "Xiamen Port Development to bring new investor into container terminal project",
+    "why": "Port bottlenecks are the physical manifestation of supply chain friction.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "type": "News",
+    "companies": [
+      "Xiamen Port Development"
+    ],
+    "src": {
+      "t": "Container News",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX0llcU1YTHpMamc2Qk9QaEZQOENtLXRfMHBEM3VyWW9sQlpCbU5VekQxYkNIcmhlazBMQ3RKckhuWnBtMS1xenNzVVZqcVlyM2JzVldkVF9SSGhjSlA1TUp2N1NrcjByaGM2LWdMTUdUTXlQcTBIcFJaUlRiSEhQTzJteVMxV3JCTGU5NzZnM1FCVTl5c0JwSVU3cDN0MVR1QkFjUTNTcXQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Xiamen Port Development"
+    ]
+  },
+  {
+    "id": "u-20261210-omni-shoring-and-ocean-freight-the-trade-offs-deli",
+    "d": "2026-12-10",
+    "title": "Omni-shoring and ocean freight: The trade-offs - Delivered - Global",
+    "body": "Omni-shoring and ocean freight: The trade-offs - Delivered - Global",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "DHL",
+      "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNemRrcmR1bmFKazRlWFRmT3A3MTJQVk5zWTdUT2FXb0VaQmJJUGo2dndvSkhuM1lZbDExbnFUVnFJTHlzUlBtbk0xN00zcm5fRkVmSTItVXJfaDdHRDBqMnZFU1QteTVRdktib3FMUW9QcW5BczRBZ3VHdDJLQmdSSFRLb2NQcHNHZGxrRw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-the-national-shipping-company-of-saudi-arabia-stoc",
+    "d": "2026-12-10",
+    "title": "The National Shipping Company of Saudi Arabia Stock Price Prediction: Today, Tomorrow, Next Week (4030/SAR)",
+    "body": "The National Shipping Company of Saudi Arabia Stock Price Prediction: Today, Tomorrow, Next Week (4030/SAR)",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "National Shipping Company of Saudi Arabia"
+    ],
+    "src": {
+      "t": "Traders Union",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlZlV4enhIRC1haXlKR1JOR3JTcGZPdjFQT01NNXdyVGM0UGptTnlVRTNSNVlVUThiZGNpUHBLWkxBV0F1ZXp3Rjl4RWFONG1rYkliaFJmMEVBZ09QamN6cXZQTzFRQVVhQ2RpOFdtU3FtbUNUUlVmaFp5TQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "National Shipping Company of Saudi Arabia"
+    ]
+  },
+  {
+    "id": "u-20261210-panstar-acro-the-first-container-ship-to-complete-",
+    "d": "2026-12-10",
+    "title": "Panstar Acro, the first container ship to complete a round-trip voyage through the Arctic route, sold to a Middle Eastern shipping company",
+    "body": "Panstar Acro, the first container ship to complete a round-trip voyage through the Arctic route, sold to a Middle Eastern shipping company",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "Panstar Acro"
+    ],
+    "src": {
+      "t": "재경일보",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6TWZycDVmUVFjQUZlRVVHTTNfemdqNi1YVXhaaTBhU0lXcWxFRWF3SHVXeUNyR3pveFVYSzVwcXVTX3VSYTU5VGZLb21ObzU0MU5HNmJFdmJHUEhfdkp3UTBR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Panstar Acro"
+    ]
+  },
+  {
+    "id": "u-20261210-global-shipping-company-set-to-resume-karachi-oper",
+    "d": "2026-12-10",
+    "title": "Global shipping company set to resume Karachi operations from Dec 15",
+    "body": "Global shipping company set to resume Karachi operations from Dec 15",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Investify",
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUF6NzQ5WmxwWEZtVm9fVS1ibmN5aWthdldfQTdtYk1HaXo2Ul91YS16bzk3c2F1cmZROXZ0dy1kdlotRXhRWDNzNmdkVW1FVkU2UDM3bVp3RVZkLXFtWUhPWkxEQWRSUm11ZkF6cnpNcUVwTW5lSUxjUnpPVW1pS0dDTjdibnQtclo5eU8yQ3lzTlN1bDVWYThsMFdVNGZvN0hjenpVSnJITVY2N0ZQWQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-china-us-ocean-freight-rates-could-rise-toward-end",
+    "d": "2026-12-10",
+    "title": "China-US Ocean Freight Rates Could Rise Toward End of December, Freight Right Says",
+    "body": "China-US Ocean Freight Rates Could Rise Toward End of December, Freight Right Says",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "China"
+    ],
+    "src": {
+      "t": "Wisevoter",
+      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdEFraGdQOEt1S2hqem5aS2xEN1lFOWllYmV4T1MwWmZ3QzVBa2txZkp5YmZBcW01ZnZ1Q2R0UmpqSFJKdDV2RjBIek1JOGJiQTYyVkVLU25VNHJ5YllyeDd4M3VmekZndGU3OFBlS0hqX0hxRlZJX0dfb0VFbDVaemNHRFdJTVgy?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-the-great-eastern-shipping-company-jsw-infrastruct",
+    "d": "2026-12-10",
+    "title": "The Great Eastern Shipping Company - JSW Infrastructure among 5 stocks that rose above their VWAPs",
+    "body": "The Great Eastern Shipping Company - JSW Infrastructure among 5 stocks that rose above their VWAPs",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "Great Eastern Shipping Company",
+      "JSW Infrastructure"
+    ],
+    "src": {
+      "t": "The Economic Times",
+      "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQnZaNVdSbGw4TWZpc1ZsSUM3VnJLS3NyWjM1SWhXUUpRSGZ4U2VZS1k1bkFoaE1MZDY2NVpSNHFWcnN5MVJaTk1xT3lhYWlDcHB3OXNGSU1rdnlBMnpJOGFObjNISC1SOXU0UHA4ZTBrdEVKUjY5bzJUVkdnTHBkYWlYQjgtWTEzZlV0ZmtCaWwzbDRNX2lmY2RMQ0dvUDh3emVXenVQblVMQUNqc1A3SkZXR1ZJbVpWRUVoMXgwZXVidTZyUXFLaVotQVF6ZGk2LURPUjFvbVdSSmlTTm5ZMkFmSzdwTV9FZlVTckk4cVE1em15UzUwd2pkVGI?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Great Eastern Shipping Company",
+      "JSW Infrastructure"
+    ]
+  },
+  {
+    "id": "u-20261210-service-tax-demand-of-service-tax-on-ocean-freight",
+    "d": "2026-12-10",
+    "title": "Service Tax: Demand of service tax on ocean freight under reverse charge in CIF import contracts set aside - CESTAT New Delhi",
+    "body": "Service Tax: Demand of service tax on ocean freight under reverse charge in CIF import contracts set aside - CESTAT New Delhi",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "CIF",
+      "CESTAT New"
+    ],
+    "src": {
+      "t": "CAclubindia",
+      "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQkp3R0EyNVkzRDR2M3I4Y1hDc3ljZEhEWUtPbmJWRUtNQkVoS1VCQjVub0JGR0JScWp1YW5pXzlUOUU4VEVzLXJPSGFfOVF5c19sbFhGWnBub3R2RGRVV29lVjZCNmxMMjN4SExJQ0M2TWREY2xOdnZ1cURpb0FCOWVwSEtNVWU5djVsTjkzQ01BYkZJbWpkSlljbl9mUFd2MkZJbFhtU0J4eWY0b3pnSWl3MXItQzA4SEZZa0JFVHQxMXRzWTNydVI4UVJDNHZmODk4d1RmWmlRUGZFOW5iZ0pRMXc1eVJ0S2F6SFVPVllkMEt6RVRzM0NtSkRLWjA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "CIF",
+      "CESTAT New"
+    ]
+  },
+  {
+    "id": "u-20261210-bachem-is-pharma-reshoring-enough-to-secure-tides-",
+    "d": "2026-12-10",
+    "title": "Bachem: Is Pharma Reshoring Enough to Secure TIDES Supply?",
+    "body": "Bachem: Is Pharma Reshoring Enough to Secure TIDES Supply?",
+    "why": "Shifts in regional sourcing strategies reveal where supply is becoming more volatile.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "type": "News",
+    "companies": [
+      "Pharma"
+    ],
+    "src": {
+      "t": "Manufacturing Digital",
+      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTEtCVkItZXdCTEVEaWRWYi1zSkhTX0dHMVdHSUswVHJRQVhKOGtCdzFhWFFtS1dqS2VUZi1mQU1DTHhYMjVfQTVabWt2U2NrTnZleklFZWJoUGt1a2NsZWZDNmU0a19pSTNqREctNm5PMjI5dVJWdHlfNmpsdEU2Mi03d3FFM2xSZTMyanNVWDh1SUZ1dDlnOFJIOERIQkpCcVhFS3Q3SFhRR1VBamR5UHdKazRIR2prYThPdjhCLVhlNlgzQkE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Pharma"
+    ]
+  },
+  {
+    "id": "u-20261210-tajikistan-increases-wheat-imports-amid-declining-",
+    "d": "2026-12-10",
+    "title": "Tajikistan increases wheat imports amid declining domestic production",
+    "body": "Tajikistan increases wheat imports amid declining domestic production",
+    "why": "Shifts in regional sourcing strategies reveal where supply is becoming more volatile.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "УкрАгроКонсалт",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa21GeWE2bUI3ekdYNUVrMThQU3dnRkVRZUNLdHZDM2ZwVjVKem55UHR2aV9hcEpxTm9YQnlteWR2SlR5dEgyM0tZM1pkWUVVMlJCRUJDWS1lcmV5RUxpdmdxdUp4WmszS0xmR3JleVViZzlnVFgxM3JhWGtSTFJHNlZIMzF5VjNvVzdHa29GWEtCN1ROVWRvbVJ2bXBWbjFObEsxRjJMbno?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-asml-can-t-make-the-machines-fast-enough-says-top-",
+    "d": "2026-12-10",
+    "title": "ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
+    "body": "ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
+    "why": "Understanding retail strategy helps anticipate how supply shocks will be priced to consumers.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "type": "News",
+    "companies": [
+      "News",
+      "Good News",
+      "ASML",
+      "Great News",
+      "Power"
+    ],
+    "src": {
+      "t": "TIKR.com",
+      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS0k2OGZkeHpQeFh6S0JxOVNxWVgtVDhNMWNxUXc2YXNYT21vWVZoeVRqMTgyeDktaUJFcFVTMWthWmJSaFF3OWZSdS1TRmQtdTZwVXJSZXhxRjlhM1RzU3N2dGo1Zk80X3lPVFREcmloWE9teFd0UnlXQ09tNFRwdGRTYjYzNzN2ME4wVk95ZE4xUmxySFFNQjc5RDcwek1HekZubEhkOHpjRXVLRWdSNHg5OUNtZ0hxamQxMGVZTjlGV2dudnBZYlJEVU9iT2plQ09yTGMzdk1ZQ00?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "Good News",
+      "ASML",
+      "Great News",
+      "Power"
+    ]
   },
   {
     "id": "u-20261209-port-of-los-angeles-container-dwell-hits-29-7-at-9",
@@ -1028,6 +2050,66 @@
     ]
   },
   {
+    "id": "u-20261209-u-s-container-imports-smash-record-as-fresh-tariff",
+    "d": "2026-12-09",
+    "title": "U.S. Container Imports Smash Record as Fresh Tariff Threat Extends Peak Shipping Season",
+    "body": "U.S. Container Imports Smash Record as Fresh Tariff Threat Extends Peak Shipping Season",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "gCaptain",
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONDR3M2t3S1FPXzFudVJndWttLUJFTFhrZjBKQTNzNnZxRHR6RUs3aDBOVlljbloxaTMxakx4RkVhcWdWY0FOTXJLNXVlOWtuaHI0SGc5V3VCZGhuTFQwaDc2dmtJUTdSOGN0bzhkN1E4R0JwT3ctLXhIbkZYRHNnYlI1OWZMdHZuRWJtNXZ2VFg3SGNyWFMyOU85cUt1VF9DQmwyNjJ0RmZVTW9M?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-uk-ireland-operational-update-ongoing-vessel-sched",
+    "d": "2026-12-09",
+    "title": "UK & Ireland Operational Update: Ongoing Vessel Schedule Disruption",
+    "body": "UK & Ireland Operational Update: Ongoing Vessel Schedule Disruption",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Data Portuaria",
+      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYjZpbWQwNG5Yc3FDVVJfaktKRUwtWHM2bnZTMjlIa3lmR1NWUHlUdUpUSEVmcWhPbmZDUGttMUpPY2kwQkU2YU5nbmtwUVRDOVdFb1pQM1oxMHpBc1lGYXRZc2Vub2s0WU9NVmh4RjBjU0IxeTlHZ2tKZVQ5T1VtcDhhZEl0ZV9sRWZVaFhpX2VRazQzSGtlNjlZaUJIT25OdzM3MG83VUhYbHNqeVk2Nl8xSDRiX3J2N09hbmE2RVI?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-reshoring-manufacturing-and-building-a-resilient-s",
+    "d": "2026-12-09",
+    "title": "Reshoring Manufacturing And Building A Resilient Supply Chain",
+    "body": "Reshoring Manufacturing And Building A Resilient Supply Chain",
+    "why": "Shifts in regional sourcing strategies reveal where supply is becoming more volatile.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Legal 500",
+      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQU0YxX29DYk9QNERoVko5YmltTTNpY2lBcUJUakw2bXduLXdyVmVtcWFUVkw4b25vSm5fanBTNDBWbXdkd3RiVUk0OVlnbHNZbHZzdWkxclR1NmdSd2tzX0c5MHpVWTE1Vk1uOW81clJMTk16ZDlwNVBScEcxT3NEb2ZaUE83TnJWMTdpalN6RUJOWWNFRm0wQjRGeTVMNGhhb0U1VVdZOC1DVmRLQ3EyazIxZGVKVGRmcEgzNDRIR0pyVjBfbDI4WktNbw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261208-5-trends-shaping-today-s-restaurant-supply-chains",
     "d": "2026-12-08",
     "title": "5 trends shaping today’s restaurant supply chains",
@@ -1921,6 +3003,32 @@
     "auto": true,
     "orgs": [
       "KAMA"
+    ]
+  },
+  {
+    "id": "u-20261208-the-national-shipping-company-of-saudi-arabia-stoc",
+    "d": "2026-12-08",
+    "title": "The National Shipping Company of Saudi Arabia Stock Price Today | 4030/SAR Live Chart & News",
+    "body": "The National Shipping Company of Saudi Arabia Stock Price Today | 4030/SAR Live Chart & News",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "News",
+      "National Shipping Company of Saudi Arabia"
+    ],
+    "src": {
+      "t": "Traders Union",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94QnRPU0lJSWFaTE5lNVJHSzlXUUI4Y3l3dmpGT2RwLXIzd253Ul9Hd1M1V19LM0wxdUFFeHFpWXNYX2RJWTNTMG02QTF3WnI1V2RhdEZGbnJ2X3hTWUhSOQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:02:33.610Z",
+    "auto": true,
+    "orgs": [
+      "National Shipping Company of Saudi",
+      "& News"
     ]
   },
   {

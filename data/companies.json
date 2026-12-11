@@ -204,7 +204,7 @@
     ],
     "about": "Political party in the U.S. context (as referenced in trade war discussions) influencing trade policy and tariff debates.",
     "aliases": [],
-    "latest": "2026-12-08: Tariff Compromise in Congress",
+    "latest": "2026-12-10: Courts, not Congress, may offer seafood industry’s best shot at tariff relief",
     "addedAt": "2026-11-05T16:33:20.336Z"
   },
   {
@@ -244,7 +244,7 @@
     ],
     "about": "Indian shipping firm focusing on gas carriers, with recent dividend declarations and profit jumps.",
     "aliases": [],
-    "latest": "2026-12-09: The Great Eastern Shipping Company - Crompton Greaves among 4 stocks closing below VWAP",
+    "latest": "2026-12-10: The Great Eastern Shipping Company - JSW Infrastructure among 5 stocks that rose above their VWAPs",
     "addedAt": "2026-11-07T16:59:35.572Z"
   },
   {
@@ -284,7 +284,7 @@
     "sectors": [],
     "about": "Leading semiconductor manufacturer whose leadership uncertainty and supply chain issues with Korean partners are impacting global chip availability.",
     "aliases": [],
-    "latest": "2026-12-04: UBS says geopolitics returns to AI trade as Washington scrutinises NVIDIA and chip exports",
+    "latest": "2026-12-11: Nvidia unveils AI chip supply overhaul to stop China diversion",
     "addedAt": "2026-11-12T18:51:59.428Z"
   },
   {
@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-12-09: EU set to unveil ‘kill switch’ in case of trade war with China",
+    "latest": "2026-12-11: Nvidia unveils AI chip supply overhaul to stop China diversion",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-12-09: Natural Gas Price Forecast: EIA Sees US Supply Outpacing Demand",
+    "latest": "2026-12-10: US Natural Gas Exports to Mexico Top 7.3 Bcf/d Despite Cenagas Restrictions",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -392,7 +392,7 @@
     ],
     "about": "Generic term for news outlets; excluded as it is not a specific entity like a company, port, or country.",
     "aliases": [],
-    "latest": "2026-12-09: In the News: Tariff Refunds, Carbon Tax, Transshipment",
+    "latest": "2026-12-10: ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -727,7 +727,18 @@
     ],
     "about": "State-owned shipping enterprise in Saudi Arabia focused on maritime logistics and cargo transport.",
     "aliases": [],
-    "latest": "2026-12-09: The National Shipping Company of Saudi Arabia (4030/SAR) Stock Price Prediction for 2027, 2030-2040",
+    "latest": "2026-12-10: The National Shipping Company of Saudi Arabia Stock Price Prediction: Today, Tomorrow, Next Week (4030/SAR)",
     "addedAt": "2026-12-10T01:35:05.438Z"
+  },
+  {
+    "id": "power",
+    "name": "Power",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [],
+    "about": "A major semiconductor equipment manufacturer facing production bottlenecks, whose output constraints are driving up pricing power in the AI trade sector.",
+    "aliases": [],
+    "latest": "2026-12-10: ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
+    "addedAt": "2026-12-11T04:37:36.142Z"
   }
 ]

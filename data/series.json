@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T01:14:54.564Z",
+ "updatedAt": "2026-12-11T04:03:44.218Z",
  "series": [
   {
    "id": "retail-sales",
@@ -1697,7 +1697,7 @@
     "pct": 6.79
    },
    "notable": null,
-   "fetchedAt": "2026-12-10T01:14:53.046Z"
+   "fetchedAt": "2026-12-11T04:02:38.554Z"
   },
   {
    "id": "retail-inventory-ratio",
@@ -3391,7 +3391,7 @@
     "pct": -2.17
    },
    "notable": null,
-   "fetchedAt": "2026-12-10T01:14:53.046Z"
+   "fetchedAt": "2026-12-11T04:02:38.554Z"
   },
   {
    "id": "import-prices",
@@ -5333,7 +5333,7 @@
     "pct": 9.23
    },
    "notable": null,
-   "fetchedAt": "2026-12-10T01:14:53.046Z"
+   "fetchedAt": "2026-12-11T04:02:38.554Z"
   },
   {
    "id": "deep-sea-freight",
@@ -7203,7 +7203,7 @@
     "pct": 36.2
    },
    "notable": null,
-   "fetchedAt": "2026-12-10T01:14:53.046Z"
+   "fetchedAt": "2026-12-11T04:02:38.554Z"
   },
   {
    "id": "brent",
@@ -9629,7 +9629,7 @@
     "pct": 60.13
    },
    "notable": null,
-   "fetchedAt": "2026-12-10T01:14:53.046Z"
+   "fetchedAt": "2026-12-11T04:02:38.554Z"
   },
   {
    "id": "imports-china",
@@ -11663,7 +11663,7 @@
     "pct": 36.39
    },
    "notable": null,
-   "fetchedAt": "2026-12-10T01:14:53.046Z"
+   "fetchedAt": "2026-12-11T04:02:38.554Z"
   },
   {
    "id": "imports-mexico",
@@ -13697,7 +13697,7 @@
     "pct": 38.26
    },
    "notable": null,
-   "fetchedAt": "2026-12-10T01:14:53.046Z"
+   "fetchedAt": "2026-12-11T04:02:38.554Z"
   },
   {
    "id": "world-port-traffic",
@@ -13783,7 +13783,7 @@
     "pct": 6.99
    },
    "notable": null,
-   "fetchedAt": "2026-12-10T01:14:53.046Z"
+   "fetchedAt": "2026-12-11T04:02:38.554Z"
   }
  ],
  "failed": []

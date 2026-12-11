@@ -2,22 +2,22 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "The USITC finalized modifications to the Harmonized Tariff Schedule on December 5, while India prepares to release bulk whisky seized in a trade dispute and offers proposed tariff relief for Audi's $4 billion Georgia plant. China's exports to the US jumped 40% despite new measures, prompting Goldman's warning of significant pushback, and Vietnam claims its trade deal with the US is complete days after Trump Tower's unveiling.",
-    "money": "The US auto tariff bill remains on pace to exceed $100 billion in 2026, yet the administration's plan for tariff revenues fails to cover 20% of the cost of servicing the national debt, which stands at $3.5 billion daily.",
-    "watch": "Watch how India's trade deals with the US and Vietnam materialize to determine if Section 301 exemptions will protect key sectors like autos and polysilicon, and monitor whether the EU's new 'kill switch' mechanisms trigger as China's export volume continues to rise.",
-    "briefedAt": "2026-12-10T01:16:55.606Z"
+    "state": "The USITC finalized Harmonized Tariff Schedule modifications on December 5, while India and Vietnam have concluded major trade talks with the US following Trump Tower's unveiling. Britain secured $717 million in deals during an India visit to pressure lower Scotch tariffs, and the EU is preparing a 'kill switch' mechanism for potential China trade conflicts. Meanwhile, tariff tensions are complicating USMCA negotiations, and courts may soon provide relief to the seafood industry instead of Congress.",
+    "money": "Costco reported profits exceeding Wall Street estimates by utilizing tariff refunds to cut consumer prices on items like steaks and coffee. However, a ProPublica investigation revealed Stanley Black & Decker used similar refunds for executive bonuses, highlighting mixed outcomes across sectors.",
+    "watch": "Modi is traveling to Europe and Canada to finalize mega-trade deals that could offer Section 301 exemptions for autos and polysilicon. Monitor whether the EU's 'kill switch' activates as China's export volume rises and if tariff refund benefits for retailers like Costco are running out.",
+    "briefedAt": "2026-12-11T04:04:56.195Z"
   },
   {
     "id": "logisticsfreightrates",
     "heat": 2,
-    "state": "Global maritime trade is projected to flatline in 2026 following a 1.9% gain in 2025, driven by geopolitical disruptions including Yemen's Houthis reaching a strategic island at the mouth of vital shipping lanes and persistent port congestion at UK, Durban, Karachi, and Cochin ports that are blocking Christmas stock and risking reefer shutoffs. UNCTAD warns visible congestion masks underlying overcapacity issues, while the Panama Canal drought threatens sharp freight rate hikes if water levels drop further.",
-    "money": "Shipping lines are winning the near-term rate rally as Drewry's WCI index surged 6.8% due to strong demand and capacity uncertainty ahead of 2027, allowing them to absorb costs passed to retailers like Williams-Sonoma via higher expedited shipping fees.",
-    "watch": "Yang Ming reported November revenue hitting NT$21.17 billion, up over 66% year-on-year, citing US Section 301 tariffs and port congestion as major variables, while ATSG expanded services with a new charter to Latin America in response to ground delays.",
-    "briefedAt": "2026-12-10T01:26:58.038Z"
+    "state": "Global maritime trade is projected to flatline in 2026 following a 1.9% gain in 2025, driven by Yemen's Houthis reaching a strategic island at the mouth of vital shipping lanes and persistent port congestion at UK, Durban, Karachi, Cochin, and MICT yards that risks reefer shutoffs before Christmas. UNCTAD warns visible congestion masks underlying overcapacity issues while the Panama Canal drought threatens sharp freight rate hikes if water levels drop further. Major container lines are diverting to Liverpool amid UK port pressure, and Kerala exporters seek waivers for detention charges at Cochin Port.",
+    "money": "Shipping lines are winning the near-term rate rally as Drewry's WCI index surged 6.8% due to strong demand and capacity uncertainty ahead of 2027, allowing them to absorb costs passed to retailers like Williams-Sonoma via higher expedited shipping fees. Yang Ming reported November revenue hitting NT$21.17 billion, up over 66% year-on-year, citing US Section 301 tariffs and port congestion as major variables.",
+    "watch": "WorldACD reports a November air freight rate surge while WorldACD notes port congestion is a shared industry challenge with cargo clogging yards globally. The next critical move will be whether the Panama Canal drought forces further water level drops that trigger the predicted sharp freight rate hikes.",
+    "briefedAt": "2026-12-11T04:10:59.228Z"
   },
   {
     "id": "retailinventorystockouts",
-    "heat": 4,
+    "heat": 3,
     "state": "Global energy crises are deepening as efforts to plug supply gaps fail, specifically affecting Mexico's natural gas reserves. Medicine shortages are worsening due to Durban port backlogs, while dairy suppliers adopt touchless retail tech for merchandising support. In travel retail, SKU growth continues to outpace available shelf space.",
     "money": "WELCORP is winning with record H1 EBITDA driven by strong backlog orders that are currently tempering regional supply-chain risks. Australian winemakers are capturing Canadian shelf space after U.S. wine exports plunged 78%.",
     "watch": "Industry leaders will monitor how the deepening energy crisis impacts future resolution of global supply gaps and if shelf space constraints force further SKU reductions in travel retail.",
@@ -26,10 +26,10 @@
   {
     "id": "geopoliticalsupplyrisks",
     "heat": 3,
-    "state": "Global maritime trade is projected to flatline in 2026 with zero growth due to geopolitical chokepoints and port congestion, while US export controls restrict advanced chips to seven Southeast Asian firms. Nvidia CEO Jensen Huang admitted 'leakages' in the supply chain to Congress, prompting a Senate probe into networks linked to Alice Huang and the Prince Group. Amazon is negotiating memory chip supplies with Samsung and SK Hynix as analysts compare the sector's trajectory to the Taiwan Semiconductor moment, while Tesla failed to sway Samsung in recent supply talks.",
-    "money": "SanDisk stock surged over 12% driven by AI storage demand, whereas Micron shares corrected sharply amid storage demand concerns. Intel tested resistance between $63 and $65 despite broader strain, and Nvidia's outcome with the Senate probe will determine if major alliances fracture.",
-    "watch": "The US Senate probe into Nvidia-linked networks and whether it leads to fractured alliances or strengthened security protocols. UNCTAD warnings that port congestion and trade uncertainty could keep seaborne trade flat in 2026 and rising complexity in AI chip supply chains threatening growth through 2027.",
-    "briefedAt": "2026-12-10T01:19:00.633Z"
+    "state": "Global maritime trade is projected to flatline in 2026 with zero growth due to geopolitical chokepoints and port congestion, while Nvidia has unveiled a supply overhaul to stop China diversion after lawmakers criticized 'leakages' in the chain. Russia warned it will respond globally to Ukrainian attacks on its vessels outside the conflict zone, and UNCTAD blames these disruptions for halting seaborne trade growth.",
+    "money": "Nvidia is tightening AI chip controls and sharing data with US authorities, while Apple has locked in TSMC Arizona as its first and largest customer. SanDisk stock surged over 12% driven by AI storage demand, whereas Micron shares corrected sharply amid broader sector concerns.",
+    "watch": "The outcome of the US Senate probe into Nvidia-linked networks linked to Alice Huang and the Prince Group will determine if major alliances fracture. Key developments include whether Vietnam becomes the new center of gravity for chip supply chains and how Russia's global response to Ukrainian attacks impacts energy and trade routes.",
+    "briefedAt": "2026-12-11T04:09:41.359Z"
   },
   {
     "id": "commoditymarkets",
@@ -50,30 +50,30 @@
   {
     "id": "portactivityinfrastructu",
     "heat": 2,
-    "state": "Global maritime trade is projected to flatline in 2026 with zero growth due to geopolitical chokepoints, while Karachi port congestion has hit critical levels causing overstay cargo to clog the MICT yard and risking pre-Christmas reefer shutdowns. South Africa's ports operator is racing to restore operations after a cyberattack, whereas a hydrogen pipeline fire shut down activity at Maasvlakte. Yang Ming reported November revenue of NT$21.17 billion, up over 66% year-on-year, driven by US Section 301 tariffs and port congestion.",
+    "state": "Global port congestion remains at near-pandemic levels, with Karachi facing critical overstay cargo clogging the MICT yard that risks pre-Christmas reefer shutdowns, while South Africa's ports operator races to restore operations after a cyberattack. Yang Ming reported November revenue of NT$21.17 billion, up 66% year-on-year driven by US Section 301 tariffs and congestion, whereas Adani Ports saw cargo volume rise 33% year-over-year to 138.1 MMT.",
     "money": "Yang Ming is winning with November revenue hitting NT$21.17 billion, a 66% increase from the prior year, while Adani Ports shares hit record highs as cargo volume rose 33% year-over-year to 138.1 MMT.",
     "watch": "Monitor the impact of Tema-Mpakadan rail freight targets on alleviating Ghanaian congestion before it cascades into solar equipment delays, and track whether South Africa's ports operator successfully restores container terminal operations following the cyberattack.",
-    "briefedAt": "2026-12-10T01:21:01.677Z"
+    "briefedAt": "2026-12-11T04:08:28.938Z"
   },
   {
     "id": "freightlinesshipping",
     "heat": 3,
-    "state": "Ocean freight rates are declining, with C.H. Robinson reporting falling spot rates and Xeneta forecasting a 30% drop in 2027, yet East Coast rates remain above $10,000 per container. Service reliability has become the primary risk for shippers, who are prioritizing it over cost savings despite the anticipated rate decline. Simultaneously, U.S. sanctions have been applied to a Greek shipping company and four nationals regarding Iranian oil shipments, while Djibouti plans a $600 million port expansion financed partially by a shipping company.",
+    "state": "Ocean freight rates are declining with C.H. Robinson reporting falling spot rates and Xeneta forecasting a 30% drop in 2027, yet East Coast rates remain above $10,000 per container. Service reliability has become the primary risk for shippers, who are prioritizing it over cost savings despite the anticipated rate decline. Simultaneously, U.S. sanctions have been applied to a Greek shipping company and four nationals regarding Iranian oil shipments, while Djibouti plans a $600 million port expansion financed partially by a shipping company.",
     "money": "Great China Metal Industries is winning with first-three-quarter profits surging 49% and EPS at NT$1.43, whereas competitors like Ta Chen Stainless Pipe face margin erosion from freight costs.",
-    "watch": "The next development is whether proposed U.S. tariffs on Chinese goods successfully restore emergency rates struck down by the Supreme Court, potentially reversing the current downward rate trajectory. Shippers are currently betting against the projected 30% ocean spot rate drop expected in 2027 due to prioritized service risk concerns.",
-    "briefedAt": "2026-12-10T01:24:55.992Z"
+    "watch": "Whether proposed U.S. tariffs on Chinese goods successfully restore emergency rates struck down by the Supreme Court, potentially reversing the current downward rate trajectory.",
+    "briefedAt": "2026-12-11T04:06:08.110Z"
   },
   {
     "id": "regionalsupplychains",
     "heat": 3,
-    "state": "Domestic production is rising in Ukraine (over 50% of artillery shells), Kyrgyzstan, and Nepal as governments prioritize export growth, while the Philippines increases corn imports due to declining local output; however, US polysilicon faces trade protection hurdles despite tariffs, and UK energy import reliance grows as domestic production falls. SK Hynix has scrapped its $45 billion New York chip plan because US export curbs undermine reshoring efforts, contrasting with ES Foundry hitting a domestic polysilicon milestone.",
-    "money": "Kraft Heinz maintains its lead by securing Egypt for 100% local tomato sourcing, while SK Hynix's failed US chip bid and rising sugar tariffs in Latin America threaten the profitability of other industrial players attempting to localize production.",
-    "watch": "The outcome of upcoming US elections regarding strategic tariffs will dictate nearshoring factory growth, and whether ASEAN steel chains can fully localize or rely on imports will determine regional resilience costs by Q2 2027.",
-    "briefedAt": "2026-12-08T22:17:25.399Z"
+    "state": "Domestic production is expanding in Ukraine, Kyrgyzstan, Nepal, and Tajikistan as governments prioritize export growth, while the Philippines increases corn and dairy imports despite domestic output gains; however, US polysilicon faces trade hurdles, SK Hynix scrapped its $45 billion NY chip plan due to export curbs, and the UK relies more on energy imports as local production falls. Nox Metals raised $64 million to expand US metal supply chains, contrasting with Bachem's pharma reshoring efforts that face tariff policy questions.",
+    "money": "Nox Metals leads capital inflows at $64 million for US metals reshoring, while SK Hynix loses its $45 billion NY bid and ES Foundry achieves a domestic polysilicon milestone despite tariffs; Kraft Heinz maintains sourcing dominance in Egypt but faces sugar tariff threats in Latin America.",
+    "watch": "US election outcomes on strategic tariffs will dictate nearshoring factory growth rates, and ASEAN steel chain localization success by Q2 2027 will determine regional resilience costs.",
+    "briefedAt": "2026-12-11T04:07:19.137Z"
   },
   {
     "id": "retailstrategypricing",
-    "heat": 3,
+    "heat": 2,
     "state": "Truckload demand has retreated to the 13th percentile while intermodal rates remain elevated at the 65th percentile, with SONAR's Pricing Power Index falling to 66 as Thanksgiving slowed freight volumes. FedEx and UPS are deploying another 5.9% average price increase, whereas DHB revenue fell 52% due to shipment disruptions driving margin compression. Global supply chain disruptions in phosphorus and copper wire exports are hindering cost pass-throughs despite tariff refunds helping Lowe's avoid total margin collapse.",
     "money": "Lowe's is winning by leveraging Pro-Gro digital gains to capture market share and beat earnings expectations, whereas DHB faces an Adjusted EBITDA loss from severe shipment disruptions and luxury retailer Cettire is the only one climbing double digits.",
     "watch": "Monitor whether Brazil's proposed tariffs shift market share between China and India suppliers, and observe if high premiums on copper wire exports force retailers to pull back pricing power.",
