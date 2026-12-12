@@ -27,7 +27,7 @@
     "aliases": [
       "WMT"
     ],
-    "latest": "2026-12-04: Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds"
+    "latest": "2026-12-11: Walmart Reports $3 Billion in Federal Tariff Refunds"
   },
   {
     "id": "maersk",
@@ -42,7 +42,7 @@
     "aliases": [
       "MAERSK"
     ],
-    "latest": "2026-11-27: Maersk revises US and Canada demurrage and detention tariffs"
+    "latest": "2026-12-11: Hapag-Lloyd, MSC and Maersk Divert Calls to Liverpool2 Amid UK Port Congestion"
   },
   {
     "id": "msc",
@@ -57,7 +57,7 @@
     "aliases": [
       "MCS"
     ],
-    "latest": "2026-11-22: MSC surpasses 1,000. Toft: “Port congestion is the new normal”"
+    "latest": "2026-12-11: Hapag-Lloyd, MSC and Maersk Divert Calls to Liverpool2 Amid UK Port Congestion"
   },
   {
     "id": "new-york-port-authority",
@@ -204,7 +204,7 @@
     ],
     "about": "Political party in the U.S. context (as referenced in trade war discussions) influencing trade policy and tariff debates.",
     "aliases": [],
-    "latest": "2026-12-10: Courts, not Congress, may offer seafood industry’s best shot at tariff relief",
+    "latest": "2026-12-11: Tariff Power Sits With Congress as Courts Test Presidential Limits",
     "addedAt": "2026-11-05T16:33:20.336Z"
   },
   {
@@ -244,7 +244,7 @@
     ],
     "about": "Indian shipping firm focusing on gas carriers, with recent dividend declarations and profit jumps.",
     "aliases": [],
-    "latest": "2026-12-10: The Great Eastern Shipping Company - JSW Infrastructure among 5 stocks that rose above their VWAPs",
+    "latest": "2026-12-11: Great Eastern Shipping Company Closes ₹735.61 Crore Buyback",
     "addedAt": "2026-11-07T16:59:35.572Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-12-10: US Natural Gas Exports to Mexico Top 7.3 Bcf/d Despite Cenagas Restrictions",
+    "latest": "2026-12-11: Solid Natural Gas Supply, Lack of Enduring Cold Push Cash Prices Lower",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -392,7 +392,7 @@
     ],
     "about": "Generic term for news outlets; excluded as it is not a specific entity like a company, port, or country.",
     "aliases": [],
-    "latest": "2026-12-10: ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
+    "latest": "2026-12-11: Ocean Freight Rates Diverge: Far East-Europe Rises, US Trades Ease | Xeneta - News and Statistics",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -405,7 +405,7 @@
     ],
     "about": "Generic term for statistical data providers; excluded as it is not a specific entity relevant to supply chain strategy.",
     "aliases": [],
-    "latest": "2026-12-09: Egypt Opens Expanded Ain Sokhna Port with Red Sea Container Terminal - News and Statistics",
+    "latest": "2026-12-11: Ocean Freight Rates Diverge: Far East-Europe Rises, US Trades Ease | Xeneta - News and Statistics",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -461,7 +461,7 @@
     ],
     "about": "US retail company allocating substantial tariff refund funds to executive bonuses while maintaining store expansion plans.",
     "aliases": [],
-    "latest": "2026-12-04: Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
+    "latest": "2026-12-11: TJX Tariff Refunds: $463M Back, $167M for Employee Bonuses",
     "addedAt": "2026-11-19T19:38:50.924Z"
   },
   {
@@ -738,7 +738,21 @@
     "sectors": [],
     "about": "A major semiconductor equipment manufacturer facing production bottlenecks, whose output constraints are driving up pricing power in the AI trade sector.",
     "aliases": [],
-    "latest": "2026-12-10: ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
+    "latest": "2026-12-11: Tariff Power Sits With Congress as Courts Test Presidential Limits",
     "addedAt": "2026-12-11T04:37:36.142Z"
+  },
+  {
+    "id": "costco",
+    "name": "Costco",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "retailstrategypricing",
+      "tradepolicytariffs"
+    ],
+    "about": "Major US retailer recouping $489M in tariff refunds and using them to cut Kirkland Signature prices, impacting retail strategy and pricing.",
+    "aliases": [],
+    "latest": "2026-12-12: ‘Did anybody get the check?’: Costco gets tariff refunds back as Gee, Ursula ask where theirs are",
+    "addedAt": "2026-12-12T04:06:00.874Z"
   }
 ]

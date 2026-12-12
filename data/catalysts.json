@@ -1115,6 +1115,53 @@
     "ref": "u-20261209-trump-administration-outlines-proposed-tariff-reli"
   },
   {
+    "id": "c-20261215-costco-tariff-refund-distribution-deadline",
+    "d": "2026-12-15",
+    "approx": false,
+    "title": "Costco tariff refund distribution deadline",
+    "why": "Retailers like Costco are expected to finalize the distribution of $489M in tariff refunds to consumers and lower Kirkland Signature prices.",
+    "sectors": [
+      "retailstrategypricing",
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261212-did-anybody-get-the-check-costco-gets-tariff-refun"
+  },
+  {
+    "id": "c-20261215-walmart-federal-tariff-refund-processing-window",
+    "d": "2026-12-15",
+    "approx": false,
+    "title": "Walmart federal tariff refund processing window",
+    "why": "Walmart's reported $3 billion in federal tariff refunds likely reach a processing or distribution milestone within the month.",
+    "sectors": [
+      "retailstrategypricing",
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261211-walmart-reports-3-billion-in-federal-tariff-refund"
+  },
+  {
+    "id": "c-20261215-tjx-employee-bonus-payout-linked-to-tariff-refunds",
+    "d": "2026-12-15",
+    "approx": false,
+    "title": "TJX employee bonus payout linked to tariff refunds",
+    "why": "The $167M portion of TJX's $463M in tariff refunds is scheduled for distribution as employee bonuses.",
+    "sectors": [
+      "retailstrategypricing",
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261211-tjx-tariff-refunds-463m-back-167m-for-employee-bon"
+  },
+  {
+    "id": "c-20261215-congressional-review-of-tariff-power-limits",
+    "d": "2026-12-15",
+    "approx": false,
+    "title": "Congressional review of tariff power limits",
+    "why": "Courts are testing presidential limits on tariffs, leading to potential legislative action or rulings by the end of the month.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261211-tariff-power-sits-with-congress-as-courts-test-pre"
+  },
+  {
     "id": "c-20261220-brazil-aircraft-tariff-decision",
     "d": "2026-12-20",
     "approx": true,
@@ -1515,6 +1562,18 @@
       "tradepolicytariffs"
     ],
     "ref": "u-20261207-eu-to-launch-tariff-export-curb-plan-to-break-chin"
+  },
+  {
+    "id": "c-20270115-forecasted-2027-freight-rate-trends-analysis",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "Forecasted 2027 freight rate trends analysis",
+    "why": "Institutions note increased difficulty in forecasting 2027 trends following strong performance in late 2026.",
+    "sectors": [
+      "logisticsfreightrates",
+      "commoditymarkets"
+    ],
+    "ref": "u-20261211-hk-stock-market-watch-container-shipping-stocks-de"
   },
   {
     "id": "c-20270131-six-month-operating-contract-for-chittagong-contai",

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-12",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "55 new stories since the last brief. The busiest areas: trade policy & tariffs and freight lines & shipping.",
+  "stories": [
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Hapag-Lloyd, MSC and Maersk Divert Calls to Liverpool2 Amid UK Port Congestion",
+      "what": "Hapag-Lloyd, MSC and Maersk Divert Calls to Liverpool2 Amid UK Port Congestion",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261211-hapag-lloyd-msc-and-maersk-divert-calls-to-liverpo"
+    },
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Tariff Power Sits With Congress as Courts Test Presidential Limits",
+      "what": "Tariff Power Sits With Congress as Courts Test Presidential Limits",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261211-tariff-power-sits-with-congress-as-courts-test-pre"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "Ocean Freight Rates Diverge: Far East-Europe Rises, US Trades Ease | Xeneta - News and Statistics",
+      "what": "Ocean Freight Rates Diverge: Far East-Europe Rises, US Trades Ease | Xeneta - News and Statistics",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261211-ocean-freight-rates-diverge-far-east-europe-rises-"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "Solid Natural Gas Supply, Lack of Enduring Cold Push Cash Prices Lower",
+      "what": "Solid Natural Gas Supply, Lack of Enduring Cold Push Cash Prices Lower",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261211-solid-natural-gas-supply-lack-of-enduring-cold-pus"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "Nvidia reportedly secures capacity to limit hyperscaler custom chip supply",
+      "what": "Nvidia reportedly secures capacity to limit hyperscaler custom chip supply",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261211-nvidia-reportedly-secures-capacity-to-limit-hypers"
+    }
+  ],
+  "watch": {
+    "h": "Geopolitical Risk Conference",
+    "why": "December 14. Industry leaders will convene to discuss ongoing geopolitical tensions and their impact on global trade flows."
+  },
+  "idea": {
+    "h": "Geopolitical Supply Risks & Trade Policy",
+    "why": "Monitor BIS clarifications on Proclamation 11052 exemptions and track the India-US trade pact discussions to anticipate which tariff codes will face immediate relief or escalation. With the US Ambassador seeking mid-December deals on autos and metals, and BMW recently settling a $24M tariff fraud case, understanding the specific exemption logic is critical before competitors adjust pricing."
+  },
+  "auto": true
+}

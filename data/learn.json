@@ -80,10 +80,10 @@
     },
     {
      "kind": "story",
-     "title": "Rhone names first president and apparel faces new tariff woes",
-     "date": "2026-12-04",
-     "source": "Retail Dive",
-     "url": "https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/"
+     "title": "Costco tariff refunds hit $489M as retailer cuts Kirkland Signature prices",
+     "date": "2026-12-11",
+     "source": "FoodNavigator.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUENma08yUm5fQXgwNjJkV0pDSGhxUFU5LXNnRWhmSEtiV0xpTHV6ZEJ1dXR3TVBTN3hfYlRxRXl1NmplRHRiSkRyVnFMR3o4YzhYQUVNMkNNbzNyWFdFYmFvVVlBMUEyZFMwSDk0a0lMT0YyYnVmODBzbGlKYWxLNy1xVXpMWDVvbFZWRzlmWmotYkhNbW1XeHZxeExtRkc3a1NWT0d1aTc?oc=5"
     }
    ],
    "lesson": "You need to spot products facing margin compression before competitors by analyzing early tariff signals. This starts with understanding Trade Deficit, where a country imports more than it exports, often pressuring currency value and triggering potential tariff increases. Simultaneously, watch for Tariff Escalation, a policy where tax rates rise as products move further up the value chain in the importing country. \n\nGlobal Merchandise Trade data shows this dynamic clearly. Since 2010, the trade-to-GDP ratio has declined, meaning merchandise trade grows slower than GDP (WTO, 2024). In 2021 and 2022, GDP growth exceeded seaborne trade expansion, a shift from the post-2006 trend where trade usually outpaced GDP [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. This divergence signals that economic activity is decoupling from traditional trade volumes, often due to protectionist measures like US tariffs on Chinese exports in 2018.\n\nThe WTO Trade Outlook confirms rising protectionism and a poly-crisis affecting global trade [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 7]. While trade grew twice as fast as GDP in the 1990s, it now grows at similar rates to GDP since 2010. Projections for 2024 show high uncertainty, with growth potentially ranging from -1.6% to 5.8% [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 7]. Recent stories highlight the immediate impact: Canada's economy faces slowed growth due to Trump's trade war [The Seattle Times], and apparel sectors are hitting new tariff woes [Retail Dive].\n\nTo predict margin compression, look for industries in countries with chronic trade deficits facing value chain escalation. If a product is simple at origin but complex at import, tariffs will likely increase as it moves up the chain. The slowing growth of seaborne trade relative to GDP suggests future shocks will hit specific sectors harder than broad economic indicators [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24].",
@@ -277,6 +277,13 @@
     },
     {
      "kind": "story",
+     "title": "Ocean Freight Rates Diverge: Far East-Europe Rises, US Trades Ease | Xeneta - News and Statistics",
+     "date": "2026-12-11",
+     "source": "IndexBox",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdlpqZkw4VWljY2dJZzlYZ01obHNwXzdsUGlmbzhOdXVCZjIzZ09OcHdxQVU4N0MwOF9vT19pblhlSzdyNEc0Z1dhRFFJN0RGMHhpT1pielhQSXN6MHE3SlJGdmVEMUFGRlM2dHhlLV9DdTlkakdBM0F1ZVZaTFVhWUNYSHlmTmlqdjU0SWdHZjJfdGRWdmQtUnMxbjc5UG8xX3c?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Omni-shoring and ocean freight: The trade-offs - Delivered - Global",
      "date": "2026-12-10",
      "source": "DHL",
@@ -291,17 +298,10 @@
     },
     {
      "kind": "story",
-     "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
-     "date": "2026-12-02",
-     "source": "FreightWaves",
-     "url": "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush"
-    },
-    {
-     "kind": "story",
-     "title": "UNCTAD Warns of Global Shipping Glut as Fleet Capacity Outpaces Trade Demand",
-     "date": "2026-12-01",
-     "source": "Global Trade Magazine",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdEJBSVFRbmxZamUtQVR3aXB1aUoxWkF1Mk82cnlLWTJrM2U0NzBDb2t5WnBKbGRvdXhUV25BcGVRbW5Ua1preWIxOG15NG92V0cydDNCcWdjb3dSa3hRa1VtZTRKYWJQcmFmRzhHaXBqcHJhbmVGZnhNbFdZc25SQlJGSy10TElUZTlhMGMxdk40SUhrWW1VLXFOUV91cXM3Z0FLZTJ2eklrcEpE?oc=5"
+     "title": "China’s Cosco Shipping Orders 12, Leases Four Container Ships to Hike Global Ocean Freight Capacity",
+     "date": "2026-12-11",
+     "source": "Yicai Global",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR2NNTXQ0UjJSUnhBTEFZVXluTzFjYzc3MzhRRGFUaWNHX3UxWVBETThuaU94eERBbEJVLTg5Y080WWlsQ0I1NzZLc1lGT29SdWxFN1BiSXpERU5ZT0Y3TnU3cUpWNUhRX2NjZnMwcGlwWnhCWVlLUFYwWUVpeTVVRUltejNqcE9TUVhtUlAyM00takNHVEdJbThBQ2oyVWtUZWl2dGNMQl9ySi13TnpoRmZhSmVSQ29iekpVaUFoREM2WVZhRVpWUGpR?oc=5"
     }
    ],
    "lesson": "You need to understand how fleet reductions and route changes create long-term supply constraints. When carriers cut capacity or reroute ships, the immediate effect is price spikes, but the deeper impact is structural scarcity. This phenomenon is known as Freight Volatility [Review of maritime transport 2024: Navigating maritime chokepoints, p. 40]. It is not just about today's rates; it is about the slow erosion of available vessels.\n\nThe industry measures container capacity in TEUs, which stands for Twenty-foot Equivalent Unit [Review of maritime transport 2024: Navigating maritime chokepoints, p. 40]. A single ship might carry thousands of TEUs, but when a fleet reduces its size by even 5%, the total global supply drops significantly. Consider the Red Sea disruption: attacks forced carriers to avoid the route entirely [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 36]. This caused weekly passages to plummet from over 300 in 2019 to fewer than 50 by early 2024 [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 35]. Ships were diverted around Africa, adding weeks to transit times and straining the Indian Ocean region.\n\nDBFOT is a specific PPP model where a private firm builds infrastructure for decades before handing it back. While less common in shipping than ports, similar long-term contracts lock in capacity. If a major shipowner exits a DBFOT agreement or reduces their fleet, that capacity is gone forever unless replaced. Recent news confirms this trend: UNCTAD forecasts zero growth in 2026 ocean freight due to simultaneous chokepoint disruptions [2026-11-27 PravdaReport]. Conversely, new U.S. tariffs on China goods are creating a trans-Pacific shipping rush [2026-12-02 FreightWaves], forcing ships to operate at full capacity.\n\nThe result is a mismatch where fleet capacity outpaces trade demand in some areas while choking off others [2026-12-01 Global Trade Magazine]. You must anticipate these shifts before competitors do. A reduction of 10% in active vessels can lead to rate increases of 50% or more within months. Track the gate-in, gate-out rates carefully as they reveal the true health of the network [Review of maritime transport 2024: Navigating maritime chokepoints, p. 87].",
@@ -385,24 +385,24 @@
     },
     {
      "kind": "story",
-     "title": "US Natural Gas Exports to Mexico Top 7.3 Bcf/d Despite Cenagas Restrictions",
-     "date": "2026-12-10",
-     "source": "Natural Gas Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGJka3N1eW1CVks4UmJOMjdKTE41akg0elRnRk5zTHUtN3Z6U19zRVBNMHNBS3dDWWRiV0dndVZ5bDR6Tm5paVRzNUtPWGRzd1JNNHZPcEdzUlN2ZGlOTUVON2dLQUN0alUxTEVOcmZCY1J2LXA4SWNjeVM3bk9NYWNqWVI3eTZQSGlNSmhaUHd2STFPQy1Ec0F2U0NZWlJTWlFWTTJJTFd5Znc?oc=5"
+     "title": "The effects of commodity price shocks and cycles on fiscal policy in commodity exporters",
+     "date": "2026-12-12",
+     "source": "CEPR",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWGFaOGNmU2ZuTlJuTW52NWVxN05ITmEzMGRaSzNGWFFvMnQwUkFETkR0eC1MY0FJTkhZRGkxS05WQ0l2STJxYUVLOFVEVHAtOGxybW9RNUtqLUczcVFhQzlfR2MwVG1rYXFTd2NQVlpjdlljRUljTG4xd2d1X19pNVM4bUludFp0eXdoRTJMcmVudkxaMGVzaWJzcFhPckk2MlN1aXVoU29XUQ?oc=5"
     },
     {
      "kind": "story",
-     "title": "Russian LNG Races to Europe Ahead of Ban as Natural Gas Supply Risks Loom",
-     "date": "2026-12-10",
-     "source": "Natural Gas Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYlgzMTBxWWEwaEdVTW9FQ1gwVVVPZVI5RFlmdEJnTHBuWThoS1VrQUQ5bE92dWJYcnJXSEdXZFZyVGpZelE1ZjU4RG0yX1g3b1RxNFRrV1BjeGhINFlrUU1GYjVubG5CQUc1bnYxZEItYWQ3Wk8tTTRVVzNMVHcwOEFlMXJBZll5V2dUMW11eEs1Q3F2UmRQSU5ZUWYyTVlBTGU1MkFIZ2Rfbzg?oc=5"
+     "title": "Wheat Futures at New Contract Lows",
+     "date": "2026-12-11",
+     "source": "DTN Progressive Farmer",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUtSUFRRSTlGaEwtTHVoLVozY2U1OVZJRUlkelI2Tm80bEpuTFI3ZHc1aFAxMHFvQVNUa0Fld1N0aWhtOXhWUENEamJDVjB1R2NCblV4aVVpQ1pCZk9KbVRnb01lUTUyMDVnV3o0aWlpSXdZcE55ZUtrUVVub2ZPckQwMzVQZXV1ZGNhY0dPV2F5b096SkhJSHhrdENvTFFIQkR5cTB2UXA3MjR6a3RPVW1rWkhOci03RF9uOVNMMTNZUQ?oc=5"
     },
     {
      "kind": "story",
-     "title": "ANR Eyes Canadian Natural Gas Supply for $917M Northwoods Pipeline Expansion",
-     "date": "2026-12-10",
+     "title": "Solid Natural Gas Supply, Lack of Enduring Cold Push Cash Prices Lower",
+     "date": "2026-12-11",
      "source": "Natural Gas Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzQ3NHotcDhLT2ZtSkpOb1AxT3ZJY1RFb2VwZnFGZWpRYnVWeU9jMGdqQ3RnT0Y0a2JlVGNpMllOX2VhRW5DU3VnN05BSWUzRHpUUXIxOTczSk1xN0xrSGIwbVZhc0RiVFRvVXcxbUpDSkVTVTB5aGU2dFFic2Vjd3M0dndackZjbkdKeU9kMkpGM215dVpSS21TQmVNNHBQRENuam5ETDhsRmJ0Ymc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWxvcjZ1anBicjMxOVo2b25OS01Xc05fTlZmV2lBbGgtd1dQc3FDd3dhel9wdlFuR1M2VmxrRmJnWk5LdUtIc2pIZkNVSV9wbFVkTXJyWkt1UGk1LUxQVnBYTE1KWjd2WFA0aEJ5R1hPZ2YwWldubk5GZUlqdUgyYm1icmRuNWNISV9xdFRnLUhyY3pzdVVPSTc1OEhxOXl0MWRrSXZR?oc=5"
     },
     {
      "kind": "story",
@@ -481,24 +481,24 @@
     },
     {
      "kind": "story",
+     "title": "‘Road2Retail’ Hosts on Why Small Brands Need Data and Proven Supply to Win Retail Shelf Space",
+     "date": "2026-12-11",
+     "source": "Net Influencer",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVlISFFSSUtCSF8wWUVZZnNUT0hWTThkS0JUY1FGVmRidG84Ynp5bVJrTzM2VGJja2lqQUp0OGhabGlxeUVkMjlETGFybnZKdm1rWVU5R1JQWmVZam1scWxuVlpBbnk4bUZpbUhXeU0zZXFhZXBpcWd6dWZfaFFzbmpWSGdDX1BSY0psSTRadGVSZmw2TzZOZ2ljM1ptZ1ZIZUFPRDFrcHBFNzN3T3pvN1paZ0JwRkZ4XzFxQjFOdw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Can Senegal Become a New Gateway for Algerian Products into West Africa as 5 Companies Secure Shelf Space in 10 Major Retail Outlets?",
+     "date": "2026-12-11",
+     "source": "دزاير تيوب",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORHA4U2tWYTUxQjdBSXpqMlFxYVFmOEROODZXaHZrdkx2c0VHY0VwSnNIUTV3T2hjandvUXpuOFkzNlJ3NDJ5b2RmRXUyVDhnZEE2UUJ6cDRQbXB6LTdQWHZQVF9QOWZFN1hLeExTZGpDX0ZsVDNBZmpHUU1UVjZFX1BRS1BOMEZGTzRRRFZGb25OTExYeFJ0SkpVUWs2LXItTXBTengtQVdHd0gzMXRpb2hCU2tyZVhiamZwZ3FQLUVYSXliblc1UnB2cEJad1FqY0h5VGNkSkI3QW5YcC15Vkg3eS1oUnM2OGRMUWFLOERFU0Q1?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Want More Shelf Space? Meet the Distributors and Retailers Coming to Brewbound Live Dec. 9 + 10",
      "date": "2026-11-25",
      "source": "Brewbound",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOT3Y3VndWREVSYkdBbFVmRXR5LVhpVHV2OUxvNi1GRmdOT0JnZ0VQMlF4UVVfUGtGTHVuakxmTU16RWRkWXotcWFSX1FLYWxxVlNRS3Zxa3Z3OHNadlhHaENnN203Q1hUYm9qeGFLRjhUNXp0VU9RdDdzSWNON3NYdnhpNmxQa3AwcDJUU0ZxUzFKYVhzTmhPS0FKZVZNeVVrVHpxMnpvRXdnMlVnREdxdWh5cjkwWkpMWG1EUFA3dGdONWQ2VEJtS0l1TElFeFlyQnp0NjRjZTZHU1d3VDJYaDVxNDRaQQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Dairy supplier selects ReposiTrak’s Touchless Retail for weekday merchandising support",
-     "date": "2026-11-17",
-     "source": "Mass Market Retailers",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkNZTVltWlRRVlhzZmg0TDJoMWFoSHVHVnhGTUtqSU1Ocm1rTFVVdG16QnpKUlFHTFlOREk3X3FpMVM4LXlTZm1ycWdPTVkxUnZvVVBRb0JMcEx6RUd1eDY3NHN6cXo2QUVDbmJkdmJGZ1REbEZFN3JRdFk2UDUwWXBsTG1iZWktVjN2cHlpVmlCd2NEU3pUeGh1cDY0Uy1aUnhQdUhsdC1GU2RjYkc3SjF6MlRwTk5kRUE?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Shelftrak reports SKU growth outpacing shelf space in travel retail",
-     "date": "2026-11-02",
-     "source": "DFNI",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdXhnc3FyamtXQWlEZEdZVS1HdmFUM0wxS1VUOHBRaVVna0QyQmhXS0tkSGdsLTdmMDFCTTVBYXZRdTJHbnk0NFh3RlRhYzZaUnh0OUQ5SnNWLXQydEIyUjBOMEVTUGdnMC1FeTRxOE81aGE1b1FYQmlHcHFPSWc1NGpjeDRGWDREa1U1Y240UDRyMUpNNFVrcmh1Q29iUnA4QmdIRlByUmJZRnVvSjBGcUppcFJYSV9nN1dWb2hjalFucC1UOGVDUVlKclVxNG9BekFVWnNsUTBFUQ?oc=5"
     },
     {
      "kind": "story",
@@ -596,17 +596,17 @@
     },
     {
      "kind": "story",
-     "title": "Russia will respond 'globally' to Ukrainian attacks on its vessels outside conflict zone, warns Putin",
-     "date": "2026-12-10",
-     "source": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT3FYakVSRkc4UUxxWm5YUTdlQ05pQ2luLXpZZTZJZVYya1ZEZDcyQlFlWVFnM0hQV1dWNExDZTgzejRaRXYwV3o1WmkteG5qV0IybWJ3SkxiVmFrU0o3QUJNYVk5REFnbzVsbTFqcGxFNVlTQ2FlVDRaa1ZiVWczS0s1dXBydkxQZjJHNmVWcmJTSGMwS3VTRERfdmN5ZXhieV9GNzNvNWVtM0o2WjhIWVZVUW9Gd2FaWncyRUY4MHhXRDNiaUZSZjZzTFZILXV6YmxN?oc=5"
+     "title": "Riskpulse - Supply Chain Risk Analytics",
+     "date": "2026-12-11",
+     "source": "yespress.io",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0wQXdycGlsSGlRX0ZUel9GQjBFQlVna09pUF9kTnRieUtpRXVQTHpvaEszYU9BbGlqbW9FOHFJRHplTUE?oc=5"
     },
     {
      "kind": "story",
-     "title": "A propos - Nvidia unveils AI chip supply overhaul to stop China diversion",
-     "date": "2026-12-10",
-     "source": "France 24",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeGZGRk85bWxnUXEwSHRHeHhNVXFnZ01KT3ZWYnJ6dGNXWkllem9GdFJyX3psSFRidWVVWHAxXzc4aERDOWpzOGNMNTBYZHlRVnZnZGFHb3pkbDAyYVBBR3VUWUd0c0hyMEJrY0tVVGFzek1rNXV4eVhVdzBVVUpVb291M1ZEb2ZXQk1BdVJ4eDExbkFqbmd3Q3F2WlFwUHVtdXNwOXA0OVUyRmx4eUdFYkd2QzRBQm9p?oc=5"
+     "title": "Video: Why the Chip Supply Chain Is So Concentrated",
+     "date": "2026-12-11",
+     "source": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3VIUWxncXlveUVqY1pMWHl5UUVEcUZ5TjdwMk9wbWxWX1JuSWZMdkx6MG4wOHJENHRCa2MwOXNXeWVaZWIyb3BPNUVZMnBkQXk3bUIyOFc2RTFsLUV6S1NPWXVzRDR0X18yZFdVX1h1VkN3a056QkU2VkJUYTF0aDJHek5fVzhLejFHTzY3TFVqZkw2T0NaRVpHSUxlYlBpRlo4Mm4zeGw1Zw?oc=5"
     },
     {
      "kind": "story",
@@ -697,24 +697,24 @@
     },
     {
      "kind": "story",
+     "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
+     "date": "2026-12-11",
+     "source": "FreightWaves",
+     "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help"
+    },
+    {
+     "kind": "story",
+     "title": "Trustees approve named professorships and headships, distinguished professor, SIS/SLC merger, resolutions of appreciation and naming, and contract extension for Coach Painter",
+     "date": "2026-12-11",
+     "source": "Purdue University",
+     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOTllVR0VPaHRyOXVMaS1fTUNJSTZRVlZWaTVTLUI5MVJCVEZEYl9ncm0xM1Rya1Z6WEZaSUhrR0FVcDRocVVKMWVDSXZZSWdGNEpRRVBkZll5bE93MWlNQ21FSEhQaEM3aVcyanByVGFYeUNjaE9NeXEza1J5d3FXemNNa1pXdjBMb1M0UTJQamF6czFwc2hZZUpScWxTQ2pidnlab3l1dFJaNDNsUGI1QlhXaTNEYllmR0NwUVp0c2doZ29YV3lrc3dScVJZM1ZjYWNGMDdocFV5NUp4REFkOWhHQ3B1M0NnTE02UHZRY0F6VWJjTnlPaEVuNXQzUlZ1b0ZDWHV5bE94T19PT2w3TE5hNWx1RFZiT2ZNYWVleFZVMTdvRWtFel9ISDVtSHNBUk1fbw?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Southport Acquisition Corp. II Cl. A (PORT) Stock Price Today - The Wall Street Journal",
      "date": "2026-12-10",
      "source": "WSJ",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwVlZnWWMzbXgzYmtMNDZ1Nm1kdU5pZVprbm5mbkUtZ05GZm8ycDVUOHlCWTB1VFNZS2dlVXlVTXlIeWtRMkNFZFR3bWpqQl9PcnpNaQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "5 trends shaping today’s restaurant supply chains",
-     "date": "2026-12-08",
-     "source": "Supply Chain Dive",
-     "url": "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/"
-    },
-    {
-     "kind": "story",
-     "title": "Union Pacific says a merger would make shipping cheaper. Farmers, labor and shippers are skeptical",
-     "date": "2026-12-08",
-     "source": "Flatwater Free Press",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQVZQT05CbUdZb1hGWWFfS2VIdUpkNTVGeWlTUm5tWTZrZjlLd29NaGxrcjJIRUlOa2gwQllxRXdVN2ZyeUdwS1RLWjRLMk1uVkJPV3Z6aWNFRWxBbzBTTjdCZFZubmwzREtYcmNEWTRheWREVS1YanVsUlZzTXlwNXdJa2F6NFFMTGJyNGg0ajNwMFJYRl9hV0pNZy0xS2toQ3c2bW9GUEdRRExOcFZNUFdWUVpRX2Z3YUZjanl4NjZZS0pDZ24w?oc=5"
     },
     {
      "kind": "story",
@@ -805,24 +805,24 @@
     },
     {
      "kind": "story",
+     "title": "“Lack of domestic production,” five million euros for electricity imports in two days",
+     "date": "2026-12-11",
+     "source": "dukagjini.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRW5KTEJPZDR6RjJGVjZQeVBxMzAtNWhRb0F4YUpKVmNtbW0yOWFuNkRDN2RJTVlFM1lQOE12Mk5nVDdMUVVhTHJHWGlkU01XemhkNTdrcDE1RnVrT0RYc0xlNmkzVHBnU1prVjJtclVYeFRRYTAtcXctclc4ZGswYjRLSEVlU1A1dXdkZkZoWnF5VDlFUmZxdw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "€5 million spent on electricity imports in two days, KESCO cites lack of domestic production",
+     "date": "2026-12-11",
+     "source": "Nacionale",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1kwV1R3dzdBenJ4OWdablVTNlRLY2hiZUpPUF9HMnFacjVMeGpELXc1c0JWVS1UT3psRGhnblpQa1RwRG9yX2tDVnlZc0hTTDdST3hSNWpHdUxaeFlMZ3FkbzNxdVM4cGZtWTJGaWJZSlBqdHhONkxWM2lTVGlhQnNrNjVhTHpMbUswMEVCaWVrdw?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Factory reshoring push draws $64M to metals supplier Nox",
      "date": "2026-12-10",
      "source": "FreightWaves",
      "url": "https://www.freightwaves.com/news/nox-metals-64m-series-a-khosla-reindustrialization"
-    },
-    {
-     "kind": "story",
-     "title": "Bachem: Is Pharma Reshoring Enough to Secure TIDES Supply?",
-     "date": "2026-12-10",
-     "source": "Manufacturing Digital",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTEtCVkItZXdCTEVEaWRWYi1zSkhTX0dHMVdHSUswVHJRQVhKOGtCdzFhWFFtS1dqS2VUZi1mQU1DTHhYMjVfQTVabWt2U2NrTnZleklFZWJoUGt1a2NsZWZDNmU0a19pSTNqREctNm5PMjI5dVJWdHlfNmpsdEU2Mi03d3FFM2xSZTMyanNVWDh1SUZ1dDlnOFJIOERIQkpCcVhFS3Q3SFhRR1VBamR5UHdKazRIR2prYThPdjhCLVhlNlgzQkE?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Tajikistan increases wheat imports amid declining domestic production",
-     "date": "2026-12-10",
-     "source": "УкрАгроКонсалт",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa21GeWE2bUI3ekdYNUVrMThQU3dnRkVRZUNLdHZDM2ZwVjVKem55UHR2aV9hcEpxTm9YQnlteWR2SlR5dEgyM0tZM1pkWUVVMlJCRUJDWS1lcmV5RUxpdmdxdUp4WmszS0xmR3JleVViZzlnVFgxM3JhWGtSTFJHNlZIMzF5VjNvVzdHa29GWEtCN1ROVWRvbVJ2bXBWbjFObEsxRjJMbno?oc=5"
     },
     {
      "kind": "story",

@@ -2,26 +2,26 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "The USITC finalized Harmonized Tariff Schedule modifications on December 5, while India and Vietnam have concluded major trade talks with the US following Trump Tower's unveiling. Britain secured $717 million in deals during an India visit to pressure lower Scotch tariffs, and the EU is preparing a 'kill switch' mechanism for potential China trade conflicts. Meanwhile, tariff tensions are complicating USMCA negotiations, and courts may soon provide relief to the seafood industry instead of Congress.",
-    "money": "Costco reported profits exceeding Wall Street estimates by utilizing tariff refunds to cut consumer prices on items like steaks and coffee. However, a ProPublica investigation revealed Stanley Black & Decker used similar refunds for executive bonuses, highlighting mixed outcomes across sectors.",
-    "watch": "Modi is traveling to Europe and Canada to finalize mega-trade deals that could offer Section 301 exemptions for autos and polysilicon. Monitor whether the EU's 'kill switch' activates as China's export volume rises and if tariff refund benefits for retailers like Costco are running out.",
-    "briefedAt": "2026-12-11T04:04:56.195Z"
+    "state": "Costco and Walmart have recouped $489M and $3B respectively in tariff refunds, while TJX returned $463M with $167M allocated to employee bonuses. BMW faces a nearly $24M penalty for alleged evasion of Section 301 duties on roof rails, and the US trade deficit hit post-tariff highs driven by AI buildout. Congress holds the power to repeal tariffs or restrict trade wars, though courts are currently testing presidential limits on tariff authority.",
+    "money": "Costco is winning by directly passing $489M in refunds to consumers via Kirkland Signature price cuts, whereas TJX is splitting its $463M windfall between refunds and executive/employee bonuses.",
+    "watch": "Monitor whether Congress passes legislation to repeal Trump's tariffs before the refund pools for major retailers like Costco run dry, and watch if the EU's 'kill switch' mechanism triggers as China export volumes rise.",
+    "briefedAt": "2026-12-12T03:57:34.370Z"
   },
   {
     "id": "logisticsfreightrates",
     "heat": 2,
     "state": "Global maritime trade is projected to flatline in 2026 following a 1.9% gain in 2025, driven by Yemen's Houthis reaching a strategic island at the mouth of vital shipping lanes and persistent port congestion at UK, Durban, Karachi, Cochin, and MICT yards that risks reefer shutoffs before Christmas. UNCTAD warns visible congestion masks underlying overcapacity issues while the Panama Canal drought threatens sharp freight rate hikes if water levels drop further. Major container lines are diverting to Liverpool amid UK port pressure, and Kerala exporters seek waivers for detention charges at Cochin Port.",
     "money": "Shipping lines are winning the near-term rate rally as Drewry's WCI index surged 6.8% due to strong demand and capacity uncertainty ahead of 2027, allowing them to absorb costs passed to retailers like Williams-Sonoma via higher expedited shipping fees. Yang Ming reported November revenue hitting NT$21.17 billion, up over 66% year-on-year, citing US Section 301 tariffs and port congestion as major variables.",
-    "watch": "WorldACD reports a November air freight rate surge while WorldACD notes port congestion is a shared industry challenge with cargo clogging yards globally. The next critical move will be whether the Panama Canal drought forces further water level drops that trigger the predicted sharp freight rate hikes.",
-    "briefedAt": "2026-12-11T04:10:59.228Z"
+    "watch": "The next critical move will be whether the Panama Canal drought forces further water level drops that trigger the predicted sharp freight rate hikes. Institutions note increased difficulty in forecasting 2027 trends as container rates diverge amid strained holiday deliveries.",
+    "briefedAt": "2026-12-12T03:58:56.767Z"
   },
   {
     "id": "retailinventorystockouts",
-    "heat": 3,
-    "state": "Global energy crises are deepening as efforts to plug supply gaps fail, specifically affecting Mexico's natural gas reserves. Medicine shortages are worsening due to Durban port backlogs, while dairy suppliers adopt touchless retail tech for merchandising support. In travel retail, SKU growth continues to outpace available shelf space.",
-    "money": "WELCORP is winning with record H1 EBITDA driven by strong backlog orders that are currently tempering regional supply-chain risks. Australian winemakers are capturing Canadian shelf space after U.S. wine exports plunged 78%.",
-    "watch": "Industry leaders will monitor how the deepening energy crisis impacts future resolution of global supply gaps and if shelf space constraints force further SKU reductions in travel retail.",
-    "briefedAt": "2026-12-05T19:10:15.264Z"
+    "heat": 5,
+    "state": "Lands' End faces rising fulfillment costs and shipment backlogs during its warehouse management system rollout, while nearly 30% of containers at the Port of Los Angeles have sat nine days or longer due to rail backlog issues. Medicine shortages are worsening because of Durban port congestion, prompting dairy suppliers to adopt touchless merchandising tech like ReposiTrak to manage weekday stock visibility.",
+    "money": "WELCORP remains the clear winner with record H1 EBITDA driven by strong backlog orders that are currently tempering regional supply-chain risks. Australian winemakers successfully captured Canadian shelf space after U.S. wine exports plunged 78%, while new distributors are actively competing for limited retail outlets in West Africa.",
+    "watch": "Industry leaders must monitor how the deepening energy crisis impacts future resolution of global supply gaps and if persistent port backlogs force further SKU reductions in travel retail.",
+    "briefedAt": "2026-12-12T04:03:10.183Z"
   },
   {
     "id": "geopoliticalsupplyrisks",
@@ -34,10 +34,10 @@
   {
     "id": "commoditymarkets",
     "heat": 2,
-    "state": "U.S. natural gas supplies remain ample ahead of winter despite a production dip in Pennsylvania, with pipeline exports to Mexico rebounding above 6 Bcf/d and U.S. LNG accounting for one-fifth of winter demand. Mild weather suppresses domestic heating needs while the SHFE copper price spread widens sharply, lowering spot premiums as price instability reduces scrap supplier willingness. European markets saw prices surge before retreating due to U.S. alleviation, though inventory alerts remain active amidst El Niño threats to Canadian supply.",
-    "money": "U.S. utilities are winning reliability with PUC reports showing all major providers prepared to meet demand at 9% lower home heating costs, while the Natural Gas Supply Association successfully lobbied for $280,000 in in-house funding to influence regulatory reviews.",
+    "state": "U.S. natural gas supply remains ample with exports to Mexico hitting 7.3 Bcf/d despite a Pennsylvania production dip, while European prices fell 3.5% amid global surplus forecasts. Copper spot premiums are suppressed due to China supply squeezes and AI fears of cap gains, yet U.S. utilities report 9% lower home heating costs in PUC reports. ANR is eyeing a $917M expansion for the Northwoods Pipeline to bolster Canadian supply reliability.",
+    "money": "U.S. utilities are winning reliability with all major providers prepared to meet demand at reduced costs, while the Natural Gas Supply Association secured $280,000 in lobbying funding to influence regulatory reviews.",
     "watch": "Monitor if the bipartisan permitting bill accelerates export capacity to offset potential Gulf disruptions and track whether El Niño conditions further erode Canadian natural gas demand amidst existing supply gluts.",
-    "briefedAt": "2026-12-10T01:22:56.991Z"
+    "briefedAt": "2026-12-12T04:01:16.979Z"
   },
   {
     "id": "strategicpartnershipsma",
@@ -49,19 +49,19 @@
   },
   {
     "id": "portactivityinfrastructu",
-    "heat": 2,
-    "state": "Global port congestion remains at near-pandemic levels, with Karachi facing critical overstay cargo clogging the MICT yard that risks pre-Christmas reefer shutdowns, while South Africa's ports operator races to restore operations after a cyberattack. Yang Ming reported November revenue of NT$21.17 billion, up 66% year-on-year driven by US Section 301 tariffs and congestion, whereas Adani Ports saw cargo volume rise 33% year-over-year to 138.1 MMT.",
-    "money": "Yang Ming is winning with November revenue hitting NT$21.17 billion, a 66% increase from the prior year, while Adani Ports shares hit record highs as cargo volume rose 33% year-over-year to 138.1 MMT.",
+    "heat": 3,
+    "state": "Global port congestion remains at near-pandemic levels, with Karachi facing critical overstay cargo clogging the MICT yard that risks pre-Christmas reefer shutdowns, while South Africa's ports operator races to restore operations after a cyberattack. UK and North European ports are diverting calls due to delays, and import cargo volumes continue to defy forecasts by extending peak season pressure.",
+    "money": "Yang Ming is winning with November revenue hitting NT$21.17 billion, a 66% increase from the prior year driven by US Section 301 tariffs and congestion, while Adani Ports shares hit record highs as cargo volume rose 33% year-over-year to 138.1 MMT.",
     "watch": "Monitor the impact of Tema-Mpakadan rail freight targets on alleviating Ghanaian congestion before it cascades into solar equipment delays, and track whether South Africa's ports operator successfully restores container terminal operations following the cyberattack.",
-    "briefedAt": "2026-12-11T04:08:28.938Z"
+    "briefedAt": "2026-12-12T04:02:26.414Z"
   },
   {
     "id": "freightlinesshipping",
-    "heat": 3,
-    "state": "Ocean freight rates are declining with C.H. Robinson reporting falling spot rates and Xeneta forecasting a 30% drop in 2027, yet East Coast rates remain above $10,000 per container. Service reliability has become the primary risk for shippers, who are prioritizing it over cost savings despite the anticipated rate decline. Simultaneously, U.S. sanctions have been applied to a Greek shipping company and four nationals regarding Iranian oil shipments, while Djibouti plans a $600 million port expansion financed partially by a shipping company.",
+    "heat": 4,
+    "state": "China-to-US ocean freight rates remain flat ahead of the Lunar New Year, though Xeneta forecasts a 30% drop in global spot rates for 2027 while East Coast rates stay above $10,000 per container. Service reliability is now the primary risk driver for shippers, who are prioritizing it over cost savings despite the anticipated decline. Meanwhile, U.S. sanctions have been applied to a Greek shipping company and four nationals regarding Iranian oil shipments.",
     "money": "Great China Metal Industries is winning with first-three-quarter profits surging 49% and EPS at NT$1.43, whereas competitors like Ta Chen Stainless Pipe face margin erosion from freight costs.",
-    "watch": "Whether proposed U.S. tariffs on Chinese goods successfully restore emergency rates struck down by the Supreme Court, potentially reversing the current downward rate trajectory.",
-    "briefedAt": "2026-12-11T04:06:08.110Z"
+    "watch": "China-to-US rates could rise toward the end of December as pre-Lunar New Year demand approaches, potentially reversing the current downward trajectory. The Supreme Court's previous strike-down of emergency rates may be reversed if new tariffs are successfully proposed.",
+    "briefedAt": "2026-12-12T04:00:07.544Z"
   },
   {
     "id": "regionalsupplychains",
