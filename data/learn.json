@@ -86,31 +86,27 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUENma08yUm5fQXgwNjJkV0pDSGhxUFU5LXNnRWhmSEtiV0xpTHV6ZEJ1dXR3TVBTN3hfYlRxRXl1NmplRHRiSkRyVnFMR3o4YzhYQUVNMkNNbzNyWFdFYmFvVVlBMUEyZFMwSDk0a0lMT0YyYnVmODBzbGlKYWxLNy1xVXpMWDVvbFZWRzlmWmotYkhNbW1XeHZxeExtRkc3a1NWT0d1aTc?oc=5"
     }
    ],
-   "lesson": "You need to spot products facing margin compression before competitors by analyzing early tariff signals. This starts with understanding Trade Deficit, where a country imports more than it exports, often pressuring currency value and triggering potential tariff increases. Simultaneously, watch for Tariff Escalation, a policy where tax rates rise as products move further up the value chain in the importing country. \n\nGlobal Merchandise Trade data shows this dynamic clearly. Since 2010, the trade-to-GDP ratio has declined, meaning merchandise trade grows slower than GDP (WTO, 2024). In 2021 and 2022, GDP growth exceeded seaborne trade expansion, a shift from the post-2006 trend where trade usually outpaced GDP [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. This divergence signals that economic activity is decoupling from traditional trade volumes, often due to protectionist measures like US tariffs on Chinese exports in 2018.\n\nThe WTO Trade Outlook confirms rising protectionism and a poly-crisis affecting global trade [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 7]. While trade grew twice as fast as GDP in the 1990s, it now grows at similar rates to GDP since 2010. Projections for 2024 show high uncertainty, with growth potentially ranging from -1.6% to 5.8% [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 7]. Recent stories highlight the immediate impact: Canada's economy faces slowed growth due to Trump's trade war [The Seattle Times], and apparel sectors are hitting new tariff woes [Retail Dive].\n\nTo predict margin compression, look for industries in countries with chronic trade deficits facing value chain escalation. If a product is simple at origin but complex at import, tariffs will likely increase as it moves up the chain. The slowing growth of seaborne trade relative to GDP suggests future shocks will hit specific sectors harder than broad economic indicators [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24].",
+   "lesson": "To predict supply shocks, you must track the divergence between GDP growth and merchandise trade volume. Since 2010, trade has grown slower than GDP, unlike the post-2006 era where it outpaced economic output [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. This slowdown signals rising protectionism, a policy where nations impose higher taxes on finished goods to protect local industries. A key indicator is tariff escalation, which increases tax rates as products move up the value chain, making raw materials cheaper but complex assembly expensive.\n\nConsider the 2021 US tariffs on Chinese exports; this event coincided with a sharp drop in the trade-to-GDP ratio [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. The WTO projects that if current risks materialize, global trade growth in 2024 could swing from +5.8% to -1.6%, driven by a poly-crisis of geopolitical and economic instability [Global Trade Outlook and Statistics April 2024, p. 7]. Recent news confirms this volatility: Costco faced massive tariff refunds totaling $489M after cutting Kirkland prices to absorb costs [Recent stories]. Similarly, Canada's budget aims to counteract slowing growth caused by trade tensions [Recent stories].\n\nIdentify products facing margin compression first by looking for those in high-value chains where tariff escalation hits hardest. Raw materials often escape tariffs, but final assembly faces steep hikes. Monitor the trade-to-GDP ratio; when it falls, expect supply chain fragmentation and currency pressure on importers.",
    "check": [
     {
-     "q": "What is the definition of a Trade Deficit according to the provided material?",
-     "a": "A trade deficit occurs when a country imports more goods than it exports."
+     "q": "What happened to the relationship between maritime trade and GDP growth after 2010?",
+     "a": "Merchandise trade grew at a slower rate than GDP, causing the trade-to-GDP ratio to decline."
     },
     {
-     "q": "How has the relationship between merchandise trade and GDP changed since 2010?",
-     "a": "Since 2010, merchandise trade has grown at a relatively slower rate than GDP compared to previous decades."
+     "q": "How does tariff escalation affect different stages of a product's value chain?",
+     "a": "It increases tax rates on products as they move further up the value chain, making raw materials cheaper but finished goods expensive."
     },
     {
-     "q": "What does Tariff Escalation mean in the context of retail strategy?",
-     "a": "It is a policy where the tax rate on a product increases as the product moves further up the value chain in the importing country."
-    },
-    {
-     "q": "According to the WTO, what is the projected range for trade volume growth in 2024?",
-     "a": "Trade volume growth in 2024 could be high as 5.8% or as low as -1.6%."
+     "q": "What is the projected range for global merchandise trade growth in 2024 according to the WTO?",
+     "a": "The projection ranges from a high of 5.8% to a low of -1.6%."
     }
    ],
    "ask": [
-    "What specific industries might face margin compression first based on the apparel tariff woes mentioned?",
-    "How does the divergence between GDP and seaborne trade since 2018 suggest future supply chain risks?",
-    "Which political event mentioned in the recent stories could accelerate tariff escalation for Canadian exports?"
+    "Which specific industry sectors might see margin compression first due to tariff escalation on finished goods?",
+    "How would a drop in the trade-to-GDP ratio specifically impact your retail supply chain sourcing strategy?",
+    "What immediate operational changes should Costco make given their recent $489M tariff refund experience?"
    ],
-   "writtenAt": "2026-12-05T21:21:56.944Z",
+   "writtenAt": "2026-12-13T02:50:14.916Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -913,6 +909,13 @@
     },
     {
      "kind": "story",
+     "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
+     "date": "2026-12-12",
+     "source": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3pILV96a1FGcE1DUXpqanJQZDJTRGQwaU1SZ3pHcWNLeTNoLUpiZ0hlS0VfS0ZBNzB0a0tKWnhnaEZMU3BFSkhQdlM1WnB3N293bUpFZy1tSHBMWDdJTGVQUFdGQnZjNWs5NjZyQTJTekp3amVJTHd1UzQyeWt4bVI4dWpYWXc1ekhJQ0pEclRfN3NiZ0ZfREdWeG8zbEJmaE9nQTZEVkZkZHMxQVR2M3ZRQlVLd25WSGZB?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
      "date": "2026-12-10",
      "source": "TIKR.com",
@@ -931,13 +934,6 @@
      "date": "2026-12-08",
      "source": "Supply Chain Dive",
      "url": "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/"
-    },
-    {
-     "kind": "story",
-     "title": "DHB: Revenue fell 52% as shipment disruption drove margin compression and an Adjusted EBITDA loss",
-     "date": "2026-11-30",
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVjY0S1Q4MlBZVXpuWE5PQk50RUtXbGFtNHlsU0E0bGVpUzNneFktMjJzdFhnZUExWFNnNERZNU8tOHJZdS1maUEyOENiOHRaVEtLSThOYmh0NHVLdFdrVkEtbmNqR3JSTjlNQWRDaWFBRWphSVM5cXA5Ymx3T2ZCY1dmdDJEcndYcEdKWXdxRlR4ZFY3VG4wMGFTNzdDU2FVS1lVbUNZNjJXcW9ReTdjMFF3blVoS2dRMFRnSnUtNnNyWWY5ajdydEhUY1k3S0tjaGczdjV5bkNyckpKVlBYaTROdDBuVGVUTkRLTll1bFFZSmx4S1hLZ2wtVUNmSkNXZ0k1bFRuanVNQQ?oc=5"
     }
    ],
    "lesson": "You are seeing the immediate price impact of supply shocks before your competitors. The Red Sea crisis and IMO CII regulations are driving freight costs up, which directly squeezes margins for retailers like DHB who lost 52% revenue due to shipment disruptions [Review of maritime transport 2024: Navigating maritime chokepoints, p. 100]. This is not just about shipping; it is about how scarcity forces sellers to raise prices. When supply drops, as seen with SanDisk's NAND shortage or EU steelmakers facing limited alternatives, they gain pricing power because consumers have fewer choices [AD HOC NEWS]. The Consumer Price Index will likely rise faster than inflation forecasts because these supply shocks hit hard goods first.\n\nRetailers must adjust their strategy to absorb this volatility. If you cannot secure lower freight rates due to canal bottlenecks and fewer return ships, your cost base rises [Global Trade Outlook and Statistics April 2024, p. 40]. You must decide whether to pass these costs to consumers or cut margins further. The EU steelmakers example shows that trade curbs can backfire if they limit supply too much, allowing producers to hike prices without losing sales [J.P. Morgan backs EU steelmakers on trade curbs, pricing power and margin growth]. Your goal is to anticipate these moves by monitoring inventory drain signals and geopolitical risks.\n\nThink of it this way: a blocked canal means higher shipping fees, which means lower margins or higher shelf prices. SanDisk's tight supply allows them to split Wall Street opinions on their ability to keep raising prices [AD HOC NEWS]. You need to act now while the data is fresh. Waiting for your quarterly report will be too late when competitors have already adjusted their pricing models based on these real-time shocks.",

@@ -2,10 +2,10 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "Costco and Walmart have recouped $489M and $3B respectively in tariff refunds, while TJX returned $463M with $167M allocated to employee bonuses. BMW faces a nearly $24M penalty for alleged evasion of Section 301 duties on roof rails, and the US trade deficit hit post-tariff highs driven by AI buildout. Congress holds the power to repeal tariffs or restrict trade wars, though courts are currently testing presidential limits on tariff authority.",
-    "money": "Costco is winning by directly passing $489M in refunds to consumers via Kirkland Signature price cuts, whereas TJX is splitting its $463M windfall between refunds and executive/employee bonuses.",
-    "watch": "Monitor whether Congress passes legislation to repeal Trump's tariffs before the refund pools for major retailers like Costco run dry, and watch if the EU's 'kill switch' mechanism triggers as China export volumes rise.",
-    "briefedAt": "2026-12-12T03:57:34.370Z"
+    "state": "Costco has recouped $489M in tariff refunds while Walmart received $3B, though Costco is directing most funds to Kirkland price cuts rather than profits. BMW faces a nearly $24M penalty for allegedly evading Section 301 duties on roof rails by misidentifying country of origin. Congress holds the authority to repeal tariffs or restrict trade wars, with Democrats actively exploring legislative paths while courts test presidential limits on tariff power. The US trade deficit reached post-tariff highs driven by AI infrastructure buildout, and new probes are opening into imported batteries and storage systems.",
+    "money": "Costco is winning by passing $489M in refunds directly to members via price reductions, whereas Walmart is retaining its $3B windfall without similar consumer-facing cuts. BMW lost control of its supply chain strategy after paying a $24M fine for tariff evasion on automotive parts.",
+    "watch": "Monitor whether Congress passes legislation to repeal Trump's tariffs before major retailers deplete their refund pools. Watch if the EU activates its 'kill switch' mechanism as China export volumes rise, and observe how new drone tariff rules might impact defense contractors like AeroVironment.",
+    "briefedAt": "2026-12-13T02:35:09.304Z"
   },
   {
     "id": "logisticsfreightrates",
@@ -26,10 +26,10 @@
   {
     "id": "geopoliticalsupplyrisks",
     "heat": 3,
-    "state": "Global maritime trade is projected to flatline in 2026 with zero growth due to geopolitical chokepoints and port congestion, while Nvidia has unveiled a supply overhaul to stop China diversion after lawmakers criticized 'leakages' in the chain. Russia warned it will respond globally to Ukrainian attacks on its vessels outside the conflict zone, and UNCTAD blames these disruptions for halting seaborne trade growth.",
-    "money": "Nvidia is tightening AI chip controls and sharing data with US authorities, while Apple has locked in TSMC Arizona as its first and largest customer. SanDisk stock surged over 12% driven by AI storage demand, whereas Micron shares corrected sharply amid broader sector concerns.",
-    "watch": "The outcome of the US Senate probe into Nvidia-linked networks linked to Alice Huang and the Prince Group will determine if major alliances fracture. Key developments include whether Vietnam becomes the new center of gravity for chip supply chains and how Russia's global response to Ukrainian attacks impacts energy and trade routes.",
-    "briefedAt": "2026-12-11T04:09:41.359Z"
+    "state": "Global maritime trade is projected to flatline in 2026 due to geopolitical chokepoints and port congestion, while Russia threatens a global response to Ukrainian attacks on its vessels outside the conflict zone. Nvidia has unveiled an overhaul to stop China diversion and tightened AI chip controls by sharing data with US authorities, though lawmakers have criticized existing protections as 'leaky'. Simultaneously, Apple locked in TSMC Arizona as its first and largest customer, while Vietnam is emerging as the new center of gravity for chip supply chains.",
+    "money": "Nvidia secured capacity to limit hyperscaler custom chip supply, driving SanDisk stock up over 12% on AI storage demand. In contrast, Micron shares corrected sharply amid sector concerns, and Dell fell nearly 7% in early trading following Nvidia's supply model changes.",
+    "watch": "The outcome of the US Senate probe into Nvidia-linked networks linked to Alice Huang will determine if major alliances fracture. Key developments include whether Vietnam solidifies its role as the new center of gravity for chip supply chains and how Russia's global response impacts energy and trade routes.",
+    "briefedAt": "2026-12-13T02:39:02.774Z"
   },
   {
     "id": "commoditymarkets",
@@ -42,14 +42,14 @@
   {
     "id": "strategicpartnershipsma",
     "heat": 2,
-    "state": "The Union Pacific-Norfolk Southern rail merger faces active opposition from farmers, labor unions, and state attorneys general including those in Arkansas, Oregon, Nebraska, North Carolina, California, and Georgia. While the Georgia Ports Authority has backed the deal to boost connectivity, chemical distributors and small shippers warn it risks soaring costs, and the FTC-led lawsuit now includes 13 states targeting rising pet care prices. UPS is finalizing its $350 million acquisition of Smartways Logistics to expand Asia Pacific healthcare operations, while Lufthansa Cargo plans a similar deal with Fiege Air Cargo in Frankfurt.",
-    "money": "UPS is winning by securing the $350M Smartways acquisition and expanding regional healthcare logistics capabilities, whereas Union Pacific remains under pressure from multiple stakeholders skeptical of its cost-saving claims. WTI secured continued USAGM contract support, while Radiant Logistics raised its acquisition accordion to $100M; conversely, the UP-NS merger risks soaring costs for small shippers if regulators intervene.",
-    "watch": "Regulators may expand their challenge from veterinary and rail sectors to other large-scale mergers if they confirm price suppression risks, with the outcome of the UP-NS merger determining whether rail meat exports proceed without opposition. The next critical movement will be whether state attorneys general successfully block further consolidation in logistics or supply chains.",
-    "briefedAt": "2026-11-30T23:59:18.558Z"
+    "state": "The Union Pacific-Norfolk Southern rail merger faces active opposition from farmers, labor unions, and state attorneys general in Arkansas, Oregon, Nebraska, North Carolina, California, and Georgia, while the FTC-led lawsuit targeting rising pet care prices now includes 13 states. Conversely, the Georgia Ports Authority has backed the deal to boost connectivity, and UPS is finalizing its $350 million acquisition of Smartways Logistics to expand Asia Pacific healthcare operations alongside Lufthansa Cargo's planned deal with Fiege Air Cargo in Frankfurt.",
+    "money": "UPS is winning by securing the $350M Smartways acquisition and expanding regional healthcare logistics capabilities, whereas Union Pacific remains under pressure from multiple stakeholders skeptical of its cost-saving claims.",
+    "watch": "The next critical movement will be whether state attorneys general successfully block further consolidation in logistics or supply chains, particularly if regulators confirm price suppression risks beyond the veterinary sector.",
+    "briefedAt": "2026-12-13T02:41:01.009Z"
   },
   {
     "id": "portactivityinfrastructu",
-    "heat": 3,
+    "heat": 2,
     "state": "Global port congestion remains at near-pandemic levels, with Karachi facing critical overstay cargo clogging the MICT yard that risks pre-Christmas reefer shutdowns, while South Africa's ports operator races to restore operations after a cyberattack. UK and North European ports are diverting calls due to delays, and import cargo volumes continue to defy forecasts by extending peak season pressure.",
     "money": "Yang Ming is winning with November revenue hitting NT$21.17 billion, a 66% increase from the prior year driven by US Section 301 tariffs and congestion, while Adani Ports shares hit record highs as cargo volume rose 33% year-over-year to 138.1 MMT.",
     "watch": "Monitor the impact of Tema-Mpakadan rail freight targets on alleviating Ghanaian congestion before it cascades into solar equipment delays, and track whether South Africa's ports operator successfully restores container terminal operations following the cyberattack.",
@@ -74,9 +74,9 @@
   {
     "id": "retailstrategypricing",
     "heat": 2,
-    "state": "Truckload demand has retreated to the 13th percentile while intermodal rates remain elevated at the 65th percentile, with SONAR's Pricing Power Index falling to 66 as Thanksgiving slowed freight volumes. FedEx and UPS are deploying another 5.9% average price increase, whereas DHB revenue fell 52% due to shipment disruptions driving margin compression. Global supply chain disruptions in phosphorus and copper wire exports are hindering cost pass-throughs despite tariff refunds helping Lowe's avoid total margin collapse.",
-    "money": "Lowe's is winning by leveraging Pro-Gro digital gains to capture market share and beat earnings expectations, whereas DHB faces an Adjusted EBITDA loss from severe shipment disruptions and luxury retailer Cettire is the only one climbing double digits.",
-    "watch": "Monitor whether Brazil's proposed tariffs shift market share between China and India suppliers, and observe if high premiums on copper wire exports force retailers to pull back pricing power.",
-    "briefedAt": "2026-12-08T22:19:22.687Z"
+    "state": "Retail pricing power is shifting from logistics to manufacturing constraints, with LTL carriers securing a 72% price increase and global manufacturing projected for its best year since 2021 despite persistent shortages. While EU steelmakers gain margins via trade curbs backed by J.P. Morgan and HRC mills firm up prices due to limited supply alternatives, the restaurant sector faces rising freight costs that are reshaping supply chain collaboration strategies.",
+    "money": "Manufacturers with constrained supply chains are winning pricing battles, evidenced by SanDisk's tight NAND demand and EU steelmakers' margin growth, whereas carriers like ChronoScale locked in massive increases on existing capacity to protect revenue.",
+    "watch": "Monitor whether the 57.5% SME cost pass-through rate translates into broader retail price hikes as tariffs raise pressure on food stocks, and observe if ASML's inability to scale AI machine production limits further semiconductor pricing power.",
+    "briefedAt": "2026-12-13T02:37:05.729Z"
   }
 ]

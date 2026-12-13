@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-13",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "11 new stories since the last brief. The busiest areas: trade policy & tariffs and freight lines & shipping.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Costco Will Give “the Majority of Tariff Refunds Back to Members.” Don’t Count on a Profit Windfall",
+      "what": "Costco Will Give “the Majority of Tariff Refunds Back to Members.” Don’t Count on a Profit Windfall",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261212-costco-will-give-the-majority-of-tariff-refunds-ba"
+    },
+    {
+      "tag": "Retail Strategy & Pricing",
+      "h": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
+      "what": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
+      "you": "Understanding retail strategy helps anticipate how supply shocks will be priced to consumers.",
+      "ref": "u-20261212-look-who-s-laughing-now-says-broadcom-s-chip-chief"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "Audit Detection Alone Can’t Deny CENVAT Credit Without Proof of Fraud: CESTAT Allows Rs.7.41 Lakh Refund of Ocean Freight Service Tax",
+      "what": "Audit Detection Alone Can’t Deny CENVAT Credit Without Proof of Fraud: CESTAT Allows Rs.7.41 Lakh Refund of Ocean Freight Service Tax",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261212-audit-detection-alone-can-t-deny-cenvat-credit-wit"
+    }
+  ],
+  "watch": {
+    "h": "Geopolitical Risk Conference",
+    "why": "December 14. Industry leaders will convene to discuss ongoing geopolitical tensions and their impact on global trade flows."
+  },
+  "idea": {
+    "h": "Logistics & Freight Rates",
+    "why": "Prioritize diversifying inbound routes away from congested US lanes toward emerging hubs like Liverpool, Chennai, and Malmö while validating new tracking capabilities. Major shipping lines are already pivoting to avoid congestion, and proposed trans-Pacific tariffs could lift ocean freight rates, making visibility into alternative ports essential for cost control."
+  },
+  "auto": true
+}
