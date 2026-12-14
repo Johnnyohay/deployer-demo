@@ -191,31 +191,31 @@
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPR3paM3RUdUNvQ3FtS043WWxiTS1hMWV6QTE5bGV3Q2Qxc291SmJKRFdQQzNJRk96WW05TUw4aVBOU0ZYQzA5aGxPVGxVVFIzZFFGTE9yMUdoSVZhT015VU5tU3JucHpjMXR3V1lmVm9GRnUtZlZtYmI0SDRqeG9tSGEtZmdPeUV1OEZfYTdtUGJ5dnNRaDl1dzBSaU5naDlvaG5EMUE2XzZyZVVEbHZnMUUwVmk2em9xYmlGdEd5QVBqYmRVWDhsS19Ya0hsOVFaZ3lqTkxpNEVqeEtKSWxHWTZRQzVIbTU5YWd5dlY2MjhtaU9Qb0tjUWRiQkJTN0NOenc?oc=5"
     }
    ],
-   "lesson": "To beat competitors on landed costs, you must predict when a chokepoint fails. A chokepoint is a narrow maritime passage where ships must pass through, like the Suez Canal or Bab-el-Mandeb strait. When these areas become unstable, routes shift dramatically, adding days to delivery times and spiking prices.\n\nPort congestion occurs when ports cannot process vessels fast enough. This creates a domino effect: ships wait longer, containers sit on docks, and fees pile up. Demurrage is the specific fee charged for every day a container stays too long at the port. It eats into cash flow and forces you to reorder inventory earlier than planned.\n\nThe Red Sea Crisis illustrates this perfectly. Houthi drone attacks forced ships to reroute around Africa, adding 17 days on average to travel time [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 36]. While freight rates stayed lower than the 2021 Suez grounding, the delay cost car manufacturers millions in production suspensions [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 36]. Recent news confirms this pattern is returning; container shipping back to the Suez is now causing European port congestion [Cyprus Shipping News, 2026-11-27].\n\nYou can spot a spike before it hits by watching two signals: rising demurrage notices at major hubs and sudden rerouting announcements. If you see a port like Rotterdam or Hamburg filling up, assume the Suez is backing up too. This allows you to hedge inventory and negotiate better rates with carriers who have empty space.",
+   "lesson": "You need to calculate how sudden rate spikes or port bottlenecks destroy your landed cost margins. Port Congestion happens when ports cannot process vessels fast enough, creating delays and Demurrage fees for shippers. Demurrage is a fee charged when containers stay too long, disrupting cash flow [Review of maritime transport 2024: Navigating maritime chokepoints, p. 14].\n\nThe Suez Canal is a critical maritime chokepoint where ships must pass to reach Europe and Asia. A grounding there caused massive delays in 2021, extending travel time by six to 25 days on average compared to the direct route [Global Trade Outlook and Statistics April 2024, p. 36]. This extended time forces rerouting around the Red Sea, which adds significant cost and risk of cancelled shipments.\n\nThe Red Sea Crisis has been longer than the 2021 incident but kept freight rates lower due to competition from alternative routes [Global Trade Outlook and Statistics April 2024, p. 36]. Recent news shows return of container shipping to the Suez Canal is causing European port congestion again [Cyprus Shipping News]. This impacts Asia-UK shipments specifically, meaning your inventory sits longer in ports before reaching customers.\n\nYou must model these delays against your lead times to avoid production suspensions like those seen at European car factories [Global Trade Outlook and Statistics April 2024, p. 36].",
    "check": [
     {
-     "q": "What is demurrage in the context of shipping delays?",
-     "a": "A fee charged by ports when containers stay on docks longer than allowed, disrupting cash flow."
+     "q": "What is the definition of Port Congestion provided in the text?",
+     "a": "A situation where shipping ports are unable to process incoming vessels quickly enough, causing delays and increased demurrage fees for shippers."
     },
     {
-     "q": "How many days did rerouting around Africa add to travel time during the Red Sea crisis?",
-     "a": "Approximately 17 days on average compared to the direct Suez route."
+     "q": "How many days longer does travel take when rerouting around the Red Sea on average?",
+     "a": "Six to 25 days longer, with an average increase of 17 days compared to the direct Suez Canal route."
     },
     {
-     "q": "Why did car companies suspend production during shipping delays?",
-     "a": "Because extended travel times and port congestion made it impossible to receive parts in time."
+     "q": "Why did car companies suspend production in Europe during shipping delays?",
+     "a": "Because extended travel times and port congestion disrupted their supply chains, forcing them to stop manufacturing temporarily."
     },
     {
-     "q": "What recent event suggests port congestion is returning to European hubs?",
-     "a": "The return of container shipping to the Suez Canal causing congestion at European ports."
+     "q": "What recent event caused a return of congestion to the Suez Canal?",
+     "a": "The return of container shipping traffic to the Suez Canal is currently causing European port congestion."
     }
    ],
    "ask": [
-    "What other geopolitical events could force a reroute around Africa in 2026?",
-    "How would you calculate the total cost impact if a shipment is delayed by 15 days with high demurrage rates?",
-    "Which specific port data points should you monitor daily to predict Suez congestion?"
+    "What specific regions are most affected by the Asia-UK shipment delays mentioned in the Cyprus Shipping News article?",
+    "How might the 2026 UNCTAD warning about seaborne trade flatlining change your inventory strategy for 2027?",
+    "If Demurrage fees rise by 20% next month, what immediate action should you take regarding container booking?"
    ],
-   "writtenAt": "2026-12-05T21:24:17.112Z",
+   "writtenAt": "2026-12-14T02:32:02.465Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -388,17 +388,17 @@
     },
     {
      "kind": "story",
+     "title": "America's natural gas exports reshape global energy",
+     "date": "2026-12-12",
+     "source": "Axios",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGd3dnExd1RYSWdhWXhYejZ5N0hEak5QaTdQei1RSnhmTmh1ZXNHUFYxZzFPd29CV095MXNfRmVreGRzdUpHMlBGbndxM0U2dTFjbW9DSTdjRGt3ZGdaNUJXWjdIUzFyNElkVkl1REdKVGVfcDB6XzVNQUlCZ1JxRw?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Wheat Futures at New Contract Lows",
      "date": "2026-12-11",
      "source": "DTN Progressive Farmer",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUtSUFRRSTlGaEwtTHVoLVozY2U1OVZJRUlkelI2Tm80bEpuTFI3ZHc1aFAxMHFvQVNUa0Fld1N0aWhtOXhWUENEamJDVjB1R2NCblV4aVVpQ1pCZk9KbVRnb01lUTUyMDVnV3o0aWlpSXdZcE55ZUtrUVVub2ZPckQwMzVQZXV1ZGNhY0dPV2F5b096SkhJSHhrdENvTFFIQkR5cTB2UXA3MjR6a3RPVW1rWkhOci03RF9uOVNMMTNZUQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Solid Natural Gas Supply, Lack of Enduring Cold Push Cash Prices Lower",
-     "date": "2026-12-11",
-     "source": "Natural Gas Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWxvcjZ1anBicjMxOVo2b25OS01Xc05fTlZmV2lBbGgtd1dQc3FDd3dhel9wdlFuR1M2VmxrRmJnWk5LdUtIc2pIZkNVSV9wbFVkTXJyWkt1UGk1LUxQVnBYTE1KWjd2WFA0aEJ5R1hPZ2YwWldubk5GZUlqdUgyYm1icmRuNWNISV9xdFRnLUhyY3pzdVVPSTc1OEhxOXl0MWRrSXZR?oc=5"
     },
     {
      "kind": "story",
@@ -585,10 +585,24 @@
     },
     {
      "kind": "story",
-     "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
-     "date": "2026-12-11",
-     "source": "NZ Herald",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclc5RF94VFJoQ1ZvVUV4MnZfZzBraDRxVlhQYVNCd2xnQ1hzdkNyYWVneGhjWDNxMGYxa1JsSktkSmczTE9PNHFuLWdSVV9kdWpIZVo5Ymk0cjFaYnBVRlJXbDdwTUFlakl6eTF0U3BqV1M0ZTZuUkFtYkxBSDdYeGxSdHhMLWt0SkQ1ZXJVQTRZcUVXamVpTElhWjVWZVhaajZwT0NMUnJBTjRvb0N3ekJka0ttTy1rVlZoOVlfb3Y?oc=5"
+     "title": "USTR Raises Concerns Over Korean Auto and Chip Supply Chains",
+     "date": "2026-12-14",
+     "source": "Businesskorea",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yQ182NFRNZXpTeklnM3IxeDcwd1NHa0hRMVVlMWhrLXV2TExJMEFEcXpDYTRsNWttNU11SXhNUUpEVm5Cb0FDTzVONzRfQnBWV2I4ZGlSRnpqYnI0Zm4tcldJZTZrUDNXYVFxUnl4Z29tNjZx?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Iran’s Energy Crisis: School Closures And Disruptions To Power And Industry",
+     "date": "2026-12-13",
+     "source": "i24NEWS",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmlxSFphcjB5clhIMDNPbE10cUZXNDhCX2tSdG05VWF0Z1gzRERWaXY0RjZPMnhrNVRnT0dpQUxOWkJRWGIzTE5TQWQ3RFhNeU5GcEpwRlVpVXg5WjgtT3hBQ21zZEpiT1pocG00cjZUN1NaaUprSTJJQ2NJWHNuUUdGdEhYOGc5MmZzSXlSaVJ6ZWIxSWo1V3NoRzlvNy1TT3N1MDRhVkUtWE0tMXVZbEkxT1pUWkFDSEdYb3hyUGVpYWxncWVVay10TmMxWG5jU29qMVJEdUhxUQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
+     "date": "2026-12-13",
+     "source": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUE3SmU1NHBJakRZRU9tbDVUOFlmOHNMSS1aZFQ1N1dIUWFRWWI1RjdSay1UUl9jOGc1U3lxcnNkWGozcVFlUG02YXhURXhJTGNKTWtyZy1mTjI3UktTZXBOYjRTWTBxdklPdjhQMldObUdRZlRiaWp6R1Rid1FLN2RMOEYxWWNvMDJuUElJdVB4cFZvWDlBZWZQRkhVcWs5Yjk2SmlGcHVlTzlNSDNPMXJObEhqRzIyTWZzd1Bn?oc=5"
     },
     {
      "kind": "story",
@@ -596,20 +610,6 @@
      "date": "2026-12-11",
      "source": "yespress.io",
      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0wQXdycGlsSGlRX0ZUel9GQjBFQlVna09pUF9kTnRieUtpRXVQTHpvaEszYU9BbGlqbW9FOHFJRHplTUE?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Video: Why the Chip Supply Chain Is So Concentrated",
-     "date": "2026-12-11",
-     "source": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa3VIUWxncXlveUVqY1pMWHl5UUVEcUZ5TjdwMk9wbWxWX1JuSWZMdkx6MG4wOHJENHRCa2MwOXNXeWVaZWIyb3BPNUVZMnBkQXk3bUIyOFc2RTFsLUV6S1NPWXVzRDR0X18yZFdVX1h1VkN3a056QkU2VkJUYTF0aDJHek5fVzhLejFHTzY3TFVqZkw2T0NaRVpHSUxlYlBpRlo4Mm4zeGw1Zw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Chip Supply-Chain Cyber Risk Explained: TSMC’s 3 Incidents",
-     "date": "2026-11-12",
-     "source": "FourWeekMBA",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSWJ1RFFVMWxXNlhCSXdlUmpTSnpaSVpQQUVwLWxkYUZ1dTNOeWZ5aHV1dnMxZkpwUDdzTE9iRk0tdXVJYnRFX1pldXVGTTZWWnBIT1RoelVSUHZKMFQ0ckZzZThiZ0RkX29BVmdsQ2Z4QWgySFk5NHpjckNYcXZCbDEyNWhTTU9vV2Zj?oc=5"
     }
    ],
    "lesson": "You need to map regional conflicts directly to your retail cost increases. Geopolitical Risk is the potential for political events like wars or sanctions to disrupt international trade routes and raise import costs. This isn't just abstract danger; it hits your bottom line immediately.\n\nConsider the Red Sea disruptions mentioned in [Global Trade Outlook and Statistics April 2024, p. 39]. Weak consumer demand helped mitigate inflation there because safety stocks were high. But if a conflict escalates near UAE ports, as seen in recent reports on Indian-flagged tankers, shipping lanes close. This forces retailers to reroute goods around Africa or the Cape of Good Hope.\n\nThat detour adds weeks to delivery times and significantly increases fuel costs. Energy Shocks compound this problem. Even if global oil supply remains stable now, a conflict can spike prices overnight. Your inventory drain strategy relies on predictable lead times. When those break, you face stockouts while competitors absorb the shock or pass costs to customers.\n\nSupply Chain Resilience is your ability to anticipate and recover from these disruptions. It means having alternative suppliers and flexible logistics plans. You cannot wait for a tariff signal or a news report; you must model the ripple effects of a conflict zone closing today on your shelves tomorrow.",
@@ -801,6 +801,13 @@
     },
     {
      "kind": "story",
+     "title": "Reshoring and supply chain resilience in the British automotive sector",
+     "date": "2026-12-13",
+     "source": "Business Matters",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXpmTjFoYUpTTmYyTnR4eTVzWTBXczNCOWRwVGppY2FxTE1VTEZIT0ZkZldHRG4zUm9lVms2WmVoZU1xcjJva2hTMjJJZnpKRDVoMUQ5MWtwTGFrWFVNalhVcGl2VXBMamFEdHJ5cndrN1FLcEhZS2ppLVp4SUVCdV9BaXZ6b2RJUDNVWHFGdWtZWEF3RkVRb0JR?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "“Lack of domestic production,” five million euros for electricity imports in two days",
      "date": "2026-12-11",
      "source": "dukagjini.com",
@@ -812,13 +819,6 @@
      "date": "2026-12-11",
      "source": "Nacionale",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1kwV1R3dzdBenJ4OWdablVTNlRLY2hiZUpPUF9HMnFacjVMeGpELXc1c0JWVS1UT3psRGhnblpQa1RwRG9yX2tDVnlZc0hTTDdST3hSNWpHdUxaeFlMZ3FkbzNxdVM4cGZtWTJGaWJZSlBqdHhONkxWM2lTVGlhQnNrNjVhTHpMbUswMEVCaWVrdw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Factory reshoring push draws $64M to metals supplier Nox",
-     "date": "2026-12-10",
-     "source": "FreightWaves",
-     "url": "https://www.freightwaves.com/news/nox-metals-64m-series-a-khosla-reindustrialization"
     },
     {
      "kind": "story",

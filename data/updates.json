@@ -1,5 +1,29 @@
 [
   {
+    "id": "u-20261214-ustr-raises-concerns-over-korean-auto-and-chip-sup",
+    "d": "2026-12-14",
+    "title": "USTR Raises Concerns Over Korean Auto and Chip Supply Chains",
+    "body": "USTR Raises Concerns Over Korean Auto and Chip Supply Chains",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "USTR"
+    ],
+    "src": {
+      "t": "Businesskorea",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yQ182NFRNZXpTeklnM3IxeDcwd1NHa0hRMVVlMWhrLXV2TExJMEFEcXpDYTRsNWttNU11SXhNUUpEVm5Cb0FDTzVONzRfQnBWV2I4ZGlSRnpqYnI0Zm4tcldJZTZrUDNXYVFxUnl4Z29tNjZx?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": [
+      "USTR"
+    ]
+  },
+  {
     "id": "u-20261213-canada-clinches-india-trade-deal-with-farm-tariff-",
     "d": "2026-12-13",
     "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
@@ -16,6 +40,291 @@
       "q": "news"
     },
     "addedAt": "2026-12-13T02:31:56.905Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-uk-says-around-1-million-litres-of-scotch-whisky-r",
+    "d": "2026-12-13",
+    "title": "UK says around 1 million litres of Scotch whisky released after India tariff dispute",
+    "body": "UK says around 1 million litres of Scotch whisky released after India tariff dispute",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Reuters",
+      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-tariff-enforcement-and-d-o-risk-exposure",
+    "d": "2026-12-13",
+    "title": "Tariff Enforcement and D&O Risk Exposure",
+    "body": "Tariff Enforcement and D&O Risk Exposure",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "D&O"
+    ],
+    "src": {
+      "t": "The D&O Diary",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2piMTA1STdmMlBib180aElZaUl5V0NXVHdXbTlNSnRYdEE5WjB3MDFmZHlsWVZEU3JPbzJyOG05c0JWUDBZNzRZSE9keUF1THBhTERQTXdRQVBlRllBWDlDQVduT1A4Rjh4U0VFRnVuQTVrMDNSemRiU201YW5CYTItMlFFb1NCQXo0UzVVeXRzRlh3b3hV?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": [
+      "D&O"
+    ]
+  },
+  {
+    "id": "u-20261213-new-york-jewelers-accused-of-evading-duty-on-120m-",
+    "d": "2026-12-13",
+    "title": "New York Jewelers Accused of Evading Duty on $120M of Imports",
+    "body": "New York Jewelers Accused of Evading Duty on $120M of Imports",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "New York Port Authority"
+    ],
+    "src": {
+      "t": "Rapaport",
+      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR1N2UkJrRVNwaVZUcHJ6dlg3bndNRDB4TFJhNU82U0VkYk5fWHYzaGpJZk9YOVRhRU4wMk0tTFBzc0p1OFRWX3VqS1NfUWh5d2luQU1ZaDRNUmJ2Yjh2M0p1LVFIVXY1YmgxQVNfY0Y3OWV2bXFzeGExS09zS2s0eXlPZ05idHNnTlhVMjc5M2E?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": [
+      "New York"
+    ]
+  },
+  {
+    "id": "u-20261213-the-trade-war-with-the-u-s-could-end-but-american-",
+    "d": "2026-12-13",
+    "title": "The trade war with the U.S. could end but American protectionism is not.",
+    "body": "The trade war with the U.S. could end but American protectionism is not.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "inFocus with David Coletto",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WUVhIbWg0cjdaaWZTc3F3a2lkOGRHdG9LZEpMdG9XT3R3d21JakhjWmpSTFg5X2xFYXNteVI2Wlp4OW1rNTlqa2RMQWFDSlVJWkR4a05sNF9XaDRxMkpVQllhcnJES3h2VlpQd0NKb0VxeWFLenNnWlI5RQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-best-buy-tjx-walmart-tariff-refunds-where-the-mone",
+    "d": "2026-12-13",
+    "title": "Best Buy, TJX, Walmart Tariff Refunds: Where the Money Went",
+    "body": "Best Buy, TJX, Walmart Tariff Refunds: Where the Money Went",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Walmart",
+      "TJX"
+    ],
+    "src": {
+      "t": "Uprise RI",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFFwczV6cnVfZEwwakQ3X2o1b05oUzFzZHJVd0NkSnR5Q3hBaTRENFBObFhUWU01MmhvUzVuMnp4NmV5Uk9CQWQ4YkFpRlZqRWd2ZDhnLTNweWVxdF8welpfOGNQSTFPeThYZU9oYmt0SVZaMUItQmtiVUlBbDg3bDRzSkY4MU50Z2NmLXNIeVpGQlNnUjRV?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": [
+      "Walmart"
+    ]
+  },
+  {
+    "id": "u-20261213-canada-seals-india-trade-deal-after-china-outreach",
+    "d": "2026-12-13",
+    "title": "Canada seals India trade deal after China outreach, as Trump tariff threat looms",
+    "body": "Canada seals India trade deal after China outreach, as Trump tariff threat looms",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "China"
+    ],
+    "src": {
+      "t": "South China Morning Post",
+      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjRkZUFoMGpma3F0TGdENFAzOXQzcHZ6WEkyVWpZZmprVGpnTl9PRWZRNDAxNmNvMEN5UFRoMEdFODlpV0k4UjdpbnBUOGFWSDNndUY5THF3d00tWXdDbHJIWFlyYVJZQ2lkbk5MOXE2bXFPRTBGenFEZGFkanhhaDJnMERLc2VOMHJHRFE5UXRRQW92dks4MUVURkp4TzdSTVNTaVBCWjlxZThDcU5zSDh5bVd4elUwZERFUm9TQ0VLUdIBwgFBVV95cUxONTVYSWlxRTQzQWNSZzZ4VTZJVS1tMEozYkRWNnBEQ1JPTnVLVHF2UmNiTmRyQk04eml5UWZyVGVsZWhSa1ZFOVl0V2dCbHVlN213SVBpaVU0QlFMSHpBWUg0NTBxQzRZRF9ISlpWcVZrSndaT1I1WG8zcFl5Q2hrX1JTTnBBVHNVelctaVA2eTFZc3R5ZnczVmFMLTRmLUN3Z3habTdTMk5lOXpiQzVqTUNTSjk0TXdPLS1OU1RjNkJZUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-us-tariff-rate-on-taiwan-to-fall-below-13-percent",
+    "d": "2026-12-13",
+    "title": "US tariff rate on Taiwan to fall below 13 percent",
+    "body": "US tariff rate on Taiwan to fall below 13 percent",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Taipei Times",
+      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PcFFRMXRmZUdWMXpyQkp1MkQ5VjlrSGRWX1pFWFlnbUNoSkZjZzNkN0JBTkJGRzJkNW52cklsdjBIbmNGTi0wNVdlVGVuaHQwbXRMRE03dFU1WW1hMGE2QnVzWTV2LWtlYjJnMjd5LS1acGpRS1lsOGV3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-mother-of-two-fatally-shot-by-off-duty-customs-off",
+    "d": "2026-12-13",
+    "title": "Mother of two fatally shot by off-duty customs officer in San Francisco road rage incident",
+    "body": "Mother of two fatally shot by off-duty customs officer in San Francisco road rage incident",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Yahoo",
+      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR1hpTnJRS2dyTEpyQ0dZSnEyNE5rcGpTTTQ0TzdTTEZ3REpWdFdwZk5wRU1HWGVKa2NqUVJqMl9zVWV5ZWk2QV9mc2hSakNYR1dhNnlVeFh1QnV2UkdoMndfY0plRmRmVUNFU0Zva2o5VXJaU05GZ0JSTWUwUFhDNW5qa1ZwT0JHdnBDaXZuY0dzd3FTQ0Z1UC1yeXhMQW9qTzhOQjlzb01RTUgtUUM2VlVNMzZ1VnhZNzlMWTc1bWE0SENaUlo3QUc4cDVhakxWRkYzSFE2TTB2RFE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-kpt-opens-new-berths-offers-60-tariff-concession-t",
+    "d": "2026-12-13",
+    "title": "KPT opens new berths, offers 60% tariff concession to rice exporters",
+    "body": "KPT opens new berths, offers 60% tariff concession to rice exporters",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "KPT"
+    ],
+    "src": {
+      "t": "Profit by Pakistan Today",
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMElNMm9UNUx4RGxEY1FDLVFOUDExLU9FOTM0aU1zZ1dEZ2dkeFZrcldjRjVTODFXX3pycHY3dlY2OFZnSUpPdGdZS0ZOaVl5RlJXNFBSOTg1cW1pc3lOdm4wdGFNZHMzS29Nc1ZqMnVYX0tJMVVxNHVlSWkwYUhVMnZQcEF5TVlBa0JOMTlwak5lZ0pCNDJScU9OemU0VUVVMHBCQ2gyVUtQMzlRb2NHeFV3WXZuVVBkYU81bw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": [
+      "KPT"
+    ]
+  },
+  {
+    "id": "u-20261213-iran-s-energy-crisis-school-closures-and-disruptio",
+    "d": "2026-12-13",
+    "title": "Iran’s Energy Crisis: School Closures And Disruptions To Power And Industry",
+    "body": "Iran’s Energy Crisis: School Closures And Disruptions To Power And Industry",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "Power"
+    ],
+    "src": {
+      "t": "i24NEWS",
+      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmlxSFphcjB5clhIMDNPbE10cUZXNDhCX2tSdG05VWF0Z1gzRERWaXY0RjZPMnhrNVRnT0dpQUxOWkJRWGIzTE5TQWQ3RFhNeU5GcEpwRlVpVXg5WjgtT3hBQ21zZEpiT1pocG00cjZUN1NaaUprSTJJQ2NJWHNuUUdGdEhYOGc5MmZzSXlSaVJ6ZWIxSWo1V3NoRzlvNy1TT3N1MDRhVkUtWE0tMXVZbEkxT1pUWkFDSEdYb3hyUGVpYWxncWVVay10TmMxWG5jU29qMVJEdUhxUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": [
+      "Power And Industry"
+    ]
+  },
+  {
+    "id": "u-20261213-iran-war-deepens-energy-crisis-as-u-s-claims-china",
+    "d": "2026-12-13",
+    "title": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
+    "body": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "China"
+    ],
+    "src": {
+      "t": "Investing.com",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUE3SmU1NHBJakRZRU9tbDVUOFlmOHNMSS1aZFQ1N1dIUWFRWWI1RjdSay1UUl9jOGc1U3lxcnNkWGozcVFlUG02YXhURXhJTGNKTWtyZy1mTjI3UktTZXBOYjRTWTBxdklPdjhQMldObUdRZlRiaWp6R1Rid1FLN2RMOEYxWWNvMDJuUElJdVB4cFZvWDlBZWZQRkhVcWs5Yjk2SmlGcHVlTzlNSDNPMXJObEhqRzIyTWZzd1Bn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-mcatg20-the-firstpost-g20-dialogues-2026-are-under",
+    "d": "2026-12-13",
+    "title": "#MCatG20 🎥 | The Firstpost G20 Dialogues 2026 are underway in Miami! With the India-US trade deal negotiations in focus and India and Canada having concluded CEPA negotiations, what are the big conversations to watch at this year’s summit? Firstpost C",
+    "body": "#MCatG20 🎥 | The Firstpost G20 Dialogues 2026 are underway in Miami! With the India-US trade deal negotiations in focus and India and Canada having concluded CEPA negotiations, what are the big conversations to watch at this year’s summit? Firstpost C",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "LinkedIn",
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORXktbThZT0lySThrdGhVTmxiclk5T3prNkxCTEY2QV9VSVplekU0dFhURzFtSmZ6N3FfdG5rQkJjZHUzaW5qamFILV9nczEtb3llU0l0VmtDNFF5bm9HQVlVTlVYaXZ2b1Z1c1dNcmhIYU5kUHF0NzV6cEpROFFmUXVBUFJSSWx4bDZyVFhER0dVRHphd29tdnVUR3Y3NS05WlhZNHd0a2sxdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-reshoring-and-supply-chain-resilience-in-the-briti",
+    "d": "2026-12-13",
+    "title": "Reshoring and supply chain resilience in the British automotive sector",
+    "body": "Reshoring and supply chain resilience in the British automotive sector",
+    "why": "Shifts in regional sourcing strategies reveal where supply is becoming more volatile.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Business Matters",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXpmTjFoYUpTTmYyTnR4eTVzWTBXczNCOWRwVGppY2FxTE1VTEZIT0ZkZldHRG4zUm9lVms2WmVoZU1xcjJva2hTMjJJZnpKRDVoMUQ5MWtwTGFrWFVNalhVcGl2VXBMamFEdHJ5cndrN1FLcEhZS2ppLVp4SUVCdV9BaXZ6b2RJUDNVWHFGdWtZWEF3RkVRb0JR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
     "auto": true,
     "orgs": []
   },
@@ -255,6 +564,77 @@
     "orgs": [
       "Broadcom"
     ]
+  },
+  {
+    "id": "u-20261212-walmart-faces-fresh-lawsuit-over-2-9-billion-in-tr",
+    "d": "2026-12-12",
+    "title": "Walmart Faces Fresh Lawsuit Over $2.9 Billion in Trump Tariff Refunds",
+    "body": "Walmart Faces Fresh Lawsuit Over $2.9 Billion in Trump Tariff Refunds",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Walmart"
+    ],
+    "src": {
+      "t": "Newsweek",
+      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmxSclk2YVNndklZemNjWEdYazJtbHBpOXpoektzR3hoUG9lY2ZjWm1ZTnh3Mkhmc1lmZ2dGVDd6M0hIN2RqSF81OWRVUDZRdndGOTFrQ2s0TlItcDUtSVo0ekxxWDBYVmtjYWt4WmFpamxycDRXWGxrbXBKalMwRGtkOXVXcVJTRURUOFcyd1dNcW0yZHJabW5oZUswZGo0STM4Wg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": [
+      "Walmart Faces Fresh"
+    ]
+  },
+  {
+    "id": "u-20261212-iran-s-energy-crisis-forces-closures-as-government",
+    "d": "2026-12-12",
+    "title": "Iran’s Energy Crisis Forces Closures as Government Cites Influenza to Explain Disruptions",
+    "body": "Iran’s Energy Crisis Forces Closures as Government Cites Influenza to Explain Disruptions",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "Energy Crisis"
+    ],
+    "src": {
+      "t": "Iran News Update",
+      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT25hX3NkZ0hSaElGNS1Ma2lwRmRoUjVzMnVHaUlXWHk3LVlsNjVsZHNEZG1oaW1NdFNBand2UFBHZk13MWo1dDhyaXg1aWlKWjNnVk5mNTg0aXQ2X2dTb0ZmZERNd012VXRBRFhWV01QUmFHd2cxdHNvdmdRU05tLUhxTmpydHc2QW12aW9kbGxkdTh5a3lnMFprNFhQN0dWMjhfRzVnR1F4Z1ZoZDlLZnZ2clk3WjZ4YWFQQ3FtNnJxcGRleFJWRmNsb2wxUdIBzgFBVV95cUxQT25hX3NkZ0hSaElGNS1Ma2lwRmRoUjVzMnVHaUlXWHk3LVlsNjVsZHNEZG1oaW1NdFNBand2UFBHZk13MWo1dDhyaXg1aWlKWjNnVk5mNTg0aXQ2X2dTb0ZmZERNd012VXRBRFhWV01QUmFHd2cxdHNvdmdRU05tLUhxTmpydHc2QW12aW9kbGxkdTh5a3lnMFprNFhQN0dWMjhfRzVnR1F4Z1ZoZDlLZnZ2clk3WjZ4YWFQQ3FtNnJxcGRleFJWRmNsb2wxUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": [
+      "Energy Crisis",
+      "Government"
+    ]
+  },
+  {
+    "id": "u-20261212-america-s-natural-gas-exports-reshape-global-energ",
+    "d": "2026-12-12",
+    "title": "America's natural gas exports reshape global energy",
+    "body": "America's natural gas exports reshape global energy",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Natural Gas"
+    ],
+    "src": {
+      "t": "Axios",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGd3dnExd1RYSWdhWXhYejZ5N0hEak5QaTdQei1RSnhmTmh1ZXNHUFYxZzFPd29CV095MXNfRmVreGRzdUpHMlBGbndxM0U2dTFjbW9DSTdjRGt3ZGdaNUJXWjdIUzFyNElkVkl1REdKVGVfcDB6XzVNQUlCZ1JxRw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261211-market-rider-who-really-pays-for-the-philippines-p",
@@ -1392,6 +1772,72 @@
       "q": "primary"
     },
     "addedAt": "2026-12-13T02:31:56.905Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-how-trump-and-xi-went-from-tariff-war-to-trade-tru",
+    "d": "2026-12-11",
+    "title": "How Trump and Xi went from tariff war to trade truce",
+    "body": "How Trump and Xi went from tariff war to trade truce",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Reuters",
+      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaE9HZlBMSlNFQ0ZRMWlrbURmdHd6NjZFbG1lTHFvQ0I5cHhfVVZxUTQ1T0JSOE9zNElOYVZULTVMVy1lcW1zTVdodTkySnp1UlhCMThvX3BZemFTQ1VTaUR6LVlmcG83TVY3bUlMblIzV1pONTRIandTTHA0eEx0aDdwbzVkSHlad1VpOVM2a2lWVVVNY21GcU9rdHQtVjJkRkphajBn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-nvidia-changes-chip-supply-model-after-smuggling-a",
+    "d": "2026-12-11",
+    "title": "Nvidia changes chip supply model after smuggling allegations",
+    "body": "Nvidia changes chip supply model after smuggling allegations",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "Nvidia"
+    ],
+    "src": {
+      "t": "Around Prague",
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3JqYlN3TnYxRUdSN0k2YzJvam5LN2RzMDlSVktlaUVlT3htWjh5NUNnQ1U1bzVnVm43cTRBZ0dSM3Bza2NadGgxajB2am4weTlaUF9adUdHbnRTd3dRRUVNLVlGOWMxd2JyMlZRdm9sSE5FWUU2YXY2YTBHLXZUeXRIU2p6djJqZzl6THdkRG02TlRpd1VkdkhJQlN1SWp1dGZ6dnlJMUJSa2NEQ1N3OFZvbm4?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
+    "auto": true,
+    "orgs": [
+      "Nvidia"
+    ]
+  },
+  {
+    "id": "u-20261211-discriminatory-ocean-freight-rates-and-the-balance",
+    "d": "2026-12-11",
+    "title": "Discriminatory Ocean Freight Rates and the Balance of Payments Part 5 (88th Congress)",
+    "body": "Discriminatory Ocean Freight Rates and the Balance of Payments Part 5 (88th Congress)",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "Congress"
+    ],
+    "src": {
+      "t": "U.S. Congress Joint Economic Committee | (.gov)",
+      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeS1vX0FVY0JZYzkyd1ZuUEdjM05RLUtlanJERC1IYnlEVVdMdmVFRFh3UTFxVkt1djZMTlVmNUgxOUJJQXduNUFBRlAxOWkzdzJuVkg5b3B5UXc1UjlJalo3QWlCcHI4THJNTjk0TEZNX0ZkY09wQmV5cjFuUGNuQnpvLUhmM2IyYnlIZ1hQRWVmUWhWTmVOY20tc3ROM2dsRzVTejBNQ1dhUVpabGRNYVNhMmZ5REV6SnJwdHZUSjFUeHdMckdONUtmYTU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:19:41.107Z",
     "auto": true,
     "orgs": []
   },

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-14",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "20 new stories since the last brief. The busiest areas: trade policy & tariffs and geopolitical supply risks.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Best Buy, TJX, Walmart Tariff Refunds: Where the Money Went",
+      "what": "Best Buy, TJX, Walmart Tariff Refunds: Where the Money Went",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261213-best-buy-tjx-walmart-tariff-refunds-where-the-mone"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "America's natural gas exports reshape global energy",
+      "what": "America's natural gas exports reshape global energy",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261212-america-s-natural-gas-exports-reshape-global-energ"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "USTR Raises Concerns Over Korean Auto and Chip Supply Chains",
+      "what": "USTR Raises Concerns Over Korean Auto and Chip Supply Chains",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261214-ustr-raises-concerns-over-korean-auto-and-chip-sup"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "Discriminatory Ocean Freight Rates and the Balance of Payments Part 5 (88th Congress)",
+      "what": "Discriminatory Ocean Freight Rates and the Balance of Payments Part 5 (88th Congress)",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261211-discriminatory-ocean-freight-rates-and-the-balance"
+    },
+    {
+      "tag": "Regional Supply Chains",
+      "h": "Reshoring and supply chain resilience in the British automotive sector",
+      "what": "Reshoring and supply chain resilience in the British automotive sector",
+      "you": "Shifts in regional sourcing strategies reveal where supply is becoming more volatile.",
+      "ref": "u-20261213-reshoring-and-supply-chain-resilience-in-the-briti"
+    }
+  ],
+  "watch": {
+    "h": "Geopolitical Risk Conference",
+    "why": "December 14. Industry leaders will convene to discuss ongoing geopolitical tensions and their impact on global trade flows."
+  },
+  "idea": {
+    "h": "Retail Inventory & Stockouts",
+    "why": "Accelerate local production or regional sourcing strategies for apparel and steel components to bypass potential 35% tariff tests and supply shocks. Vietnam is testing its own tariff barriers, and retailers are already facing Christmas stock delays due to Durban port congestion, indicating a systemic risk of localized bottlenecks."
+  },
+  "auto": true
+}

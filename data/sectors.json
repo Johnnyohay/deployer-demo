@@ -2,10 +2,10 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "Costco has recouped $489M in tariff refunds while Walmart received $3B, though Costco is directing most funds to Kirkland price cuts rather than profits. BMW faces a nearly $24M penalty for allegedly evading Section 301 duties on roof rails by misidentifying country of origin. Congress holds the authority to repeal tariffs or restrict trade wars, with Democrats actively exploring legislative paths while courts test presidential limits on tariff power. The US trade deficit reached post-tariff highs driven by AI infrastructure buildout, and new probes are opening into imported batteries and storage systems.",
-    "money": "Costco is winning by passing $489M in refunds directly to members via price reductions, whereas Walmart is retaining its $3B windfall without similar consumer-facing cuts. BMW lost control of its supply chain strategy after paying a $24M fine for tariff evasion on automotive parts.",
-    "watch": "Monitor whether Congress passes legislation to repeal Trump's tariffs before major retailers deplete their refund pools. Watch if the EU activates its 'kill switch' mechanism as China export volumes rise, and observe how new drone tariff rules might impact defense contractors like AeroVironment.",
-    "briefedAt": "2026-12-13T02:35:09.304Z"
+    "state": "Congress is actively exploring legislative paths to repeal Trump's tariffs while courts test the president's authority to impose them. The US trade deficit hit a post-tariff high driven by AI infrastructure buildout, and new probes are opening into imported batteries and storage systems. Meanwhile, Canada secured an India trade deal with farm tariff concessions after China outreach, though a US-Mexico deal remains unlikely at the G20 summit.",
+    "money": "Walmart faces a fresh lawsuit over $2.9 billion in tariff refunds, yet Costco is directing the majority of its $489 million refund pool directly to members via price cuts rather than profits. Best Buy and TJX have also received tariff refunds, though specific allocation details for these companies are currently undisclosed.",
+    "watch": "Monitor whether Congress passes legislation to repeal tariffs before major retailers deplete their refund pools. Watch if the EU activates its 'kill switch' mechanism as China export volumes rise and observe how new drone tariff rules might impact defense contractors like AeroVironment.",
+    "briefedAt": "2026-12-14T02:24:23.921Z"
   },
   {
     "id": "logisticsfreightrates",
@@ -17,7 +17,7 @@
   },
   {
     "id": "retailinventorystockouts",
-    "heat": 5,
+    "heat": 4,
     "state": "Lands' End faces rising fulfillment costs and shipment backlogs during its warehouse management system rollout, while nearly 30% of containers at the Port of Los Angeles have sat nine days or longer due to rail backlog issues. Medicine shortages are worsening because of Durban port congestion, prompting dairy suppliers to adopt touchless merchandising tech like ReposiTrak to manage weekday stock visibility.",
     "money": "WELCORP remains the clear winner with record H1 EBITDA driven by strong backlog orders that are currently tempering regional supply-chain risks. Australian winemakers successfully captured Canadian shelf space after U.S. wine exports plunged 78%, while new distributors are actively competing for limited retail outlets in West Africa.",
     "watch": "Industry leaders must monitor how the deepening energy crisis impacts future resolution of global supply gaps and if persistent port backlogs force further SKU reductions in travel retail.",
@@ -26,10 +26,10 @@
   {
     "id": "geopoliticalsupplyrisks",
     "heat": 3,
-    "state": "Global maritime trade is projected to flatline in 2026 due to geopolitical chokepoints and port congestion, while Russia threatens a global response to Ukrainian attacks on its vessels outside the conflict zone. Nvidia has unveiled an overhaul to stop China diversion and tightened AI chip controls by sharing data with US authorities, though lawmakers have criticized existing protections as 'leaky'. Simultaneously, Apple locked in TSMC Arizona as its first and largest customer, while Vietnam is emerging as the new center of gravity for chip supply chains.",
+    "state": "Global maritime trade is projected to flatline in 2026 due to geopolitical chokepoints, while Iran's energy crisis forces school closures and industrial disruptions as the U.S. claims China has cut off oil exports. Nvidia has unveiled an AI chip supply overhaul to stop China diversion by sharing data with U.S. authorities, though lawmakers criticize existing protections as 'leaky'. Simultaneously, Apple locked in TSMC Arizona as its first and largest customer, while Vietnam emerges as the new center of gravity for chip supply chains.",
     "money": "Nvidia secured capacity to limit hyperscaler custom chip supply, driving SanDisk stock up over 12% on AI storage demand. In contrast, Micron shares corrected sharply amid sector concerns, and Dell fell nearly 7% in early trading following Nvidia's supply model changes.",
-    "watch": "The outcome of the US Senate probe into Nvidia-linked networks linked to Alice Huang will determine if major alliances fracture. Key developments include whether Vietnam solidifies its role as the new center of gravity for chip supply chains and how Russia's global response impacts energy and trade routes.",
-    "briefedAt": "2026-12-13T02:39:02.774Z"
+    "watch": "The outcome of the U.S. Senate probe into Nvidia-linked networks linked to Alice Huang will determine if major alliances fracture. Key developments include whether Vietnam solidifies its role as the new center of gravity for chip supply chains and how Russia's global response impacts energy and trade routes.",
+    "briefedAt": "2026-12-14T02:22:40.895Z"
   },
   {
     "id": "commoditymarkets",
@@ -57,7 +57,7 @@
   },
   {
     "id": "freightlinesshipping",
-    "heat": 4,
+    "heat": 3,
     "state": "China-to-US ocean freight rates remain flat ahead of the Lunar New Year, though Xeneta forecasts a 30% drop in global spot rates for 2027 while East Coast rates stay above $10,000 per container. Service reliability is now the primary risk driver for shippers, who are prioritizing it over cost savings despite the anticipated decline. Meanwhile, U.S. sanctions have been applied to a Greek shipping company and four nationals regarding Iranian oil shipments.",
     "money": "Great China Metal Industries is winning with first-three-quarter profits surging 49% and EPS at NT$1.43, whereas competitors like Ta Chen Stainless Pipe face margin erosion from freight costs.",
     "watch": "China-to-US rates could rise toward the end of December as pre-Lunar New Year demand approaches, potentially reversing the current downward trajectory. The Supreme Court's previous strike-down of emergency rates may be reversed if new tariffs are successfully proposed.",
@@ -66,10 +66,10 @@
   {
     "id": "regionalsupplychains",
     "heat": 3,
-    "state": "Domestic production is expanding in Ukraine, Kyrgyzstan, Nepal, and Tajikistan as governments prioritize export growth, while the Philippines increases corn and dairy imports despite domestic output gains; however, US polysilicon faces trade hurdles, SK Hynix scrapped its $45 billion NY chip plan due to export curbs, and the UK relies more on energy imports as local production falls. Nox Metals raised $64 million to expand US metal supply chains, contrasting with Bachem's pharma reshoring efforts that face tariff policy questions.",
-    "money": "Nox Metals leads capital inflows at $64 million for US metals reshoring, while SK Hynix loses its $45 billion NY bid and ES Foundry achieves a domestic polysilicon milestone despite tariffs; Kraft Heinz maintains sourcing dominance in Egypt but faces sugar tariff threats in Latin America.",
+    "state": "Domestic production is expanding in Ukraine, Kyrgyzstan, Nepal, Tajikistan, and the Philippines, yet energy shortages persist in Albania, Armenia, and the UK where local output has fallen. US polysilicon faces trade protection hurdles, SK Hynix abandoned its $45 billion NY chip plan due to export curbs, while Nox Metals secured $64 million for US metal reshoring; Bachem's pharma efforts face tariff questions, and ES Foundry achieved a domestic polysilicon milestone despite tariffs.",
+    "money": "Nox Metals leads capital inflows at $64 million for US metals reshoring, contrasting with SK Hynix losing its $45 billion NY bid and ES Foundry hitting a domestic polysilicon milestone despite tariffs.",
     "watch": "US election outcomes on strategic tariffs will dictate nearshoring factory growth rates, and ASEAN steel chain localization success by Q2 2027 will determine regional resilience costs.",
-    "briefedAt": "2026-12-11T04:07:19.137Z"
+    "briefedAt": "2026-12-14T02:29:35.442Z"
   },
   {
     "id": "retailstrategypricing",

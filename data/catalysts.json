@@ -1382,6 +1382,72 @@
     "ref": "u-20261211-tariff-power-sits-with-congress-as-courts-test-pre"
   },
   {
+    "id": "c-20261215-g20-dialogues-2026-summit-concludes-in-miami",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "G20 Dialogues 2026 Summit Concludes in Miami",
+    "why": "The summit focuses on the India-US trade deal negotiations and the Canada-India CEPA, likely resulting in finalized trade agreements affecting global supply chains.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261213-mcatg20-the-firstpost-g20-dialogues-2026-are-under"
+  },
+  {
+    "id": "c-20261215-trump-signs-trade-deal-with-vietnam-during-g20-sum",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Trump Signs Trade Deal with Vietnam During G20 Summit",
+    "why": "The signing of a new trade deal with Vietnam during the G20 summit will likely alter regional trade flows and impact logistics routes for Southeast Asian exports.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261212-trump-to-sign-trade-deal-with-vietnam-during-g20-s"
+  },
+  {
+    "id": "c-20261215-canada-seals-india-trade-deal-after-china-outreach",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Canada Seals India Trade Deal After China Outreach",
+    "why": "The finalized deal between Canada and India, occurring after outreach to China, represents a strategic shift in trade policy that could influence global commodity markets and supply chain resilience.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261213-canada-seals-india-trade-deal-after-china-outreach"
+  },
+  {
+    "id": "c-20261215-kpt-opens-new-berths-offering-60-tariff-concession",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "KPT Opens New Berths Offering 60% Tariff Concession to Rice Exporters",
+    "why": "Significant tariff concessions on rice exports by KPT will likely boost agricultural trade volumes and affect regional logistics costs for food commodities.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261213-kpt-opens-new-berths-offers-60-tariff-concession-t"
+  },
+  {
+    "id": "c-20261215-nvidia-changes-chip-supply-model-after-smuggling-a",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "Nvidia Changes Chip Supply Model After Smuggling Allegations",
+    "why": "A shift in Nvidia's supply model following allegations of smuggling suggests potential disruptions in the semiconductor supply chain and increased scrutiny on chip logistics.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261211-nvidia-changes-chip-supply-model-after-smuggling-a"
+  },
+  {
+    "id": "c-20261215-us-mexico-trade-deal-unlikely-at-g20-due-to-tariff",
+    "d": "2026-12-15",
+    "approx": true,
+    "title": "US-Mexico Trade Deal Unlikely at G20 Due to Tariff Pressure",
+    "why": "The lack of a US-Mexico trade deal at the G20, driven by tariff pressure, may lead to alternative supply chain routing and increased friction in North American logistics.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261212-us-mexico-trade-deal-at-g20-unlikely-as-washington"
+  },
+  {
     "id": "c-20261220-brazil-aircraft-tariff-decision",
     "d": "2026-12-20",
     "approx": true,
