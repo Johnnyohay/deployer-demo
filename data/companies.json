@@ -27,7 +27,7 @@
     "aliases": [
       "WMT"
     ],
-    "latest": "2026-12-13: Best Buy, TJX, Walmart Tariff Refunds: Where the Money Went"
+    "latest": "2026-12-14: Walmart sued for allegedly keeping $3B in tariff refunds from customers"
   },
   {
     "id": "maersk",
@@ -244,7 +244,7 @@
     ],
     "about": "Indian shipping firm focusing on gas carriers, with recent dividend declarations and profit jumps.",
     "aliases": [],
-    "latest": "2026-12-11: Great Eastern Shipping Company Closes ₹735.61 Crore Buyback",
+    "latest": "2026-12-14: The Great Eastern Shipping Company announces buyback closure through public advertisement",
     "addedAt": "2026-11-07T16:59:35.572Z"
   },
   {
@@ -284,7 +284,7 @@
     "sectors": [],
     "about": "Leading semiconductor manufacturer whose leadership uncertainty and supply chain issues with Korean partners are impacting global chip availability.",
     "aliases": [],
-    "latest": "2026-12-11: Nvidia unveils AI chip supply overhaul to stop China diversion",
+    "latest": "2026-12-14: Musk’s Terafab aims to expand chip supply, not necessarily to rival Nvidia",
     "addedAt": "2026-11-12T18:51:59.428Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-12-12: America's natural gas exports reshape global energy",
+    "latest": "2026-12-14: Global Natural Gas Prices Extend Slide as LNG Supplies Swell, Winter Demand Falters",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -419,7 +419,7 @@
     ],
     "about": "The US Supreme Court recently ruled on importer rights regarding demurrage charges and tariff refunds, impacting customs detention policies and potential financial liabilities for importers.",
     "aliases": [],
-    "latest": "2026-12-02: New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
+    "latest": "2026-12-14: US Supreme Court turns down Apple Watch import ban case",
     "addedAt": "2026-11-18T19:29:38.195Z"
   },
   {
@@ -738,7 +738,7 @@
     "sectors": [],
     "about": "A major semiconductor equipment manufacturer facing production bottlenecks, whose output constraints are driving up pricing power in the AI trade sector.",
     "aliases": [],
-    "latest": "2026-12-13: Iran’s Energy Crisis: School Closures And Disruptions To Power And Industry",
+    "latest": "2026-12-14: Houthi Threats to Saudi Exports Give Non-Gulf Oil Producers Pricing Power",
     "addedAt": "2026-12-11T04:37:36.142Z"
   },
   {
@@ -754,5 +754,47 @@
     "aliases": [],
     "latest": "2026-12-12: ‘Did anybody get the check?’: Costco gets tariff refunds back as Gee, Ursula ask where theirs are",
     "addedAt": "2026-12-12T04:06:00.874Z"
+  },
+  {
+    "id": "permian-supply-surge",
+    "name": "Permian Supply Surge",
+    "kind": "shipment",
+    "type": "Shipment",
+    "sectors": [
+      "commoditymarkets",
+      "logisticsfreightrates"
+    ],
+    "about": "A significant increase in natural gas shipments from the Permian Basin causing congestion at the Houston Ship Channel and driving up regional prices.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-15T08:26:50.496Z"
+  },
+  {
+    "id": "natural-gas-supply-risks",
+    "name": "Natural Gas Supply Risks",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "geopoliticalsupplyrisks",
+      "commoditymarkets"
+    ],
+    "about": "Anticipated disruptions to global natural gas supply chains, particularly regarding Russian LNG exports to Europe ahead of regulatory bans.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-15T08:26:50.496Z"
+  },
+  {
+    "id": "western-supply-glut",
+    "name": "Western Supply Glut",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "commoditymarkets",
+      "strategicpartnershipsma"
+    ],
+    "about": "A persistent oversupply of natural gas in Western markets that is offsetting demand reductions caused by El Niño weather patterns in Canada.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-15T08:26:50.496Z"
   }
 ]

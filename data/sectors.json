@@ -2,18 +2,18 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "Congress is actively exploring legislative paths to repeal Trump's tariffs while courts test the president's authority to impose them. The US trade deficit hit a post-tariff high driven by AI infrastructure buildout, and new probes are opening into imported batteries and storage systems. Meanwhile, Canada secured an India trade deal with farm tariff concessions after China outreach, though a US-Mexico deal remains unlikely at the G20 summit.",
-    "money": "Walmart faces a fresh lawsuit over $2.9 billion in tariff refunds, yet Costco is directing the majority of its $489 million refund pool directly to members via price cuts rather than profits. Best Buy and TJX have also received tariff refunds, though specific allocation details for these companies are currently undisclosed.",
-    "watch": "Monitor whether Congress passes legislation to repeal tariffs before major retailers deplete their refund pools. Watch if the EU activates its 'kill switch' mechanism as China export volumes rise and observe how new drone tariff rules might impact defense contractors like AeroVironment.",
-    "briefedAt": "2026-12-14T02:24:23.921Z"
+    "state": "Congress is actively exploring legislative paths to repeal Trump's tariffs while courts continue testing the president's authority; the US trade deficit hit a post-tariff high driven by AI infrastructure buildout, and new probes are opening into imported batteries. Meanwhile, the US signed a $500 billion trade deal with India targeting textiles, drugs, and farm exports, though terms remain unclear, while also moving toward a tariff-cutting deal with Vietnam to avoid a 35% levy. Canada secured an India trade deal with farm concessions after China outreach, but a US-Mexico deal remains unlikely at the G20 summit.",
+    "money": "Costco is directing the majority of its $489 million refund pool directly to members via price cuts rather than profits, while Walmart faces a fresh lawsuit over allegedly keeping $2.9 billion in tariff refunds from customers. Best Buy and TJX have also received tariff refunds, though specific allocation details for these companies remain undisclosed.",
+    "watch": "Monitor whether Congress passes legislation to repeal tariffs before major retailers deplete their refund pools and observe if the US Supreme Court's recent turn-down of the Apple Watch import ban case signals broader shifts in trade enforcement. Watch how new drone tariff rules might impact defense contractors like AeroVironment as China export volumes rise.",
+    "briefedAt": "2026-12-15T08:16:18.885Z"
   },
   {
     "id": "logisticsfreightrates",
     "heat": 2,
-    "state": "Global maritime trade is projected to flatline in 2026 following a 1.9% gain in 2025, driven by Yemen's Houthis reaching a strategic island at the mouth of vital shipping lanes and persistent port congestion at UK, Durban, Karachi, Cochin, and MICT yards that risks reefer shutoffs before Christmas. UNCTAD warns visible congestion masks underlying overcapacity issues while the Panama Canal drought threatens sharp freight rate hikes if water levels drop further. Major container lines are diverting to Liverpool amid UK port pressure, and Kerala exporters seek waivers for detention charges at Cochin Port.",
-    "money": "Shipping lines are winning the near-term rate rally as Drewry's WCI index surged 6.8% due to strong demand and capacity uncertainty ahead of 2027, allowing them to absorb costs passed to retailers like Williams-Sonoma via higher expedited shipping fees. Yang Ming reported November revenue hitting NT$21.17 billion, up over 66% year-on-year, citing US Section 301 tariffs and port congestion as major variables.",
-    "watch": "The next critical move will be whether the Panama Canal drought forces further water level drops that trigger the predicted sharp freight rate hikes. Institutions note increased difficulty in forecasting 2027 trends as container rates diverge amid strained holiday deliveries.",
-    "briefedAt": "2026-12-12T03:58:56.767Z"
+    "state": "Global port congestion remains at near-pandemic levels, with critical bottlenecks at UK, Durban, Karachi, Cochin, and MICT yards risking reefer shutoffs before Christmas. Major lines including Hapag-Lloyd, MSC, and Maersk are diverting calls to Liverpool amid UK pressure, while Yemen's Houthis have reached a strategic island blocking vital shipping lanes. Container rates are diverging as freight costs strain holiday deliveries, yet futures signal a potential February collapse despite recent surges.",
+    "money": "Shipping lines are winning the near-term rate rally; Höegh Autoliners posted a prorated net rate of $81.1 per CBM in November, and Yang Ming reported revenue up 66% year-on-year to NT$21.17 billion. These carriers are absorbing costs passed to retailers like Williams-Sonoma via higher expedited shipping fees.",
+    "watch": "The Panama Canal drought is creating signs of sharp freight rate hikes if water levels drop further, threatening the predicted February container rate collapse. Institutions note increased difficulty in forecasting 2027 trends as container rates diverge amid strained holiday deliveries.",
+    "briefedAt": "2026-12-15T08:23:42.962Z"
   },
   {
     "id": "retailinventorystockouts",
@@ -26,18 +26,18 @@
   {
     "id": "geopoliticalsupplyrisks",
     "heat": 3,
-    "state": "Global maritime trade is projected to flatline in 2026 due to geopolitical chokepoints, while Iran's energy crisis forces school closures and industrial disruptions as the U.S. claims China has cut off oil exports. Nvidia has unveiled an AI chip supply overhaul to stop China diversion by sharing data with U.S. authorities, though lawmakers criticize existing protections as 'leaky'. Simultaneously, Apple locked in TSMC Arizona as its first and largest customer, while Vietnam emerges as the new center of gravity for chip supply chains.",
-    "money": "Nvidia secured capacity to limit hyperscaler custom chip supply, driving SanDisk stock up over 12% on AI storage demand. In contrast, Micron shares corrected sharply amid sector concerns, and Dell fell nearly 7% in early trading following Nvidia's supply model changes.",
-    "watch": "The outcome of the U.S. Senate probe into Nvidia-linked networks linked to Alice Huang will determine if major alliances fracture. Key developments include whether Vietnam solidifies its role as the new center of gravity for chip supply chains and how Russia's global response impacts energy and trade routes.",
-    "briefedAt": "2026-12-14T02:22:40.895Z"
+    "state": "Geopolitical friction is escalating in East Asia as the U.S. raises concerns over Korean auto and chip supply chains, while South Korea's trade minister challenges American claims of chip overcapacity. Simultaneously, Russia warns it will respond 'globally' to Ukrainian attacks on its vessels outside conflict zones, and Iran's energy crisis continues to force school closures and industrial disruptions as the U.S. alleges China has cut off oil exports. In the semiconductor sector, Nvidia unveiled an AI chip supply overhaul to stop China diversion by sharing data with U.S. authorities, though lawmakers criticize existing protections as 'leaky'.",
+    "money": "Nvidia is positioned to win the immediate market reaction as Nomura sees a 52% AI chip supply surge in 2027 following its new controls, driving SanDisk stock up over 12%. In contrast, Dell fell nearly 7% and Micron shares corrected sharply after Nvidia's supply model changes, while Chinese automakers like Nio, Xpeng, and Li Auto address concerns as China's smart-car chip supply chain runs out of time.",
+    "watch": "The U.S. Senate probe into Nvidia-linked networks linked to Alice Huang will determine if major alliances fracture, with the outcome hinging on whether existing protections are deemed 'leaky'. Investors must watch if Russia's global response impacts energy and trade routes, and how the $1bn steel import bill drives the push for domestic production.",
+    "briefedAt": "2026-12-15T08:21:49.110Z"
   },
   {
     "id": "commoditymarkets",
     "heat": 2,
-    "state": "U.S. natural gas supply remains ample with exports to Mexico hitting 7.3 Bcf/d despite a Pennsylvania production dip, while European prices fell 3.5% amid global surplus forecasts. Copper spot premiums are suppressed due to China supply squeezes and AI fears of cap gains, yet U.S. utilities report 9% lower home heating costs in PUC reports. ANR is eyeing a $917M expansion for the Northwoods Pipeline to bolster Canadian supply reliability.",
+    "state": "U.S. natural gas prices extended their slide as the Permian supply surge squeezed Houston Ship Channel capacity, while European prices fell to two-month lows despite Middle East tensions and failed $4 close attempts. The EIA forecasts U.S. supply will continue outpacing demand in 2027, driven by soaring LNG exports that lower domestic gas prices, even though Pennsylvania production dips again.",
     "money": "U.S. utilities are winning reliability with all major providers prepared to meet demand at reduced costs, while the Natural Gas Supply Association secured $280,000 in lobbying funding to influence regulatory reviews.",
     "watch": "Monitor if the bipartisan permitting bill accelerates export capacity to offset potential Gulf disruptions and track whether El Niño conditions further erode Canadian natural gas demand amidst existing supply gluts.",
-    "briefedAt": "2026-12-12T04:01:16.979Z"
+    "briefedAt": "2026-12-15T08:14:26.463Z"
   },
   {
     "id": "strategicpartnershipsma",
@@ -50,22 +50,22 @@
   {
     "id": "portactivityinfrastructu",
     "heat": 2,
-    "state": "Global port congestion remains at near-pandemic levels, with Karachi facing critical overstay cargo clogging the MICT yard that risks pre-Christmas reefer shutdowns, while South Africa's ports operator races to restore operations after a cyberattack. UK and North European ports are diverting calls due to delays, and import cargo volumes continue to defy forecasts by extending peak season pressure.",
-    "money": "Yang Ming is winning with November revenue hitting NT$21.17 billion, a 66% increase from the prior year driven by US Section 301 tariffs and congestion, while Adani Ports shares hit record highs as cargo volume rose 33% year-over-year to 138.1 MMT.",
-    "watch": "Monitor the impact of Tema-Mpakadan rail freight targets on alleviating Ghanaian congestion before it cascades into solar equipment delays, and track whether South Africa's ports operator successfully restores container terminal operations following the cyberattack.",
-    "briefedAt": "2026-12-12T04:02:26.414Z"
+    "state": "Global port congestion persists at near-pandemic levels, with import cargo volumes defying forecasts to extend peak season pressure. Major carriers like Hapag-Lloyd, MSC, and Maersk are diverting calls to Liverpool due to UK delays, while South Africa's Durban port continues to drive a local warehouse boom as container terminal operations remain strained.",
+    "money": "Adani Ports is winning with cargo volume rising 33% year-over-year to 138.1 MMT, and Yang Ming is capturing record November revenue of NT$21.17 billion driven by US Section 301 tariffs and congestion.",
+    "watch": "Monitor the completion of Shanghai's 1.4 million TEU expansion and whether VOC Port Authority's ₹517 crore investment in a third terminal at Berth No. 7 alleviates Indian port bottlenecks before they cascade into global supply shocks.",
+    "briefedAt": "2026-12-15T08:19:48.537Z"
   },
   {
     "id": "freightlinesshipping",
     "heat": 3,
     "state": "China-to-US ocean freight rates remain flat ahead of the Lunar New Year, though Xeneta forecasts a 30% drop in global spot rates for 2027 while East Coast rates stay above $10,000 per container. Service reliability is now the primary risk driver for shippers, who are prioritizing it over cost savings despite the anticipated decline. Meanwhile, U.S. sanctions have been applied to a Greek shipping company and four nationals regarding Iranian oil shipments.",
-    "money": "Great China Metal Industries is winning with first-three-quarter profits surging 49% and EPS at NT$1.43, whereas competitors like Ta Chen Stainless Pipe face margin erosion from freight costs.",
+    "money": "China's Cosco Shipping orders 12 vessels and leases four more to hike global capacity, whereas Great Eastern Shipping Company closed a ₹735.61 crore buyback despite its share price falling for the second straight day. Competitors like Ta Chen Stainless Pipe face margin erosion from freight costs, while Hapag-Lloyd pushes forward with an acquisition of Israeli carrier ZIM.",
     "watch": "China-to-US rates could rise toward the end of December as pre-Lunar New Year demand approaches, potentially reversing the current downward trajectory. The Supreme Court's previous strike-down of emergency rates may be reversed if new tariffs are successfully proposed.",
-    "briefedAt": "2026-12-12T04:00:07.544Z"
+    "briefedAt": "2026-12-15T08:18:09.635Z"
   },
   {
     "id": "regionalsupplychains",
-    "heat": 3,
+    "heat": 2,
     "state": "Domestic production is expanding in Ukraine, Kyrgyzstan, Nepal, Tajikistan, and the Philippines, yet energy shortages persist in Albania, Armenia, and the UK where local output has fallen. US polysilicon faces trade protection hurdles, SK Hynix abandoned its $45 billion NY chip plan due to export curbs, while Nox Metals secured $64 million for US metal reshoring; Bachem's pharma efforts face tariff questions, and ES Foundry achieved a domestic polysilicon milestone despite tariffs.",
     "money": "Nox Metals leads capital inflows at $64 million for US metals reshoring, contrasting with SK Hynix losing its $45 billion NY bid and ES Foundry hitting a domestic polysilicon milestone despite tariffs.",
     "watch": "US election outcomes on strategic tariffs will dictate nearshoring factory growth rates, and ASEAN steel chain localization success by Q2 2027 will determine regional resilience costs.",

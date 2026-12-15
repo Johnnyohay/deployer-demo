@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-15",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "42 new stories since the last brief. The busiest areas: trade policy & tariffs and port activity & infrastructure.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Walmart sued for allegedly keeping $3B in tariff refunds from customers",
+      "what": "Walmart sued for allegedly keeping $3B in tariff refunds from customers",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261214-walmart-sued-for-allegedly-keeping-3b-in-tariff-re"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "Natural Gas Faces Supply Surplus After Failed $4 Close",
+      "what": "Natural Gas Faces Supply Surplus After Failed $4 Close",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261214-natural-gas-faces-supply-surplus-after-failed-4-cl"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Palm Oil Prices Fall in India, 15 Dec 2026: Port Congestion",
+      "what": "Palm Oil Prices Fall in India, 15 Dec 2026: Port Congestion",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261215-palm-oil-prices-fall-in-india-15-dec-2026-port-con"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "US$1bn steel import bill drives push for domestic production - GIISDEC",
+      "what": "US$1bn steel import bill drives push for domestic production - GIISDEC",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261214-us-1bn-steel-import-bill-drives-push-for-domestic-"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "The Great Eastern Shipping Company announces buyback closure through public advertisement",
+      "what": "The Great Eastern Shipping Company announces buyback closure through public advertisement",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261214-the-great-eastern-shipping-company-announces-buyba"
+    }
+  ],
+  "watch": {
+    "h": "India Tariff Cap Finalization",
+    "why": "Around December 15. The US Trade Representative indicates the 17% tariff cap on India will be locked in if a trade deal is reached by mid-December."
+  },
+  "idea": {
+    "h": "tradepolicytariffs",
+    "why": "Anticipate that China and India will accelerate near-shoring to bypass potential 40% tariffs, while the EU may seek deeper integration with Asia to mitigate supply chain fragmentation. Trump's repeated tariff threats have rattled Asian markets, yet investors are already pricing in a 'shrink-wrap' scenario where trade deals are finalized quickly to avoid penalties."
+  },
+  "auto": true
+}

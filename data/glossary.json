@@ -146,7 +146,8 @@
     "topic": "main",
     "short": "A corporate structure indicating a company is publicly traded, subject to strict regulatory reporting and scrutiny.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-09"
+    "at": "2026-11-09",
+    "long": "A Public Limited Company (PLC) is a corporate entity whose shares are traded on a stock exchange, requiring rigorous financial transparency and regulatory oversight. For instance, if a major retailer like Walmart operates as a PLC in the US, any sudden spike in inventory costs must be disclosed within days to shareholders and regulators. This matters because competitors can monitor these disclosures to anticipate your supply chain vulnerabilities before you do. If your PLC status forces you to reveal cost increases prematurely, you may lose market share to agile rivals who remain private or less scrutinized."
   },
   {
     "term": "ASEAN",
@@ -154,7 +155,8 @@
     "topic": "main",
     "short": "A regional economic alliance that coordinates trade rules and energy security among ten Southeast Asian nations.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-16"
+    "at": "2026-11-16",
+    "long": "The Association of Southeast Asian Nations (ASEAN) is a regional bloc coordinating trade policies and energy security among ten Southeast Asian countries. Consider how ASEAN's unified stance on reducing tariffs for electronics can suddenly lower import costs for your suppliers in Vietnam or Thailand. Understanding this matters because shifts in ASEAN's collective bargaining power often precede individual tariff announcements. If you track ASEAN's diplomatic meetings, you might foresee a coordinated reduction in duties that competitors miss, allowing you to secure better pricing and stock up before the market adjusts."
   },
   {
     "term": "IGST",
@@ -162,7 +164,8 @@
     "topic": "main",
     "short": "A specific Indian tax applied to international goods that determines how much duty is refunded or collected.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-16"
+    "at": "2026-11-16",
+    "long": "Integrated Goods and Services Tax (IGST) is an Indian tax levied on goods imported into India, determining whether duty is refunded or collected based on the transaction type. For example, if a retailer imports textiles from China, IGST rules dictate exactly how much tax is withheld at customs versus reimbursed later. This matters because changes in IGST rates directly impact your landed cost and cash flow. By analyzing IGST trends, you can predict when Indian import duties will rise or fall, allowing you to hedge inventory purchases before competitors react to the new tax regime."
   },
   {
     "term": "LNG",
@@ -391,5 +394,69 @@
     "short": "A major entity in the semiconductor industry; disruptions here create ripple effects across electronics, automotive, and retail supply chains.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
     "at": "2026-12-08"
+  },
+  {
+    "term": "VWAP",
+    "aliases": [],
+    "topic": "main",
+    "short": "VWAP is a trading benchmark that calculates the average price of an asset based on its volume, helping traders determine if current prices are fair relative to recent activity.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-15"
+  },
+  {
+    "term": "CIF",
+    "aliases": [],
+    "topic": "main",
+    "short": "CIF is a trade term where the seller pays for shipping and insurance to the destination port but transfers risk to the buyer once goods arrive there.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-15"
+  },
+  {
+    "term": "USMCA",
+    "aliases": [],
+    "topic": "main",
+    "short": "USMCA is the modern trade agreement replacing NAFTA, setting strict rules on tariffs and supply chain origins for goods moving between North American nations.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-15"
+  },
+  {
+    "term": "Section 301",
+    "aliases": [],
+    "topic": "main",
+    "short": "Section 301 is a U.S. law allowing the president to impose tariffs on foreign goods deemed to unfairly interfere with American commerce, often used for retaliation.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-15"
+  },
+  {
+    "term": "FERC",
+    "aliases": [],
+    "topic": "main",
+    "short": "FERC is the U.S. government agency that regulates interstate energy transportation and approves large-scale electricity tariffs affecting power grid costs.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-15"
+  },
+  {
+    "term": "SAR",
+    "aliases": [],
+    "topic": "main",
+    "short": "SAR is the currency code for the Saudi Riyal, the national money of Saudi Arabia, frequently used in international trade and stock markets.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-15"
+  },
+  {
+    "term": "LA",
+    "aliases": [],
+    "topic": "main",
+    "short": "LA refers to the Port of Los Angeles, a major global shipping hub where containerized goods from Asia are often transshipped before reaching other U.S. markets.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-15"
+  },
+  {
+    "term": "USD",
+    "aliases": [],
+    "topic": "main",
+    "short": "USD is the standard currency code for the United States Dollar, serving as the primary unit of account in most international trade contracts and shipping rates.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-15"
   }
 ]

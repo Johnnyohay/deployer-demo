@@ -2109,6 +2109,17 @@
     "ref": "u-20261118-thailand-eyes-us-trade-pact-in-two-months-and-forc"
   },
   {
+    "id": "c-20270531-sra-refines-sugar-import-authorization-deadline",
+    "d": "2027-05-31",
+    "approx": true,
+    "title": "SRA refines sugar import authorization deadline",
+    "why": "Sets the final cutoff for the 85,000-MT refined sugar import quota authorized in December.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261214-sra-authorizes-85-000-mt-refined-sugar-import-cite"
+  },
+  {
     "id": "c-20270630-end-of-six-month-operating-contract-for-chittagong",
     "d": "2027-06-30",
     "approx": true,
@@ -2118,6 +2129,17 @@
       "portactivityinfrastructu"
     ],
     "ref": "u-20261119-four-firms-bid-for-six-month-operating-contract-fo"
+  },
+  {
+    "id": "c-20270701-india-allows-unrestricted-duty-free-raw-sugar-impo",
+    "d": "2027-07-01",
+    "approx": true,
+    "title": "India allows unrestricted duty-free raw sugar imports until July 2027",
+    "why": "Relieves supply constraints for domestic manufacturers and exporters by removing tariff barriers on raw sugar.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261214-india-allows-unrestricted-duty-free-raw-sugar-impo"
   },
   {
     "id": "c-20270801-usd-ai-chip-supply-unlock-releases-at-least-147-12",
@@ -2174,6 +2196,17 @@
       "strategicpartnershipsma"
     ],
     "ref": "u-20261203-infineon-ceo-power-chip-supply-for-ai-data-centers"
+  },
+  {
+    "id": "c-20280531-harmonized-tariff-schedule-effective-date",
+    "d": "2028-05-31",
+    "approx": true,
+    "title": "Harmonized Tariff Schedule effective date",
+    "why": "Establishes the official timeline for updated tariff classifications impacting global trade calculations.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261214-harmonized-tariff-schedule"
   },
   {
     "id": "c-20281231-canada-chinese-aluminium-tariff-relief-extension",

@@ -300,31 +300,31 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR2NNTXQ0UjJSUnhBTEFZVXluTzFjYzc3MzhRRGFUaWNHX3UxWVBETThuaU94eERBbEJVLTg5Y080WWlsQ0I1NzZLc1lGT29SdWxFN1BiSXpERU5ZT0Y3TnU3cUpWNUhRX2NjZnMwcGlwWnhCWVlLUFYwWUVpeTVVRUltejNqcE9TUVhtUlAyM00takNHVEdJbThBQ2oyVWtUZWl2dGNMQl9ySi13TnpoRmZhSmVSQ29iekpVaUFoREM2WVZhRVpWUGpR?oc=5"
     }
    ],
-   "lesson": "You need to understand how fleet reductions and route changes create long-term supply constraints. When carriers cut capacity or reroute ships, the immediate effect is price spikes, but the deeper impact is structural scarcity. This phenomenon is known as Freight Volatility [Review of maritime transport 2024: Navigating maritime chokepoints, p. 40]. It is not just about today's rates; it is about the slow erosion of available vessels.\n\nThe industry measures container capacity in TEUs, which stands for Twenty-foot Equivalent Unit [Review of maritime transport 2024: Navigating maritime chokepoints, p. 40]. A single ship might carry thousands of TEUs, but when a fleet reduces its size by even 5%, the total global supply drops significantly. Consider the Red Sea disruption: attacks forced carriers to avoid the route entirely [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 36]. This caused weekly passages to plummet from over 300 in 2019 to fewer than 50 by early 2024 [wto.org/english/res_e/booksp_e/trade_outlook24_e.pdf, p. 35]. Ships were diverted around Africa, adding weeks to transit times and straining the Indian Ocean region.\n\nDBFOT is a specific PPP model where a private firm builds infrastructure for decades before handing it back. While less common in shipping than ports, similar long-term contracts lock in capacity. If a major shipowner exits a DBFOT agreement or reduces their fleet, that capacity is gone forever unless replaced. Recent news confirms this trend: UNCTAD forecasts zero growth in 2026 ocean freight due to simultaneous chokepoint disruptions [2026-11-27 PravdaReport]. Conversely, new U.S. tariffs on China goods are creating a trans-Pacific shipping rush [2026-12-02 FreightWaves], forcing ships to operate at full capacity.\n\nThe result is a mismatch where fleet capacity outpaces trade demand in some areas while choking off others [2026-12-01 Global Trade Magazine]. You must anticipate these shifts before competitors do. A reduction of 10% in active vessels can lead to rate increases of 50% or more within months. Track the gate-in, gate-out rates carefully as they reveal the true health of the network [Review of maritime transport 2024: Navigating maritime chokepoints, p. 87].",
+   "lesson": "You need to understand how fleet reductions and route changes create long-term supply constraints. When carriers avoid the Red Sea due to attacks, they reroute around Africa. This adds thousands of miles per trip. Fewer ships mean less capacity available globally. The UNCTAD data shows weekly passages dropped significantly in 2024 compared to pre-attack levels [Review of maritime transport 2024: Navigating maritime chokepoints, p. 87]. This is not just a temporary spike; it is a structural shift. If carriers do not return ships to the fleet, capacity shrinks permanently.\n\nFreight Volatility describes these rapid cost changes driven by supply gaps. TEU measures container volume, so when port throughput falls, TEU availability drops. DBFOT models long-term infrastructure investment but does not explain immediate ship shortages. The core issue is that new ships take years to build. Cosco Shipping recently ordered 12 vessels to address this capacity gap [Yicai Global]. However, orders do not equal delivery. Until those hulls are delivered and entered service, the market remains tight.\n\nRoute changes force carriers to operate at lower utilization rates or charge premium prices. Omni-shoring strategies often rely on these expensive east-west trades becoming more reliable [Delivered - Global]. If reliability worsens, retailers face higher landed costs that erode margins. The divergence between Far East-Europe and US trades suggests regional imbalances in supply [Xeneta]. You must anticipate these mechanics before competitors react to price spikes.",
    "check": [
     {
-     "q": "What does TEU stand for and why is it important?",
-     "a": "TEU stands for Twenty-foot Equivalent Unit; it is the standard measurement for shipping container capacity used to calculate global freight volume."
+     "q": "How do Red Sea disruptions translate into permanent capacity loss?",
+     "a": "Carriers reroute around Africa, adding miles. If ships are not returned to the fleet, total available vessels drop permanently because new builds take years."
     },
     {
-     "q": "How did Red Sea attacks affect weekly passages according to the charts?",
-     "a": "Weekly Red Sea passages dropped from over 300 in 2019 to fewer than 50 by early 2024 as carriers avoided the route."
+     "q": "What does TEU measure in this context?",
+     "a": "TEU measures standard container capacity, which helps calculate port throughput and global freight volume availability."
     },
     {
-     "q": "What does DBFOT mean in the context of infrastructure?",
-     "a": "DBFOT is a PPP model where a private firm builds and runs infrastructure for decades before handing it back to the government."
+     "q": "Why are Cosco Shipping's orders not an immediate solution?",
+     "a": "New ships take years to build and enter service. Orders placed now do not increase current fleet capacity immediately."
     },
     {
-     "q": "Why might 2026 see zero growth in ocean freight?",
-     "a": "Zero growth is forecasted due to simultaneous disruptions at maritime chokepoints reducing available vessel capacity."
+     "q": "What is the impact of lower utilization on pricing?",
+     "a": "Carriers must charge premium prices or reduce frequency to cover costs, leading to higher landed costs for retailers."
     }
    ],
    "ask": [
-    "What other geopolitical events could trigger similar fleet reductions in the next year?",
-    "How would a sudden tariff increase on a specific region alter the TEU demand curve?",
-    "Can you identify which current route shifts pose the highest long-term risk to your supply chain?"
+    "What other regions might face similar route diversion impacts in 2027?",
+    "How can we model the time lag between ship orders and capacity relief?",
+    "Which specific carriers are most vulnerable to these long-term fleet reductions?"
    ],
-   "writtenAt": "2026-12-05T21:27:11.647Z",
+   "writtenAt": "2026-12-15T08:33:36.815Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -381,31 +381,31 @@
     },
     {
      "kind": "story",
+     "title": "Global Natural Gas Prices Extend Slide as LNG Supplies Swell, Winter Demand Falters",
+     "date": "2026-12-14",
+     "source": "Natural Gas Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcVBQVkc0d3RCcklhdWRwWUw2TTNRdVpXdlFTODlDU1RrTkZXbzFnVDRVQTNjR2kzNzVJZ1V1cVUtVFdWOGk2Nm1HbUE1YVpLNXNzWkFTcU4tQV9STFBwX1cwVGNYUWllWDVocWRzb2J2dUNNemlxSVFkamtaYmFfeUlSeXFXSGhENE1NeUtfcm9YWUhfYjdYclNfQm5lak9jUTNIc3RlbGViSm9WYkcyWktUMmZjVUU?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Permian Supply Surge Squeezes Houston Ship Channel Natural Gas Prices",
+     "date": "2026-12-14",
+     "source": "Natural Gas Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUsyWFNyandueUFjOHF2eDJhSVc2amZKRF9LSEpBNFZPMWtFczB0cHlVd2ZZMEtJS1haUVhJSFNhUG1WRGlaNmZydzV4dVdOMWN1d3RFTVNCbGRSZHNLalg3VHU3OXVUMVJ0SzB0cm0zZHcyV1g4UUhoZ0JkR1BFczlPMjJrTHRHTEp1eFl5U0x2Tnp4aVduU1lIMUNFUXdEOWlxd2NB?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Natural Gas Rally Hits Wall of Supply",
+     "date": "2026-12-14",
+     "source": "Natural Gas Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rTnZPZ0dLVXpObDAxaGlwMUE5T1RHUndmWEVHNWJzQ2JVMXE4c3BWZUwtajRXLUQ3RTduMmp1UjV4a1RmME9oVlFGeFpkRF9TUkx0MnhXLUZzQ0hkdDZpb0hQazNEdDF0bmdTZE1pUkRMMWZiNEM0czdBTQ?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "The effects of commodity price shocks and cycles on fiscal policy in commodity exporters",
      "date": "2026-12-12",
      "source": "CEPR",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWGFaOGNmU2ZuTlJuTW52NWVxN05ITmEzMGRaSzNGWFFvMnQwUkFETkR0eC1MY0FJTkhZRGkxS05WQ0l2STJxYUVLOFVEVHAtOGxybW9RNUtqLUczcVFhQzlfR2MwVG1rYXFTd2NQVlpjdlljRUljTG4xd2d1X19pNVM4bUludFp0eXdoRTJMcmVudkxaMGVzaWJzcFhPckk2MlN1aXVoU29XUQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "America's natural gas exports reshape global energy",
-     "date": "2026-12-12",
-     "source": "Axios",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGd3dnExd1RYSWdhWXhYejZ5N0hEak5QaTdQei1RSnhmTmh1ZXNHUFYxZzFPd29CV095MXNfRmVreGRzdUpHMlBGbndxM0U2dTFjbW9DSTdjRGt3ZGdaNUJXWjdIUzFyNElkVkl1REdKVGVfcDB6XzVNQUlCZ1JxRw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Wheat Futures at New Contract Lows",
-     "date": "2026-12-11",
-     "source": "DTN Progressive Farmer",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUtSUFRRSTlGaEwtTHVoLVozY2U1OVZJRUlkelI2Tm80bEpuTFI3ZHc1aFAxMHFvQVNUa0Fld1N0aWhtOXhWUENEamJDVjB1R2NCblV4aVVpQ1pCZk9KbVRnb01lUTUyMDVnV3o0aWlpSXdZcE55ZUtrUVVub2ZPckQwMzVQZXV1ZGNhY0dPV2F5b096SkhJSHhrdENvTFFIQkR5cTB2UXA3MjR6a3RPVW1rWkhOci03RF9uOVNMMTNZUQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Natural Gas Price Forecast: EIA Sees US Supply Outpacing Demand",
-     "date": "2026-12-09",
-     "source": "FXEmpire",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaUhORDdUdnByaVJOaERUT2F6c3F4RlliMi1aOGxCcTBLSHJYSUxodFdUNFZUajhzZm02RWdxYURGRDRGSTc1eGZZdFRfTXd6emhWVlU5NDFKSmh6LXFnS0lpSVFtUDNGTWRsUUZybVJ6cXNibkJ4R0tGdzg2Y3lkZS1xT05aUDRfZ1E4TjIxalJJemNlRjRVblpBRllBZmhDN3VLNzhaVHpGREpwb2ZNU3dUaw?oc=5"
     }
    ],
    "lesson": "Supply shocks rarely arrive as isolated events; they ripple through your retail margins before you see the cash register change. To predict this, you must link raw material drivers to financial instruments like commodity hedging. This strategy involves using futures contracts to offset potential losses in prices of materials such as oil or copper.\n\nConsider iron ore and grain trade. When global demand shifts, these commodities move together. Recent reports show weak consumer demand partially mitigating inflation from transport delays, yet core inflation remained elevated due to energy price lags [Global Trade Outlook and Statistics April 2024, p. 8]. This lag means your utility bills rise before spot prices reflect the full market impact.\n\nThe energy transition is a key driver here. It boosts demand for bulk carriers delivering metals like chromium and cobalt [Review of maritime transport 2024: Navigating maritime chokepoints, p. 61]. As developing economies grow closer to global markets, their trade structures differ from developed ones, altering raw material flows [Review of maritime transport 2024: Navigating maritime chokepoints, p. 22].\n\nLook at the recent SHFE copper price spread shooting up while spot premiums lowered. This signals a specific market stress where futures are pricing in future scarcity before physical delivery occurs [Recent stories]. Similarly, natural gas supply associations lobbying for significant subsidies indicates structural support needed to stabilize these volatile inputs [Recent stories]. Even if Pennsylvania production dips temporarily, a supply surge looms due to regional dynamics [Recent stories].\n\nYou must anticipate hedging needs when grain reports show price volatility despite moderate demand [Recent stories]. If you ignore the lag between energy prices and consumer bills, your margin erosion will be sudden. Use futures to lock in costs now, not when the shock hits your warehouse.",
@@ -498,10 +498,10 @@
     },
     {
      "kind": "story",
-     "title": "WELCORP: Record H1 EBITDA and backlog underpin growth, tempered by regional supply-chain risks",
-     "date": "2026-10-30",
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZDdUY0NwNkJUVmtKZG9wd05jWWNxTlY4U0Y0RVhxU2NBb0pIdXFYaS04NWhDaGgxZjQ5OXNKeUNtTlhTc3Zpb1pkaC1xZVFmYXBETGljR0w3UGpjU3AxWDk4ZnZ0TjV1cncxc1J4RGJIZmhvdWxJQlFKMlZFU3hTWmVBLWl4RzlEZ1BKOW1PMVpzYmJYelBlU2RCRHYwaGVrcFZPalZLZVdnNU5GcmUycENnMnh2MHExaHdadFM4Vm9NTXRUdWxjOEIxNGdlRExhLW1kYmViRDN2SVM3TExCTzBWX3NUQzBIX2JqR1ExVGhZbno2SW5sRU9VWGZucFFfV2FUb2VCQnBDZEU?oc=5"
+     "title": "Monday’s iOS app deals and freebies: ATOM RPG, Stockout Zero, Skel and Defense, more",
+     "date": "2026-12-07",
+     "source": "9to5Toys",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZN2xkWU95eHBNN1FWd2RmTEFoOVZ6dkpLM2FFM2lYX0RYXzZKaW9OZEVDdVkwbmFRQWxhSlczSGtoT2o3VTZpSmlqb0N2aWdORWU3YnQtb1U4cFJ6Y3I3TEZDWmRraDRnZnhMaw?oc=5"
     }
    ],
    "lesson": "The market is overheating when demand outpaces the physical ability to move goods. This creates a dangerous cycle where retailers stock up too early, then face sudden drain as logistics fail.\n\nJust-In-Time Inventory means ordering only what is needed right now. It saves money but leaves no buffer if routes shift or ports jam. If a chokepoint like the Suez Canal gets blocked, your Just-In-Time plan collapses instantly [Review of maritime transport 2024: Navigating maritime chokepoints, p. 20]. You lose sales because you cannot deliver.\n\nStockouts happen when shelves go empty before customers leave. In travel retail, Shelftrak reports SKU growth is already outpacing available shelf space [DFNI]. This signals demand is hotter than supply chains can handle. If your Just-In-Time strategy relies on a single route and that route faces congestion, you will face immediate stockouts.\n\nInventory Drain is the specific symptom of overheating. It looks like sales are up, but your warehouse levels are dropping faster than they should. This often happens when competitors hoard inventory while you try to be lean. The result is a race to the bottom where you run out first.\n\nTo see this before others, watch for rising freight costs alongside falling stock levels. If ocean freight pricing spikes while your sales data shows high velocity, you are in an overheating market [Review of maritime transport 2024: Navigating maritime chokepoints, p. 31]. The Asia-Europe route contracted recently, showing how quickly routes can fail under pressure. You must detect the drain before your competitors do.",
@@ -592,17 +592,17 @@
     },
     {
      "kind": "story",
-     "title": "Iran’s Energy Crisis: School Closures And Disruptions To Power And Industry",
-     "date": "2026-12-13",
-     "source": "i24NEWS",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYmlxSFphcjB5clhIMDNPbE10cUZXNDhCX2tSdG05VWF0Z1gzRERWaXY0RjZPMnhrNVRnT0dpQUxOWkJRWGIzTE5TQWQ3RFhNeU5GcEpwRlVpVXg5WjgtT3hBQ21zZEpiT1pocG00cjZUN1NaaUprSTJJQ2NJWHNuUUdGdEhYOGc5MmZzSXlSaVJ6ZWIxSWo1V3NoRzlvNy1TT3N1MDRhVkUtWE0tMXVZbEkxT1pUWkFDSEdYb3hyUGVpYWxncWVVay10TmMxWG5jU29qMVJEdUhxUQ?oc=5"
+     "title": "Putin’s promises to Africa: More geopolitics, less trade",
+     "date": "2026-12-14",
+     "source": "ISS Africa",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXhsRDNKZWNIM0VPb3NtR1ZFRUtzUE5vWWlwWEFzRW9lbzJXRWF6cF9IUWpHUGNZRlRpdHNEUWVoSjB0NG54REkzTmN6akdqdUp2U3J0MWxUMGJqVFBvZk1VQ1k0dEhZZUpEUHlCZnBvQzZ3ejdXTC1pU1BuQTdSR25VamRybW01cmd4RDVvZjV5R1BadHJfN1RrN3Q5NFJN?oc=5"
     },
     {
      "kind": "story",
-     "title": "Iran war deepens energy crisis as U.S. claims China oil exports cut off",
-     "date": "2026-12-13",
-     "source": "Investing.com",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUE3SmU1NHBJakRZRU9tbDVUOFlmOHNMSS1aZFQ1N1dIUWFRWWI1RjdSay1UUl9jOGc1U3lxcnNkWGozcVFlUG02YXhURXhJTGNKTWtyZy1mTjI3UktTZXBOYjRTWTBxdklPdjhQMldObUdRZlRiaWp6R1Rid1FLN2RMOEYxWWNvMDJuUElJdVB4cFZvWDlBZWZQRkhVcWs5Yjk2SmlGcHVlTzlNSDNPMXJObEhqRzIyTWZzd1Bn?oc=5"
+     "title": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027",
+     "date": "2026-12-14",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXJxOFQxbFphTmZobmxSelpTYS1wQUFuZERJbkk2M0FlQzBKaUh6UG16ejVEMmZKbkExZThTZWJXbFdIeklheUdycWxLX2FDaGNOWWtreExIdEpLUTlYSV9oZW1wYjFrZklaVmdvTFBTZWlzaGZYdmExb3pKWF9aNV9mY2RFczdqaTJnRW1oSGZOall5aU9WamkxYw?oc=5"
     },
     {
      "kind": "story",
@@ -801,24 +801,24 @@
     },
     {
      "kind": "story",
+     "title": "Daifuku discusses reshoring and warehouse automation",
+     "date": "2026-12-14",
+     "source": "The Robot Report",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONEdnT3lZSjB1cWlXbUpmanp3cDBQS2FYOFNSOS1jMkZ3ZHRRcjBaSV9yNm51c0RIRXhWNkJfZW43aHB2S2EtQzl2by1IRVZFWlhUZlRQZnkzbDd5Uk8wbVBXN0xYVXBJZkNlWXFrYW9BUFAxdC1hQVIzU1htMHNpYW9leUp6eDA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "SRA authorizes 85,000-MT refined sugar import, cites drop in domestic production",
+     "date": "2026-12-14",
+     "source": "Digicast Negros",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmhLY0RLQlRGcXRhN1RKV25ON0F3MFM2REV1TXB2cmlwX0IwSUM4U191T0pxam9lblliejhhZjEyTlhubDhjcTA4dVp5UjZzcUhhMEU1RUFudlNhalUwUGxUVmhxVDBlbXlNUzJqRGNDeHRudHlMOTNtbVE5eWFpZmhWUWZBcmd3NjA0bzBnTlNtcE50ZWN1ZkQ3RmxfU0c2LUVYQnRYRWUtZ9IBrwFBVV95cUxNQU05LS1YajZtSzlXd0Q4d0x1Q0pKY0VnQkticU5Bd2R6MHlzYlZOTFRNbjRhZGxBOE5zeU9IV0d3bk0yQWNNY3QxZG93Ty1nM2t0TG9mQmdoRVBSYWJkTkRxMmU5c1hmM3VEV2VqSVg3TXZxbHFkaVFYSm9nMVFiQ2ltbjFaMmdNbktXRHRMWm8wdlRPOTE2TE1FLW1yZmd0SEhYRkxzVm1Ield2S3dr?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Reshoring and supply chain resilience in the British automotive sector",
      "date": "2026-12-13",
      "source": "Business Matters",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXpmTjFoYUpTTmYyTnR4eTVzWTBXczNCOWRwVGppY2FxTE1VTEZIT0ZkZldHRG4zUm9lVms2WmVoZU1xcjJva2hTMjJJZnpKRDVoMUQ5MWtwTGFrWFVNalhVcGl2VXBMamFEdHJ5cndrN1FLcEhZS2ppLVp4SUVCdV9BaXZ6b2RJUDNVWHFGdWtZWEF3RkVRb0JR?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "“Lack of domestic production,” five million euros for electricity imports in two days",
-     "date": "2026-12-11",
-     "source": "dukagjini.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRW5KTEJPZDR6RjJGVjZQeVBxMzAtNWhRb0F4YUpKVmNtbW0yOWFuNkRDN2RJTVlFM1lQOE12Mk5nVDdMUVVhTHJHWGlkU01XemhkNTdrcDE1RnVrT0RYc0xlNmkzVHBnU1prVjJtclVYeFRRYTAtcXctclc4ZGswYjRLSEVlU1A1dXdkZkZoWnF5VDlFUmZxdw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "€5 million spent on electricity imports in two days, KESCO cites lack of domestic production",
-     "date": "2026-12-11",
-     "source": "Nacionale",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1kwV1R3dzdBenJ4OWdablVTNlRLY2hiZUpPUF9HMnFacjVMeGpELXc1c0JWVS1UT3psRGhnblpQa1RwRG9yX2tDVnlZc0hTTDdST3hSNWpHdUxaeFlMZ3FkbzNxdVM4cGZtWTJGaWJZSlBqdHhONkxWM2lTVGlhQnNrNjVhTHpMbUswMEVCaWVrdw?oc=5"
     },
     {
      "kind": "story",
@@ -909,6 +909,13 @@
     },
     {
      "kind": "story",
+     "title": "Houthi Threats to Saudi Exports Give Non-Gulf Oil Producers Pricing Power",
+     "date": "2026-12-14",
+     "source": "Crux Investor",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFJaaGFvTEZ4VlJjcDNrZ2l1ZkNqNEE2eHBMZHpMeUd2SE04SEJFMEo4NXNXNmpDVFp4YXRJVS1XWllXZTYwc1hLbE05d3ZjN0F2cXVERGplNENYTWN3QTNReUk0a19fcEwzQmRSZGRXVDMwYU1waGtGaldHLVRVczBMMEFmV0hWLUEwaWZLeUlqVG5OdmhMYUZlNXJqVnFaSm9yNHhKWlBHWWMz?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
      "date": "2026-12-12",
      "source": "TIKR.com",
@@ -920,13 +927,6 @@
      "date": "2026-12-10",
      "source": "TIKR.com",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS0k2OGZkeHpQeFh6S0JxOVNxWVgtVDhNMWNxUXc2YXNYT21vWVZoeVRqMTgyeDktaUJFcFVTMWthWmJSaFF3OWZSdS1TRmQtdTZwVXJSZXhxRjlhM1RzU3N2dGo1Zk80X3lPVFREcmloWE9teFd0UnlXQ09tNFRwdGRTYjYzNzN2ME4wVk95ZE4xUmxySFFNQjc5RDcwek1HekZubEhkOHpjRXVLRWdSNHg5OUNtZ0hxamQxMGVZTjlGV2dudnBZYlJEVU9iT2plQ09yTGMzdk1ZQ00?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Pricing power starts to show in public LTL carriers’ November updates",
-     "date": "2026-12-09",
-     "source": "FleetOwner",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWJQbUgtMTNFV0NjMHFJcE1PTktjS25HMzV0UXFfd3J3NTRuZFJfMTJhMlhvVWhFMmdOdmpKaDBQTXVaemc0UUN1N3R6cGxYY1pHUHhvaHVPdmtDSVZKWmJpeTFfNUlYVU1Yd25rMjhxenR4WmZYYV9FV3BvSjNBU3JLWHVicHg3SkVybFdPcTl1ekF5d0xNbHhocW94YlRxeW1pY3hUNjBDYlJXV1FDeWg0alc?oc=5"
     },
     {
      "kind": "story",
