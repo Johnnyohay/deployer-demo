@@ -508,31 +508,31 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZN2xkWU95eHBNN1FWd2RmTEFoOVZ6dkpLM2FFM2lYX0RYXzZKaW9OZEVDdVkwbmFRQWxhSlczSGtoT2o3VTZpSmlqb0N2aWdORWU3YnQtb1U4cFJ6Y3I3TEZDWmRraDRnZnhMaw?oc=5"
     }
    ],
-   "lesson": "The market is overheating when demand outpaces the physical ability to move goods. This creates a dangerous cycle where retailers stock up too early, then face sudden drain as logistics fail.\n\nJust-In-Time Inventory means ordering only what is needed right now. It saves money but leaves no buffer if routes shift or ports jam. If a chokepoint like the Suez Canal gets blocked, your Just-In-Time plan collapses instantly [Review of maritime transport 2024: Navigating maritime chokepoints, p. 20]. You lose sales because you cannot deliver.\n\nStockouts happen when shelves go empty before customers leave. In travel retail, Shelftrak reports SKU growth is already outpacing available shelf space [DFNI]. This signals demand is hotter than supply chains can handle. If your Just-In-Time strategy relies on a single route and that route faces congestion, you will face immediate stockouts.\n\nInventory Drain is the specific symptom of overheating. It looks like sales are up, but your warehouse levels are dropping faster than they should. This often happens when competitors hoard inventory while you try to be lean. The result is a race to the bottom where you run out first.\n\nTo see this before others, watch for rising freight costs alongside falling stock levels. If ocean freight pricing spikes while your sales data shows high velocity, you are in an overheating market [Review of maritime transport 2024: Navigating maritime chokepoints, p. 31]. The Asia-Europe route contracted recently, showing how quickly routes can fail under pressure. You must detect the drain before your competitors do.",
+   "lesson": "The market is overheating when demand outpaces supply, causing prices to spike before competitors notice. This creates an inventory drain where goods vanish from shelves faster than they can be restocked. Just-In-Time Inventory minimizes storage costs but leaves brands vulnerable if a shipment fails. A stockout occurs when a product runs out entirely, often due to these drains.\n\nRecent stories show this dynamic clearly. Senegal is becoming a new gateway for Algerian products into West Africa as five companies secure shelf space in ten major outlets [دزاير تيوب]. This suggests supply chains are tightening around specific regions. Meanwhile, the Road2Retail event highlights that small brands need proven supply to win retail shelf space [Net Influencer]. Retailers prioritize reliability over novelty when markets heat up.\n\nMaritime data confirms these pressures. Trade volumes grew 2.4% in 2023 after contracting in 2022, yet the Asia-Europe Westbound route contracted again between 2023 and 2024 [Review of maritime transport 2024: Navigating maritime chokepoints, p. 20]. This contraction signals a bottleneck that will drain inventory downstream. Agricultural products saw a sharp 32% increase in dollar value compared to pre-pandemic levels [Global Trade Outlook and Statistics April 2024, p. 20], indicating high demand that strains logistics.\n\nYou must detect the drain before it hits your shelves. Watch for route shifts and rising freight costs as early signals. If a key artery like the Westbound route contracts, expect inventory to deplete in dependent markets within weeks.",
    "check": [
     {
-     "q": "What is Just-In-Time Inventory and why does it increase risk?",
-     "a": "It orders goods only as needed to save costs, but it leaves no buffer against logistics failures like port jams."
+     "q": "What is Just-In-Time Inventory?",
+     "a": "A strategy where goods are ordered only as needed to minimize storage costs."
     },
     {
-     "q": "How does an overheating market affect inventory levels?",
-     "a": "Demand rises faster than supply can move, causing sales velocity to outpace warehouse replenishment speeds."
+     "q": "Why does an overheating market cause inventory drain?",
+     "a": "High demand outstrips supply, causing goods to sell faster than they can be replenished."
     },
     {
-     "q": "What is the difference between a stockout and inventory drain?",
-     "a": "A stockout is empty shelves; inventory drain is the broader trend of stock levels dropping due to supply chain strain."
+     "q": "What specific route contracted between 2023 and 2024?",
+     "a": "The Asia-Europe Westbound route was the only mainlane route to contract."
     },
     {
-     "q": "How can you detect an overheating market early?",
-     "a": "By noticing rising freight costs combined with high sales velocity, indicating demand exceeds logistics capacity."
+     "q": "How did agricultural product trade value change compared to pre-pandemic levels?",
+     "a": "It increased sharply by 32% in dollar value."
     }
    ],
    "ask": [
-    "What specific signals from recent maritime reports suggest route instability for your supply chain?",
-    "How might the shift in Asia-Europe trade flows impact your Just-In-Time ordering strategy this quarter?",
-    "In what ways could Shelftrak's travel retail data indicate a market overheating before competitors notice?"
+    "What other regions might face similar inventory drain risks based on current route trends?",
+    "How can a retailer differentiate their supply chain reliability from competitors during this overheating period?",
+    "Which specific commodity sectors showed the sharpest growth and might be most vulnerable to future shocks?"
    ],
-   "writtenAt": "2026-12-06T16:24:27.220Z",
+   "writtenAt": "2026-12-16T20:25:49.195Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -596,17 +596,17 @@
     },
     {
      "kind": "story",
-     "title": "USTR Raises Concerns Over Korean Auto and Chip Supply Chains",
-     "date": "2026-12-14",
-     "source": "Businesskorea",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yQ182NFRNZXpTeklnM3IxeDcwd1NHa0hRMVVlMWhrLXV2TExJMEFEcXpDYTRsNWttNU11SXhNUUpEVm5Cb0FDTzVONzRfQnBWV2I4ZGlSRnpqYnI0Zm4tcldJZTZrUDNXYVFxUnl4Z29tNjZx?oc=5"
+     "title": "The New Corporate Diplomacy: How Companies Can Shape the Geopolitics of Trade and Investment",
+     "date": "2026-12-16",
+     "source": "World Economic Forum",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEw0c1A5ajlBZm1zQnFJTF9SS1pjOW9Sb1RFTjI4SmlYRkMzQWxld0RkRGFobW5DWkFBVmcyejhKRUlVdk1ma0p0cDlaMHcwRUhVNXdPaThxV3VZWjJ1Qy1CUFlJS1I5ZVpHNElCU0k5aUU3MTRVNkdlZlM2X2tmNzM3Q19KYmUwc3BTbDUyRTNiVEMwblI3X1dCTGxyNGpRT1B0U3lHb1hBMFVkZEZEUm41YVc0WXd2ZjBfSHBUQi1ZRm8?oc=5"
     },
     {
      "kind": "story",
-     "title": "Putin’s promises to Africa: More geopolitics, less trade",
-     "date": "2026-12-14",
-     "source": "ISS Africa",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXhsRDNKZWNIM0VPb3NtR1ZFRUtzUE5vWWlwWEFzRW9lbzJXRWF6cF9IUWpHUGNZRlRpdHNEUWVoSjB0NG54REkzTmN6akdqdUp2U3J0MWxUMGJqVFBvZk1VQ1k0dEhZZUpEUHlCZnBvQzZ3ejdXTC1pU1BuQTdSR25VamRybW01cmd4RDVvZjV5R1BadHJfN1RrN3Q5NFJN?oc=5"
+     "title": "India, Australia and Canada step up tech, chip supply chain ties at inaugural summit",
+     "date": "2026-12-15",
+     "source": "The Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYmNsVFI1cDc3R05xVlNSWlJoN3g3VlMzbDNLRFJUUUZtSHBIcU5UMVA4cC1IVDg5S21IYWVPUEpTNlJMRG52cnQ1TnhfcVpuWHMtQzBfVTBwNmtQQlhacXBlWlpuVUZ0eHptc09zbmpKTTdfQ19DbUVDNjgxRnVmOUdlOXV1bUhmeHFydWt6bFFkTWFKaWhfYWI5Y2pKeUM2amE1NGV2cEdjYW02QUt1ZDFVT1NTSS1GRmRuc2tWQ0rSAcQBQVVfeXFMTUdIZ21HYUpCdUs2UXpsbEl4bXFXN2pfWFhnQkFodVhEak94emRTeEN3MzFxV2JyY0MxQkF3NEY3dlVIeEN4RjRvSzZYVE5xRU5zc2Q2cHVIZVcxcE9NNDhuaF9TTXpxZVlTcGFlR09IeVVUazBOQ3VWekhKV09hdFoyUGVGNW9faFZ0Slc0OTljcThlamhCcFMzajZnVFJxT2V4clBOSnpFMWtUX08xSk43dlJnUTc3SWVDUHNCUnJFenJqag?oc=5"
     },
     {
      "kind": "story",
@@ -805,6 +805,13 @@
     },
     {
      "kind": "story",
+     "title": "3 US Chip Stocks Investors Are Watching For Export Limits And Reshoring",
+     "date": "2026-12-15",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXpCWEVTUGVZeUZqMS1ubW90STl6Mm82U1lCb1dxalZNZXM0eHZGMUZOaHd0SnZZM2JwWFIwUXVrTWN4Vjl1eGlrZ2thakNSVmRHUjIzLVQ3YS1FNWxKRUdrYUcybXdqMVdDOHB1SGVpa29QZlFBSFRlZ2RWX0JKMy1FWmpTV1o4MkQ3S2ZTNWo?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Daifuku discusses reshoring and warehouse automation",
      "date": "2026-12-14",
      "source": "The Robot Report",
@@ -816,13 +823,6 @@
      "date": "2026-12-14",
      "source": "Digicast Negros",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmhLY0RLQlRGcXRhN1RKV25ON0F3MFM2REV1TXB2cmlwX0IwSUM4U191T0pxam9lblliejhhZjEyTlhubDhjcTA4dVp5UjZzcUhhMEU1RUFudlNhalUwUGxUVmhxVDBlbXlNUzJqRGNDeHRudHlMOTNtbVE5eWFpZmhWUWZBcmd3NjA0bzBnTlNtcE50ZWN1ZkQ3RmxfU0c2LUVYQnRYRWUtZ9IBrwFBVV95cUxNQU05LS1YajZtSzlXd0Q4d0x1Q0pKY0VnQkticU5Bd2R6MHlzYlZOTFRNbjRhZGxBOE5zeU9IV0d3bk0yQWNNY3QxZG93Ty1nM2t0TG9mQmdoRVBSYWJkTkRxMmU5c1hmM3VEV2VqSVg3TXZxbHFkaVFYSm9nMVFiQ2ltbjFaMmdNbktXRHRMWm8wdlRPOTE2TE1FLW1yZmd0SEhYRkxzVm1Ield2S3dr?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Reshoring and supply chain resilience in the British automotive sector",
-     "date": "2026-12-13",
-     "source": "Business Matters",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXpmTjFoYUpTTmYyTnR4eTVzWTBXczNCOWRwVGppY2FxTE1VTEZIT0ZkZldHRG4zUm9lVms2WmVoZU1xcjJva2hTMjJJZnpKRDVoMUQ5MWtwTGFrWFVNalhVcGl2VXBMamFEdHJ5cndrN1FLcEhZS2ppLVp4SUVCdV9BaXZ6b2RJUDNVWHFGdWtZWEF3RkVRb0JR?oc=5"
     },
     {
      "kind": "story",

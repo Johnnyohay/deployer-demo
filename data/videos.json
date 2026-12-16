@@ -1,12 +1,92 @@
 [
  {
+  "id": "Ze1fLFwiJ78",
+  "title": "FreightWaves Today | December 16",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-16T19:30:30+00:00",
+  "short": false,
+  "views": 7,
+  "desc": "Which industries are driving record rail demand, and how can better weather forecasting protect your supply chain?"
+ },
+ {
+  "id": "GtLEEWkaVLY",
+  "title": "Why Daily Weather Forecasts Are Failing Truckers",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-16T18:59:12+00:00",
+  "short": false,
+  "views": 9,
+  "desc": "Standard weather forecasts fail logistics operations because average conditions do not reflect route-level risk. WeatherOptics Co-Founder Jared Goldberg breaks down how route-specific data and AI-driven forecasting prevent costly delays and protect carrier margins."
+ },
+ {
+  "id": "vqa1wXUoWXY",
+  "title": "LA Import Surge in December Could Stretch Peak Into Q1",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-16T18:57:17+00:00",
+  "short": false,
+  "views": 8,
+  "desc": "LA import demand is still hot in December, and that’s not normal. Bookings into Los Angeles and Long Beach are running above last year, Southern California truckload rejections have roughly doubled, and rail is taking the overflow."
+ },
+ {
+  "id": "rQwn3SRHVjw",
+  "title": "Railcar Shortage Ahead? 200,000 Old Cars Face Replacement",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-16T18:56:41+00:00",
+  "short": false,
+  "views": 12,
+  "desc": "Rail freight is surging, but the railcar replacement math is getting tight. TrinityRail says about 200,000 railcars are 40+ years old, while the industry expects only 30,000-35,000 new builds in 2027."
+ },
+ {
+  "id": "eqanzuRtK0s",
+  "title": "FreightWaves Today | December 16",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-16T17:02:29+00:00",
+  "short": false,
+  "views": 98,
+  "desc": "How can motor carriers turn better data into stronger profitability? On this episode of Sense Per Mile, hosts Thom Albrecht and Karen Smerchek welcome Chris Henry, president of KSM Transport Advisors, now rebranded as Freight Math, to discuss how carriers can evaluate their…"
+ },
+ {
+  "id": "AftGcwNkXhE",
+  "title": "How Carriers Can Improve Profitability Through Better Freight Data & Pricing",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-16T16:30:31+00:00",
+  "short": false,
+  "views": 12,
+  "desc": "How can motor carriers turn better data into stronger profitability? On this episode of Sense Per Mile, hosts Thom Albrecht and Karen Smerchek welcome Chris Henry, president of KSM Transport Advisors, now rebranded as Freight Math, to discuss how carriers can evaluate their…"
+ },
+ {
+  "id": "9Q0tzhRZUmo",
+  "title": "Trimble’s $2.2B Freight Tech Sale, $200M Stolen NVIDIA Chips & ELD Crackdown | Morning Minute",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-16T14:00:28+00:00",
+  "short": false,
+  "views": 132,
+  "desc": "In today’s FreightWaves Morning Minute, industrial tech giant Trimble announces a $2.2 billion divestiture of its transportation and logistics division in two separate private equity deals, reshaping the freight software landscape ahead of an expected first-half 2027 close."
+ },
+ {
+  "id": "wCKBgJttM1Y",
+  "title": "FreightWaves Today | December 15",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-16T06:23:03+00:00",
+  "short": false,
+  "views": 326,
+  "desc": "American trucking survived the freight recession, brutal operating costs and years of financial bloodletting."
+ },
+ {
   "id": "TmrYs58GTDU",
   "title": "FreightWaves Today | December 17",
   "channel": "FreightWaves",
   "topic": "tradepolicytariffs",
   "d": "2026-12-15T19:30:27+00:00",
   "short": false,
-  "views": 105,
+  "views": 245,
   "desc": "Tender rejections are heading into the last two weeks of December from their highest starting point in four years, while spot rates keep climbing even as diesel falls."
  },
  {
@@ -16,7 +96,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-15T19:01:25+00:00",
   "short": false,
-  "views": 71,
+  "views": 125,
   "desc": "AI in freight is moving faster than operations can absorb it. Lean Solutions CTO Alfonso Quijano breaks down why companies are spending hard on AI but still missing ROI."
  },
  {
@@ -26,7 +106,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-15T19:01:09+00:00",
   "short": false,
-  "views": 123,
+  "views": 283,
   "desc": "Diesel prices just posted their seventh consecutive weekly drop, falling below $5.05. FreightWaves' John Kingston breaks down what seven straight weeks of double-digit declines mean for fleets, fuel surcharges, and the broader supply chain outlook."
  },
  {
@@ -36,7 +116,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-15T18:56:47+00:00",
   "short": false,
-  "views": 177,
+  "views": 271,
   "desc": "Holiday tender rejections are starting from the highest baseline in four years, signaling a severe capacity squeeze for shippers and rising spot rates. Julie Van de Kamp gives the full SONAR market breakdown to protect your freight strategy before the end of the year."
  },
  {
@@ -46,18 +126,8 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-15T17:43:40+00:00",
   "short": false,
-  "views": 137,
+  "views": 190,
   "desc": "Rail contract rates are projected to jump 8% to 10% in 2027 even as service speeds slow down. Dr. David Correll breaks down the freight rail outlook, tariff pressures, and what shippers need to budget for the upcoming bid cycle."
- },
- {
-  "id": "wCKBgJttM1Y",
-  "title": "FreightWaves Today | December 15",
-  "channel": "FreightWaves",
-  "topic": "tradepolicytariffs",
-  "d": "2026-12-15T17:00:15+00:00",
-  "short": false,
-  "views": 253,
-  "desc": "American trucking survived the freight recession, brutal operating costs and years of financial bloodletting."
  },
  {
   "id": "GTG78PXnFGA",
@@ -66,7 +136,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-15T15:53:19+00:00",
   "short": false,
-  "views": 564,
+  "views": 822,
   "desc": "American trucking survived the freight recession, brutal operating costs and years of financial bloodletting."
  },
  {
@@ -76,7 +146,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-15T15:50:25+00:00",
   "short": false,
-  "views": 125,
+  "views": 166,
   "desc": "Driver pay ads promise six figures, but the median reality is just $58,000. Brian Helton of Mercer Transportation breaks down the real numbers every owner-operator needs to know before signing a lease purchase or running spot market freight."
  },
  {
