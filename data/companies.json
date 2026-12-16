@@ -27,7 +27,7 @@
     "aliases": [
       "WMT"
     ],
-    "latest": "2026-12-14: Walmart sued for allegedly keeping $3B in tariff refunds from customers"
+    "latest": "2026-12-15: Walmart’s $2.9 billion tariff refund subject of customer lawsuit"
   },
   {
     "id": "maersk",
@@ -204,7 +204,7 @@
     ],
     "about": "Political party in the U.S. context (as referenced in trade war discussions) influencing trade policy and tariff debates.",
     "aliases": [],
-    "latest": "2026-12-11: Tariff Power Sits With Congress as Courts Test Presidential Limits",
+    "latest": "2026-12-15: Tariff Refunds to Consumers: What Congress Needs to Investigate",
     "addedAt": "2026-11-05T16:33:20.336Z"
   },
   {
@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-12-13: Canada seals India trade deal after China outreach, as Trump tariff threat looms",
+    "latest": "2026-12-16: China has been prepping for a full-blown trade war with the US, says Economist Andy Xie",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-12-14: Global Natural Gas Prices Extend Slide as LNG Supplies Swell, Winter Demand Falters",
+    "latest": "2026-12-15: Rising US LNG Supply Sinks European Natural Gas to 2-Month Low as Asia Premium Holds",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -796,5 +796,19 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-15T08:26:50.496Z"
+  },
+  {
+    "id": "voc-port",
+    "name": "VOC Port",
+    "kind": "port",
+    "type": "Port",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "about": "A major port operator in India investing billions in expanding its container terminal infrastructure to boost logistics capacity.",
+    "aliases": [],
+    "latest": "2026-12-15: VOC Port to invest ₹5.17 billion in third container terminal",
+    "addedAt": "2026-12-16T05:11:34.249Z"
   }
 ]

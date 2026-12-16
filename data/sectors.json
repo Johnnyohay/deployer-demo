@@ -2,18 +2,18 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "Congress is actively exploring legislative paths to repeal Trump's tariffs while courts continue testing the president's authority; the US trade deficit hit a post-tariff high driven by AI infrastructure buildout, and new probes are opening into imported batteries. Meanwhile, the US signed a $500 billion trade deal with India targeting textiles, drugs, and farm exports, though terms remain unclear, while also moving toward a tariff-cutting deal with Vietnam to avoid a 35% levy. Canada secured an India trade deal with farm concessions after China outreach, but a US-Mexico deal remains unlikely at the G20 summit.",
-    "money": "Costco is directing the majority of its $489 million refund pool directly to members via price cuts rather than profits, while Walmart faces a fresh lawsuit over allegedly keeping $2.9 billion in tariff refunds from customers. Best Buy and TJX have also received tariff refunds, though specific allocation details for these companies remain undisclosed.",
-    "watch": "Monitor whether Congress passes legislation to repeal tariffs before major retailers deplete their refund pools and observe if the US Supreme Court's recent turn-down of the Apple Watch import ban case signals broader shifts in trade enforcement. Watch how new drone tariff rules might impact defense contractors like AeroVironment as China export volumes rise.",
-    "briefedAt": "2026-12-15T08:16:18.885Z"
+    "state": "Congress is investigating whether to repeal Trump's tariffs while courts test the president's authority; the US trade deficit reached a post-tariff high fueled by AI infrastructure, and new probes target imported batteries. The US signed a $500 billion trade deal with India targeting textiles, drugs, and farm exports, though terms remain unclear, and concluded talks to cut tariffs on goods from Vietnam to avoid a 35% levy. Meanwhile, Mexico left the G20 summit without a US trade deal due to tariff pressures, and China is reportedly prepping for a full-blown trade war.",
+    "money": "Walmart faces a lawsuit over allegedly keeping $2.9 billion in tariff refunds from customers, while Costco directs its $489 million refund pool directly to members via price cuts; Best Buy and TJX have also received undisclosed tariff refunds.",
+    "watch": "Monitor whether Congress passes legislation to repeal tariffs before major retailers deplete their refund pools and observe if the US Supreme Court's recent turn-down of the Apple Watch import ban case signals broader shifts in trade enforcement. Track how new drone tariff rules might impact defense contractors like AeroVironment as China export volumes rise.",
+    "briefedAt": "2026-12-16T04:58:23.342Z"
   },
   {
     "id": "logisticsfreightrates",
     "heat": 2,
-    "state": "Global port congestion remains at near-pandemic levels, with critical bottlenecks at UK, Durban, Karachi, Cochin, and MICT yards risking reefer shutoffs before Christmas. Major lines including Hapag-Lloyd, MSC, and Maersk are diverting calls to Liverpool amid UK pressure, while Yemen's Houthis have reached a strategic island blocking vital shipping lanes. Container rates are diverging as freight costs strain holiday deliveries, yet futures signal a potential February collapse despite recent surges.",
+    "state": "Global port congestion remains near-pandemic levels, with critical bottlenecks at UK, Durban, Karachi, Cochin, and MICT yards risking reefer shutoffs before Christmas. Major carriers Hapag-Lloyd, MSC, and Maersk are diverting calls to Liverpool amid UK pressure, while Yemen's Houthis have blocked a vital shipping lane. Container rates are diverging as freight costs strain holiday deliveries, yet futures signal a potential February collapse despite recent surges.",
     "money": "Shipping lines are winning the near-term rate rally; Höegh Autoliners posted a prorated net rate of $81.1 per CBM in November, and Yang Ming reported revenue up 66% year-on-year to NT$21.17 billion. These carriers are absorbing costs passed to retailers like Williams-Sonoma via higher expedited shipping fees.",
     "watch": "The Panama Canal drought is creating signs of sharp freight rate hikes if water levels drop further, threatening the predicted February container rate collapse. Institutions note increased difficulty in forecasting 2027 trends as container rates diverge amid strained holiday deliveries.",
-    "briefedAt": "2026-12-15T08:23:42.962Z"
+    "briefedAt": "2026-12-16T05:02:04.416Z"
   },
   {
     "id": "retailinventorystockouts",
@@ -50,10 +50,10 @@
   {
     "id": "portactivityinfrastructu",
     "heat": 2,
-    "state": "Global port congestion persists at near-pandemic levels, with import cargo volumes defying forecasts to extend peak season pressure. Major carriers like Hapag-Lloyd, MSC, and Maersk are diverting calls to Liverpool due to UK delays, while South Africa's Durban port continues to drive a local warehouse boom as container terminal operations remain strained.",
-    "money": "Adani Ports is winning with cargo volume rising 33% year-over-year to 138.1 MMT, and Yang Ming is capturing record November revenue of NT$21.17 billion driven by US Section 301 tariffs and congestion.",
-    "watch": "Monitor the completion of Shanghai's 1.4 million TEU expansion and whether VOC Port Authority's ₹517 crore investment in a third terminal at Berth No. 7 alleviates Indian port bottlenecks before they cascade into global supply shocks.",
-    "briefedAt": "2026-12-15T08:19:48.537Z"
+    "state": "Global port congestion remains at near-pandemic levels, with import cargo volumes defying forecasts to extend peak season pressure. Major carriers including Hapag-Lloyd, MSC, and Maersk are diverting calls to Liverpool due to UK delays, while South Africa's Durban port continues driving a local warehouse boom as container terminal operations remain strained. In India, VOC Port Authority is investing ₹517.19 crore to develop a third container terminal at Berth No. 7, and a dedicated terminal at Paradip aims to arrest cargo migration to other ports.",
+    "money": "Yang Ming is capturing record November revenue of NT$21.17 billion driven by US Section 301 tariffs and congestion, while Adani Ports continues winning with cargo volume rising 33% year-over-year to 138.1 MMT.",
+    "watch": "Monitor the completion of Shanghai's 1.4 million TEU expansion and whether VOC Port Authority's new terminal alleviates Indian port bottlenecks before they cascade into global supply shocks.",
+    "briefedAt": "2026-12-16T05:00:49.849Z"
   },
   {
     "id": "freightlinesshipping",
@@ -66,17 +66,17 @@
   {
     "id": "regionalsupplychains",
     "heat": 2,
-    "state": "Domestic production is expanding in Ukraine, Kyrgyzstan, Nepal, Tajikistan, and the Philippines, yet energy shortages persist in Albania, Armenia, and the UK where local output has fallen. US polysilicon faces trade protection hurdles, SK Hynix abandoned its $45 billion NY chip plan due to export curbs, while Nox Metals secured $64 million for US metal reshoring; Bachem's pharma efforts face tariff questions, and ES Foundry achieved a domestic polysilicon milestone despite tariffs.",
-    "money": "Nox Metals leads capital inflows at $64 million for US metals reshoring, contrasting with SK Hynix losing its $45 billion NY bid and ES Foundry hitting a domestic polysilicon milestone despite tariffs.",
-    "watch": "US election outcomes on strategic tariffs will dictate nearshoring factory growth rates, and ASEAN steel chain localization success by Q2 2027 will determine regional resilience costs.",
-    "briefedAt": "2026-12-14T02:29:35.442Z"
+    "state": "Domestic production is expanding in Ukraine, Kyrgyzstan, Nepal, Tajikistan, and the Philippines, yet energy shortages persist in Albania, Armenia, and the UK where local output has fallen. US polysilicon faces trade protection hurdles, SK Hynix abandoned its $45 billion NY chip plan due to export curbs, while Nox Metals secured $64 million for US metal reshoring; Bachem's pharma efforts face tariff questions, and ES Foundry achieved a domestic polysilicon milestone despite tariffs. Tajikistan increased wheat imports and the Philippines increased dairy and corn imports despite growth in domestic production.",
+    "money": "Nox Metals leads capital inflows at $64 million for US metals reshoring, contrasting with SK Hynix losing its $45 billion NY bid and ES Foundry hitting a domestic polysilicon milestone despite tariffs. Bachem is evaluating if pharma reshoring alone can secure supply chains against tariff impacts.",
+    "watch": "US election outcomes on strategic tariffs will dictate nearshoring factory growth rates, and ASEAN steel chain localization success by Q2 2027 will determine regional resilience costs. Daifuku's warehouse automation plans and the US $1bn steel import bill may further pressure domestic production incentives.",
+    "briefedAt": "2026-12-16T04:59:38.001Z"
   },
   {
     "id": "retailstrategypricing",
     "heat": 2,
-    "state": "Retail pricing power is shifting from logistics to manufacturing constraints, with LTL carriers securing a 72% price increase and global manufacturing projected for its best year since 2021 despite persistent shortages. While EU steelmakers gain margins via trade curbs backed by J.P. Morgan and HRC mills firm up prices due to limited supply alternatives, the restaurant sector faces rising freight costs that are reshaping supply chain collaboration strategies.",
-    "money": "Manufacturers with constrained supply chains are winning pricing battles, evidenced by SanDisk's tight NAND demand and EU steelmakers' margin growth, whereas carriers like ChronoScale locked in massive increases on existing capacity to protect revenue.",
-    "watch": "Monitor whether the 57.5% SME cost pass-through rate translates into broader retail price hikes as tariffs raise pressure on food stocks, and observe if ASML's inability to scale AI machine production limits further semiconductor pricing power.",
-    "briefedAt": "2026-12-13T02:37:05.729Z"
+    "state": "Manufacturing and logistics constraints are driving pricing power, with ChronoScale securing a 72% price increase on existing GPU capacity through an 18-month contract extension. Simultaneously, EU steelmakers backed by J.P. Morgan are maintaining margins via trade curbs while HRC mills firm prices due to limited supply alternatives. In retail, White Dove is expanding independent strategy with mattress collections and Myer is launching a multi-million-dollar Sydney Beauty Hall, though Home Depot faces leadership shake-ups.",
+    "money": "Manufacturers with constrained supply chains are winning pricing battles, evidenced by SanDisk's tight NAND demand, EU steelmakers' margin growth, and ChronoScale's massive capacity hikes. Conversely, carriers like ChronoScale are locking in increases to protect revenue while food stocks gain leverage as tariffs raise cost pressure.",
+    "watch": "Monitor whether the 57.5% SME cost pass-through rate translates into broader retail price hikes as tariffs strain food stocks, and observe if ASML's inability to scale AI machine production limits further semiconductor pricing power.",
+    "briefedAt": "2026-12-16T05:03:18.107Z"
   }
 ]

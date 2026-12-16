@@ -1,12 +1,102 @@
 [
  {
+  "id": "TmrYs58GTDU",
+  "title": "FreightWaves Today | December 17",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-15T19:30:27+00:00",
+  "short": false,
+  "views": 105,
+  "desc": "Tender rejections are heading into the last two weeks of December from their highest starting point in four years, while spot rates keep climbing even as diesel falls."
+ },
+ {
+  "id": "AtKqAAxujyY",
+  "title": "AI in Freight: Why ROI Still Isn’t Showing Up",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-15T19:01:25+00:00",
+  "short": false,
+  "views": 71,
+  "desc": "AI in freight is moving faster than operations can absorb it. Lean Solutions CTO Alfonso Quijano breaks down why companies are spending hard on AI but still missing ROI."
+ },
+ {
+  "id": "1BP4vzpe7VQ",
+  "title": "Diesel Drops 7 Weeks Straight: What It Means",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-15T19:01:09+00:00",
+  "short": false,
+  "views": 123,
+  "desc": "Diesel prices just posted their seventh consecutive weekly drop, falling below $5.05. FreightWaves' John Kingston breaks down what seven straight weeks of double-digit declines mean for fleets, fuel surcharges, and the broader supply chain outlook."
+ },
+ {
+  "id": "3q0SAGHWK6Y",
+  "title": "Holiday Capacity Squeeze: Tender Rejections Hit 4-Year Highs",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-15T18:56:47+00:00",
+  "short": false,
+  "views": 177,
+  "desc": "Holiday tender rejections are starting from the highest baseline in four years, signaling a severe capacity squeeze for shippers and rising spot rates. Julie Van de Kamp gives the full SONAR market breakdown to protect your freight strategy before the end of the year."
+ },
+ {
+  "id": "giya2z4IqYE",
+  "title": "Rail Rates Up 10%? The 2027 Freight Market Warning",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-15T17:43:40+00:00",
+  "short": false,
+  "views": 137,
+  "desc": "Rail contract rates are projected to jump 8% to 10% in 2027 even as service speeds slow down. Dr. David Correll breaks down the freight rail outlook, tariff pressures, and what shippers need to budget for the upcoming bid cycle."
+ },
+ {
+  "id": "wCKBgJttM1Y",
+  "title": "FreightWaves Today | December 15",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-15T17:00:15+00:00",
+  "short": false,
+  "views": 253,
+  "desc": "American trucking survived the freight recession, brutal operating costs and years of financial bloodletting."
+ },
+ {
+  "id": "GTG78PXnFGA",
+  "title": "TRUCKING’S NEXT BOOM: WHO GETS RICH & WHO GETS BOUGHT?! | BRAKE CHECK",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-15T15:53:19+00:00",
+  "short": false,
+  "views": 564,
+  "desc": "American trucking survived the freight recession, brutal operating costs and years of financial bloodletting."
+ },
+ {
+  "id": "F8as_VmXdUI",
+  "title": "The Truth About Owner-Operator Pay in 2026",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-15T15:50:25+00:00",
+  "short": false,
+  "views": 125,
+  "desc": "Driver pay ads promise six figures, but the median reality is just $58,000. Brian Helton of Mercer Transportation breaks down the real numbers every owner-operator needs to know before signing a lease purchase or running spot market freight."
+ },
+ {
+  "id": "mFLrQYm4Fqo",
+  "title": "Why 2027 Is Make or Break for Trucking Fleets",
+  "channel": "FreightWaves",
+  "topic": "logisticsfreightrates",
+  "d": "2026-12-15T15:37:12+00:00",
+  "short": false,
+  "views": 433,
+  "desc": "Heniff Transportation CEO Bob Heniff joins Brake Check to break down the real state of trucking capacity, 2027 freight rate forecasts, and why carrier survival comes down to knowing your numbers."
+ },
+ {
   "id": "5ST9MNBOw2M",
   "title": "FreightWaves Today | December 14",
   "channel": "FreightWaves",
   "topic": "tradepolicytariffs",
   "d": "2026-12-15T06:37:10+00:00",
   "short": false,
-  "views": 415,
+  "views": 574,
   "desc": "What does a turnaround CEO check first when he walks into a carrier that is running out of cash? Ken Eggen started as a trailer mechanic in 1987 and has since run fleets and stepped in as interim leadership when companies were in trouble."
  },
  {
@@ -16,7 +106,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-14T19:30:11+00:00",
   "short": false,
-  "views": 203,
+  "views": 318,
   "desc": "Should a freight broker be liable for double brokering it didn't know about? FreightWaves Today for Monday, December 14, 2026 looks at the aftermath of the nearly $400 million TQL verdict, the FMCSA's chain of custody proposal, and what both mean for brokers, carriers, and…"
  },
  {
@@ -26,7 +116,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-14T18:46:16+00:00",
   "short": false,
-  "views": 300,
+  "views": 483,
   "desc": "Brokers just lost a key legal defense after the Supreme Court's Montgomery ruling, opening the door to massive liability risks. Legal expert Doug Marcello breaks down what this means for freight brokers, FMCSA's broker transparency proposals, and how to protect your business now."
  },
  {
@@ -36,7 +126,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-14T18:30:09+00:00",
   "short": false,
-  "views": 401,
+  "views": 491,
   "desc": "Record rail volumes are building as truckload capacity tightens and rates stay elevated. Tender rejections are up, the NTI is near its high, and shippers are saving 31% by moving freight intermodal instead of truckload."
  },
  {
@@ -46,7 +136,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-14T17:53:24+00:00",
   "short": false,
-  "views": 122,
+  "views": 163,
   "desc": "Driver verification is becoming a broker requirement, not a nice-to-have. ReadyApp CEO Jonathan Vogt explains how a driver passport could speed hiring, organize CDL and medical docs, and help brokers verify who is actually behind the wheel."
  },
  {
@@ -56,7 +146,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-14T17:08:59+00:00",
   "short": false,
-  "views": 385,
+  "views": 441,
   "desc": "Truckload spot rates are sitting at $3.79 per mile and could break the all-time NTI record of $3.80 this weekend."
  },
  {
@@ -1386,7 +1476,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-11-19T16:36:22+00:00",
   "short": false,
-  "views": 211,
+  "views": 213,
   "desc": "The team looks at the past, present and future of a retail model that has long been a fixture of the season."
  },
  {

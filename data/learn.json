@@ -381,6 +381,13 @@
     },
     {
      "kind": "story",
+     "title": "Rising US LNG Supply Sinks European Natural Gas to 2-Month Low as Asia Premium Holds",
+     "date": "2026-12-15",
+     "source": "Natural Gas Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZno0RDE2amQ5cXAyZEtVWU00a01jTnplYXRuM2xMdXkydFZtYWphWE5XSE9rb20xWUhYOE9LaVJJY2ozSVJ0eEp4YjBtZ2pzOXlDMlpEaUJBMmdJRXBuc1liZGxoWExtTThmeUhRZkljeGVvVEVuOXB4NmZON01VUmg2M0FLb3Q3WFlYcURiN0FrcFBuY2xVSkJJX1FxdDAzXzJPX21jYTUwUjRHN0ZLQlZGREU5TG9BTmc?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Global Natural Gas Prices Extend Slide as LNG Supplies Swell, Winter Demand Falters",
      "date": "2026-12-14",
      "source": "Natural Gas Intelligence",
@@ -395,40 +402,37 @@
     },
     {
      "kind": "story",
-     "title": "Natural Gas Rally Hits Wall of Supply",
-     "date": "2026-12-14",
-     "source": "Natural Gas Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rTnZPZ0dLVXpObDAxaGlwMUE5T1RHUndmWEVHNWJzQ2JVMXE4c3BWZUwtajRXLUQ3RTduMmp1UjV4a1RmME9oVlFGeFpkRF9TUkx0MnhXLUZzQ0hkdDZpb0hQazNEdDF0bmdTZE1pUkRMMWZiNEM0czdBTQ?oc=5"
-    },
-    {
-     "kind": "story",
      "title": "The effects of commodity price shocks and cycles on fiscal policy in commodity exporters",
      "date": "2026-12-12",
      "source": "CEPR",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWGFaOGNmU2ZuTlJuTW52NWVxN05ITmEzMGRaSzNGWFFvMnQwUkFETkR0eC1MY0FJTkhZRGkxS05WQ0l2STJxYUVLOFVEVHAtOGxybW9RNUtqLUczcVFhQzlfR2MwVG1rYXFTd2NQVlpjdlljRUljTG4xd2d1X19pNVM4bUludFp0eXdoRTJMcmVudkxaMGVzaWJzcFhPckk2MlN1aXVoU29XUQ?oc=5"
     }
    ],
-   "lesson": "Supply shocks rarely arrive as isolated events; they ripple through your retail margins before you see the cash register change. To predict this, you must link raw material drivers to financial instruments like commodity hedging. This strategy involves using futures contracts to offset potential losses in prices of materials such as oil or copper.\n\nConsider iron ore and grain trade. When global demand shifts, these commodities move together. Recent reports show weak consumer demand partially mitigating inflation from transport delays, yet core inflation remained elevated due to energy price lags [Global Trade Outlook and Statistics April 2024, p. 8]. This lag means your utility bills rise before spot prices reflect the full market impact.\n\nThe energy transition is a key driver here. It boosts demand for bulk carriers delivering metals like chromium and cobalt [Review of maritime transport 2024: Navigating maritime chokepoints, p. 61]. As developing economies grow closer to global markets, their trade structures differ from developed ones, altering raw material flows [Review of maritime transport 2024: Navigating maritime chokepoints, p. 22].\n\nLook at the recent SHFE copper price spread shooting up while spot premiums lowered. This signals a specific market stress where futures are pricing in future scarcity before physical delivery occurs [Recent stories]. Similarly, natural gas supply associations lobbying for significant subsidies indicates structural support needed to stabilize these volatile inputs [Recent stories]. Even if Pennsylvania production dips temporarily, a supply surge looms due to regional dynamics [Recent stories].\n\nYou must anticipate hedging needs when grain reports show price volatility despite moderate demand [Recent stories]. If you ignore the lag between energy prices and consumer bills, your margin erosion will be sudden. Use futures to lock in costs now, not when the shock hits your warehouse.",
+   "lesson": "You can now trace raw material jumps to margin erosion by understanding Commodity Hedging. This is using financial tools to offset losses when prices fall or rise unexpectedly. Without hedging, a sudden drop in iron ore prices could wipe out your profit from selling steel appliances.\n\nConsider LNG, Natural gas cooled for transport, which acts like oil but burns cleaner. Recent stories show US LNG supply sinking European demand while Asia premiums hold. This disconnect means European retailers might face higher heating costs if they lack long-term contracts.\n\nIron Ore and Grain Trade drive inflation lags. Global Trade Outlook notes energy prices hit consumers late, often after core inflation peaks [Global Trade Outlook and Statistics April 2024, p. 8]. When Permian supply surges locally, it squeezes Houston Ship Channel prices, showing how regional shocks ripple globally.\n\nWeak consumer demand mitigates some transport delays, but safety stocks are key [Global Trade Outlook and Statistics April 2024, p. 39]. If you hold too much grain inventory during a price spike, your margins collapse once the market corrects. You must anticipate these cycles before competitors react to news like rising US LNG supply or global gas price slides.",
    "check": [
     {
-     "q": "What is commodity hedging and why does it matter for retail margins?",
-     "a": "It uses financial instruments to offset raw material price losses, protecting margins before physical supply shocks occur."
+     "q": "What is Commodity Hedging and why does it matter for retail margins?",
+     "a": "It uses financial instruments to offset raw material price losses, protecting profit from unexpected jumps or drops."
     },
     {
-     "q": "How do energy prices affect consumer inflation differently from other goods?",
-     "a": "Energy prices act with a lag, appearing on utility bills later than initial market price increases."
+     "q": "How do recent LNG stories illustrate supply-demand disconnects?",
+     "a": "US supplies are sinking European demand while Asia premiums remain high, creating regional price volatility."
     },
     {
-     "q": "Which metals are expected to see increased demand due to the energy transition?",
-     "a": "Metals like chromium and cobalt used in clean energy technologies will see higher bulk carrier demand."
+     "q": "Why did energy prices appear to act with a lag for consumers?",
+     "a": "Price increases only appeared on utility bills later than the initial market shifts indicated."
+    },
+    {
+     "q": "What role do safety stocks play during supply chain disruptions?",
+     "a": "Moderate demand and existing safety stocks can partially mitigate inflationary pressures from transport delays."
     }
    ],
    "ask": [
-    "How would you structure a hedging strategy if copper spot premiums drop while futures rise?",
-    "What specific grain price signals should trigger an inventory review this quarter?",
-    "Can you map the developing economy trade structures mentioned to your key supplier regions?"
+    "How would you structure a hedging strategy for your winter heating inventory given current LNG trends?",
+    "What signals in the grain trade suggest we should reduce our safety stock levels soon?",
+    "If Permian supply continues to surge, how might that impact your Houston-based logistics costs?"
    ],
-   "writtenAt": "2026-12-06T16:22:41.910Z",
+   "writtenAt": "2026-12-16T05:12:46.156Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -585,6 +589,13 @@
     },
     {
      "kind": "story",
+     "title": "Commentary: Huawei bakes five-layer AI cake, but chip supply runs short",
+     "date": "2026-12-16",
+     "source": "digitimes",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbklGaWlEVElkUmpYaUJWUmtjNGl3LXBqcVhCdnlyWmtXRFZESWRrWjUtSjJ6R1NBODhVdDNpekhfdHhjOTlKaUJWMjVjNG9xVEs2a3VMckJzWWR2amFpYnFURE5iWVk4eUoxMVBsZTlzU2ptZ2haUlo4aVh6ZGdtelBnZW5QUUd4SVJzM0VB?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "USTR Raises Concerns Over Korean Auto and Chip Supply Chains",
      "date": "2026-12-14",
      "source": "Businesskorea",
@@ -596,13 +607,6 @@
      "date": "2026-12-14",
      "source": "ISS Africa",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXhsRDNKZWNIM0VPb3NtR1ZFRUtzUE5vWWlwWEFzRW9lbzJXRWF6cF9IUWpHUGNZRlRpdHNEUWVoSjB0NG54REkzTmN6akdqdUp2U3J0MWxUMGJqVFBvZk1VQ1k0dEhZZUpEUHlCZnBvQzZ3ejdXTC1pU1BuQTdSR25VamRybW01cmd4RDVvZjV5R1BadHJfN1RrN3Q5NFJN?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Beth Kindig Flags A ‘Buying Spree’ At NVDA’s 13-Year Valuation Low — Nomura Sees 52% AI Chip Supply Surge In 2027",
-     "date": "2026-12-14",
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXJxOFQxbFphTmZobmxSelpTYS1wQUFuZERJbkk2M0FlQzBKaUh6UG16ejVEMmZKbkExZThTZWJXbFdIeklheUdycWxLX2FDaGNOWWtreExIdEpLUTlYSV9oZW1wYjFrZklaVmdvTFBTZWlzaGZYdmExb3pKWF9aNV9mY2RFczdqaTJnRW1oSGZOall5aU9WamkxYw?oc=5"
     },
     {
      "kind": "story",
@@ -693,24 +697,24 @@
     },
     {
      "kind": "story",
+     "title": "Sportsman's Warehouse Holdings, Inc. Enters into Merger Agreement with Great Outdoors Group, LLC for $3.05 per Share",
+     "date": "2026-12-15",
+     "source": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR3M3U1JTV09PVmJTNlBBVkVhbFhXR2pKbE1GY1ZQTW1xY2lZMGpsdE1HSHJ5VGNrMWNFLTBoenNJZUZQUlhsZ0pHWDhWSVpHaXVzWHNSYllTSVJnV1VVSGhDRVdWSGFGQk1IQVZSSGlKUzdGbTQteE45dXFad0lIaUIyOG5NdnZpVEJxRWRlam9EaU1lRHI0NDcwQ29HQXh4ZWVhR2FTRVozU0VNM2VkaUNGNVJ5YlBGb0E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Mayer Brown advises Deret Group on the acquisition by GEODIS of the majority of its transport and logistics operations",
+     "date": "2026-12-15",
+     "source": "Mayer Brown",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQckNJR0NzWkE0MVZfR0M4RDUtNjFIcHNFUEJPS2NWM3EwRzhIbnZiZmtWUEMtVFVoVllKMy1TVEM0VVIxSlJpTm8xZHN4alY2LWFsbnBaSE9hZ1ZqbkJUenJuY2lwZFpJa2g4akQ4a0NING1NTGdhYVVlR090UE0yejFESVhNM1FuaXZ0SjIzLVNmMF9XdzZCVzB5d1dSb0pMbWVDZjBjTlN5N214OGt4X1ZZZno3SWVvY3pqU3dBbVhHM05TV0hBRTYyaEQwQmlQTU1DcWp0SncxX0tvZUljTXl2NERFSlJCTm9mdXRUWmU2RW8?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
      "date": "2026-12-11",
      "source": "FreightWaves",
      "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help"
-    },
-    {
-     "kind": "story",
-     "title": "Trustees approve named professorships and headships, distinguished professor, SIS/SLC merger, resolutions of appreciation and naming, and contract extension for Coach Painter",
-     "date": "2026-12-11",
-     "source": "Purdue University",
-     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOTllVR0VPaHRyOXVMaS1fTUNJSTZRVlZWaTVTLUI5MVJCVEZEYl9ncm0xM1Rya1Z6WEZaSUhrR0FVcDRocVVKMWVDSXZZSWdGNEpRRVBkZll5bE93MWlNQ21FSEhQaEM3aVcyanByVGFYeUNjaE9NeXEza1J5d3FXemNNa1pXdjBMb1M0UTJQamF6czFwc2hZZUpScWxTQ2pidnlab3l1dFJaNDNsUGI1QlhXaTNEYllmR0NwUVp0c2doZ29YV3lrc3dScVJZM1ZjYWNGMDdocFV5NUp4REFkOWhHQ3B1M0NnTE02UHZRY0F6VWJjTnlPaEVuNXQzUlZ1b0ZDWHV5bE94T19PT2w3TE5hNWx1RFZiT2ZNYWVleFZVMTdvRWtFel9ISDVtSHNBUk1fbw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Southport Acquisition Corp. II Cl. A (PORT) Stock Price Today - The Wall Street Journal",
-     "date": "2026-12-10",
-     "source": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAwVlZnWWMzbXgzYmtMNDZ1Nm1kdU5pZVprbm5mbkUtZ05GZm8ycDVUOHlCWTB1VFNZS2dlVXlVTXlIeWtRMkNFZFR3bWpqQl9PcnpNaQ?oc=5"
     },
     {
      "kind": "story",

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-16",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "29 new stories since the last brief. The busiest areas: trade policy & tariffs and port activity & infrastructure.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Walmart’s $2.9 billion tariff refund subject of customer lawsuit",
+      "what": "Walmart’s $2.9 billion tariff refund subject of customer lawsuit",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261215-walmart-s-2-9-billion-tariff-refund-subject-of-cus"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Exports affected as port congestion continues",
+      "what": "Exports affected as port congestion continues",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261215-exports-affected-as-port-congestion-continues"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "Rising US LNG Supply Sinks European Natural Gas to 2-Month Low as Asia Premium Holds",
+      "what": "Rising US LNG Supply Sinks European Natural Gas to 2-Month Low as Asia Premium Holds",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261215-rising-us-lng-supply-sinks-european-natural-gas-to"
+    },
+    {
+      "tag": "Strategic Partnerships & M&A",
+      "h": "Sportsman's Warehouse Holdings, Inc. Enters into Merger Agreement with Great Outdoors Group, LLC for $3.05 per Share",
+      "what": "Sportsman's Warehouse Holdings, Inc. Enters into Merger Agreement with Great Outdoors Group, LLC for $3.05 per Share",
+      "you": "Major deals often signal shifts in supply capability or new market access.",
+      "ref": "u-20261215-sportsman-s-warehouse-holdings-inc-enters-into-mer"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "Commentary: Huawei bakes five-layer AI cake, but chip supply runs short",
+      "what": "Commentary: Huawei bakes five-layer AI cake, but chip supply runs short",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261216-commentary-huawei-bakes-five-layer-ai-cake-but-chi"
+    }
+  ],
+  "watch": {
+    "h": "Brazil Aircraft Tariff Decision",
+    "why": "Around December 20. The US proposal of a 10% duty on Brazilian aircraft imports is anticipated to be finalized around the end of December."
+  },
+  "idea": {
+    "h": "logisticsfreightrates",
+    "why": "Prepare for a 10-15% increase in freight costs between Japan and Europe due to port congestion, which will squeeze margins for retailers relying on just-in-time delivery. Recent reports of stranded boxships in Japanese ports and Suez return-induced European congestion indicate that infrastructure bottlenecks are worsening alongside tariff uncertainty."
+  },
+  "auto": true
+}

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:12:47.148Z",
+ "updatedAt": "2026-12-16T04:57:04.649Z",
  "series": [
   {
    "id": "retail-sales",
@@ -1697,7 +1697,7 @@
     "pct": 6.79
    },
    "notable": null,
-   "fetchedAt": "2026-12-15T08:11:14.733Z"
+   "fetchedAt": "2026-12-16T04:55:59.827Z"
   },
   {
    "id": "retail-inventory-ratio",
@@ -3391,7 +3391,7 @@
     "pct": -2.17
    },
    "notable": null,
-   "fetchedAt": "2026-12-15T08:11:14.733Z"
+   "fetchedAt": "2026-12-16T04:55:59.827Z"
   },
   {
    "id": "import-prices",
@@ -5333,7 +5333,7 @@
     "pct": 9.23
    },
    "notable": null,
-   "fetchedAt": "2026-12-15T08:11:14.733Z"
+   "fetchedAt": "2026-12-16T04:55:59.827Z"
   },
   {
    "id": "deep-sea-freight",
@@ -7187,23 +7187,27 @@
     ],
     [
      "2026-10-01",
-     572.968
+     571.125
+    ],
+    [
+     "2026-11-01",
+     587.672
     ]
    ],
    "latest": {
-    "date": "2026-10-01",
-    "value": 572.968
+    "date": "2026-11-01",
+    "value": 587.672
    },
    "change": {
-    "abs": -0.472,
-    "pct": -0.08
+    "abs": 16.547,
+    "pct": 2.9
    },
    "yoy": {
-    "abs": 152.272,
-    "pct": 36.2
+    "abs": 184.947,
+    "pct": 45.92
    },
    "notable": null,
-   "fetchedAt": "2026-12-15T08:11:14.733Z"
+   "fetchedAt": "2026-12-16T04:55:59.827Z"
   },
   {
    "id": "brent",
@@ -9629,7 +9633,7 @@
     "pct": 60.13
    },
    "notable": null,
-   "fetchedAt": "2026-12-15T08:11:14.733Z"
+   "fetchedAt": "2026-12-16T04:55:59.827Z"
   },
   {
    "id": "imports-china",
@@ -11663,7 +11667,7 @@
     "pct": 36.39
    },
    "notable": null,
-   "fetchedAt": "2026-12-15T08:11:14.733Z"
+   "fetchedAt": "2026-12-16T04:55:59.827Z"
   },
   {
    "id": "imports-mexico",
@@ -13697,7 +13701,7 @@
     "pct": 38.26
    },
    "notable": null,
-   "fetchedAt": "2026-12-15T08:11:14.733Z"
+   "fetchedAt": "2026-12-16T04:55:59.827Z"
   },
   {
    "id": "world-port-traffic",
@@ -13783,11 +13787,8 @@
     "pct": 6.99
    },
    "notable": null,
-   "fetchedAt": "2026-12-14T02:19:43.877Z",
-   "error": "The operation was aborted due to timeout"
+   "fetchedAt": "2026-12-16T04:55:59.827Z"
   }
  ],
- "failed": [
-  "world-port-traffic: The operation was aborted due to timeout"
- ]
+ "failed": []
 }
