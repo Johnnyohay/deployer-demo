@@ -1391,6 +1391,28 @@
     "ref": "u-20261205-geopolitics-projectile-targets-indian-flagged-tank"
   },
   {
+    "id": "c-20270101-us-tariff-policy-and-trade-deals-to-take-shape",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "US tariff policy and trade deals to take shape",
+    "why": "The Outlook '27 report indicates that major US tariff policies and new trade agreements are expected to be finalized by the start of 2027.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261217-outlook-27-insight-us-tariff-policy-trade-deals-to"
+  },
+  {
+    "id": "c-20270101-us-match-act-chip-supply-chain-impact",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "US MATCH Act chip supply chain impact",
+    "why": "The US MATCH Act faces growing opposition in Europe over risks to global chip supply chains, with potential rulings or negotiations expected early in 2027.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261217-us-match-act-faces-growing-opposition-in-europe-ov"
+  },
+  {
     "id": "c-20270103-potential-us-tariff-escalation-targeting-canada",
     "d": "2027-01-03",
     "approx": true,
@@ -1539,6 +1561,17 @@
     "ref": "u-20261130-how-the-bipartisan-permitting-bill-could-drive-up-"
   },
   {
+    "id": "c-20270201-interim-india-us-trade-deal-implementation",
+    "d": "2027-02-01",
+    "approx": true,
+    "title": "Interim India-US trade deal implementation",
+    "why": "The interim India-US trade deal involves a 17% tariff and $500 billion in US goods purchases over five years, with full implementation likely starting early 2027.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261216-interim-india-us-trade-deal-india-to-face-17-tarif"
+  },
+  {
     "id": "c-20270214-eu-import-tariff-proposal",
     "d": "2027-02-14",
     "approx": true,
@@ -1548,6 +1581,39 @@
       "tradepolicytariffs"
     ],
     "ref": "u-20261125-us-proposes-new-15-tariff-on-imports-from-the-eu"
+  },
+  {
+    "id": "c-20270301-trump-administration-tariff-refund-deadline",
+    "d": "2027-03-01",
+    "approx": true,
+    "title": "Trump Administration tariff refund deadline",
+    "why": "Thousands of US firms are still waiting for refunds, suggesting a critical deadline or decision point is approaching in early 2027.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261217-thousands-of-us-firms-are-still-waiting-for-trump-"
+  },
+  {
+    "id": "c-20270301-six-section-301-tariff-probes-open",
+    "d": "2027-03-01",
+    "approx": true,
+    "title": "Six Section 301 tariff probes open",
+    "why": "The Trump Administration has opened six new Section 301 tariff investigations, likely to conclude or produce rulings by the first quarter of 2027.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261217-trump-administration-has-opened-six-section-301-ta"
+  },
+  {
+    "id": "c-20270301-us-china-tariff-truce-deadline-looms",
+    "d": "2027-03-01",
+    "approx": true,
+    "title": "US-China tariff truce deadline looms",
+    "why": "Business US-China trade tensions remain high as a specific tariff truce deadline approaches, likely in early 2027.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261216-business-us-china-trade-tensions-run-high-as-tarif"
   },
   {
     "id": "c-20270331-supply-chain-costs-projected-to-rise-6-7-in-q2-202",
@@ -1560,6 +1626,28 @@
       "geopoliticalsupplyrisks"
     ],
     "ref": "u-20261130-navigating-uncertainty-how-to-improve-supply-chain"
+  },
+  {
+    "id": "c-20270401-global-ocean-freight-rates-decline-forecast",
+    "d": "2027-04-01",
+    "approx": true,
+    "title": "Global ocean freight rates decline forecast",
+    "why": "Analysts predict that global ocean freight rates could decline in 2027, potentially impacting logistics costs and retail pricing strategies.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261217-global-ocean-freight-rates-could-decline-in-2027"
+  },
+  {
+    "id": "c-20270401-us-colombia-trade-deal-easing-tariffs",
+    "d": "2027-04-01",
+    "approx": true,
+    "title": "US, Colombia trade deal easing tariffs",
+    "why": "The US-Colombia trade deal aims to ease tariffs on key exports, with full effects expected by the second quarter of 2027.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261216-us-colombia-tie-up-trade-deal-easing-tariffs-on-ke"
   },
   {
     "id": "c-20270415-ocean-freight-risk-outlook-review",
@@ -1703,6 +1791,17 @@
       "portactivityinfrastructu"
     ],
     "ref": "u-20261130-port-of-walvis-bay-operating-below-container-termi"
+  },
+  {
+    "id": "c-20270501-farglory-free-trade-zone-2027-cargo-volume-target",
+    "d": "2027-05-01",
+    "approx": true,
+    "title": "Farglory Free Trade Zone 2027 cargo volume target",
+    "why": "President Lai Chia-ling stated that Farglory's cargo volume is expected to rise to 932,000 tons in 2027, indicating a specific operational milestone.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "ref": "u-20261216-farglory-free-trade-zone-investment-holding-fy2026"
   },
   {
     "id": "c-20270515-maputo-port-expansion-investment-completion",

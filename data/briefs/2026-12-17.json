@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-17",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "32 new stories since the last brief. The busiest areas: trade policy & tariffs and freight lines & shipping.",
+  "stories": [
+    {
+      "tag": "Commodity Markets",
+      "h": "Natural Gas Faces $4 Barrier as Warm Weather Keeps Supply Heavy",
+      "what": "Natural Gas Faces $4 Barrier as Warm Weather Keeps Supply Heavy",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261216-natural-gas-faces-4-barrier-as-warm-weather-keeps-"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "India: Nearly 50 edible oil vessels await discharge at Kandla amid port congestion",
+      "what": "India: Nearly 50 edible oil vessels await discharge at Kandla amid port congestion",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261217-india-nearly-50-edible-oil-vessels-await-discharge"
+    },
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "US Expects China Tariff Truce Extension as G20 Trade Talks Continue",
+      "what": "US Expects China Tariff Truce Extension as G20 Trade Talks Continue",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261216-us-expects-china-tariff-truce-extension-as-g20-tra"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "Great Eastern Shipping Company Ltd – Share Price, Fundamentals & Ratios",
+      "what": "Great Eastern Shipping Company Ltd – Share Price, Fundamentals & Ratios",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261214-great-eastern-shipping-company-ltd-share-price-fun"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "US MATCH Act faces growing opposition in Europe over risks to global chip supply chains",
+      "what": "US MATCH Act faces growing opposition in Europe over risks to global chip supply chains",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261217-us-match-act-faces-growing-opposition-in-europe-ov"
+    }
+  ],
+  "watch": {
+    "h": "US Auto Transport Company Recognized in Orange County Top Business Awards",
+    "why": "Around December 17. Outbounds Auto Transport has been named the best car shipping company for 2026, highlighting regional logistics performance."
+  },
+  "idea": {
+    "h": "commoditymarkets",
+    "why": "Monitor sugar and aircraft import duties as early indicators of broader trade policy shifts that could disrupt raw material costs for fashion and automotive retailers. Specific tariff proposals on Brazilian sugar and Embraer aircraft suggest a targeted approach to commodities, which often precedes wider sectoral protectionism."
+  },
+  "auto": true
+}
