@@ -80,10 +80,10 @@
     },
     {
      "kind": "story",
-     "title": "Costco tariff refunds hit $489M as retailer cuts Kirkland Signature prices",
-     "date": "2026-12-11",
-     "source": "FoodNavigator.com",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUENma08yUm5fQXgwNjJkV0pDSGhxUFU5LXNnRWhmSEtiV0xpTHV6ZEJ1dXR3TVBTN3hfYlRxRXl1NmplRHRiSkRyVnFMR3o4YzhYQUVNMkNNbzNyWFdFYmFvVVlBMUEyZFMwSDk0a0lMT0YyYnVmODBzbGlKYWxLNy1xVXpMWDVvbFZWRzlmWmotYkhNbW1XeHZxeExtRkc3a1NWT0d1aTc?oc=5"
+     "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+     "date": "2026-12-17",
+     "source": "Retail Dive",
+     "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/"
     }
    ],
    "lesson": "To predict supply shocks, you must track the divergence between GDP growth and merchandise trade volume. Since 2010, trade has grown slower than GDP, unlike the post-2006 era where it outpaced economic output [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. This slowdown signals rising protectionism, a policy where nations impose higher taxes on finished goods to protect local industries. A key indicator is tariff escalation, which increases tax rates as products move up the value chain, making raw materials cheaper but complex assembly expensive.\n\nConsider the 2021 US tariffs on Chinese exports; this event coincided with a sharp drop in the trade-to-GDP ratio [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. The WTO projects that if current risks materialize, global trade growth in 2024 could swing from +5.8% to -1.6%, driven by a poly-crisis of geopolitical and economic instability [Global Trade Outlook and Statistics April 2024, p. 7]. Recent news confirms this volatility: Costco faced massive tariff refunds totaling $489M after cutting Kirkland prices to absorb costs [Recent stories]. Similarly, Canada's budget aims to counteract slowing growth caused by trade tensions [Recent stories].\n\nIdentify products facing margin compression first by looking for those in high-value chains where tariff escalation hits hardest. Raw materials often escape tariffs, but final assembly faces steep hikes. Monitor the trade-to-GDP ratio; when it falls, expect supply chain fragmentation and currency pressure on importers.",
@@ -381,17 +381,24 @@
     },
     {
      "kind": "story",
-     "title": "Natural Gas Faces $4 Barrier as Warm Weather Keeps Supply Heavy",
-     "date": "2026-12-16",
-     "source": "FXEmpire",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOXl5Y2dtLUZVSFp1TzM4OFFyS01UZTRnSFdDTmcwWmtHUVZmcll1SVd6UnBQcVFDLXJpclpubzRkdGl3NFpDS193U2NqMXF6NEVyOEpXejJjZWpRVHB6WmphYkRKS1FwZ1lkNEdQeHFldWJTaENWX0d0VlJfbGhEXzAwRVJlWDluV3dvT282QXo3STVhVF9Sb3NyRTBsRTliZXI5TUZPSVBSam5iV2RSNHE3dw?oc=5"
+     "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+     "date": "2026-12-18",
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54amNMa0poY1ZabTBKcnkxQVlFOUJkdzhPdFdRMHNZVlp5bUE1SjhpSGZONzYyUjN1QkxGcWJzYWdSWXh5X2dwS2owYWVyV2ZlNmFRQUpud1JZQjN5MURxS241aVRrbXY3X1HSAW9BVV95cUxPc21vOGVDMXdDSDNoVnlhSGpIZk1jRWZOajAwV0tiZUlsS05yZVpCZHNoREVQSnc5bDZOclJOTWJqU1VqZXZyeG40dEhrcjUzdThUVFhuM3dIaDJBY1hhZGp2d253Zk5EVlJtQ0t1Yk0?oc=5"
     },
     {
      "kind": "story",
-     "title": "Rising US LNG Supply Sinks European Natural Gas to 2-Month Low as Asia Premium Holds",
-     "date": "2026-12-15",
+     "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz",
+     "date": "2026-12-18",
+     "source": "FXEmpire",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2Y0RUd6akxMeUh1MWdNQVo5clpBeUVTYkxLejNudi1kVHlRTHlHSWNnTkRNNHRfeWMyT09rYWc3TVlxTDk1VWJnVUpJbW94aDRqTVJPUC1UVVNnZW5BMG5yeXViQTIwZWVZOEwyb3E3c2FHbXVMNi00MEtWZFM1MFV0X0JLdmpUU0o5Tkl4R2hDeW54MXZkZGplSmpSSnFJOTVZbnk3ZHlPY0dTZ283LWk2allDU0F5T0dNejBkYWFCWXZVT0dYRVNZRGM2RnYzclZtOGVIQmM?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Natural Gas Futures Slump After EIA Storage Print Shows Ballooning Supply Surpluses",
+     "date": "2026-12-17",
      "source": "Natural Gas Intelligence",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZno0RDE2amQ5cXAyZEtVWU00a01jTnplYXRuM2xMdXkydFZtYWphWE5XSE9rb20xWUhYOE9LaVJJY2ozSVJ0eEp4YjBtZ2pzOXlDMlpEaUJBMmdJRXBuc1liZGxoWExtTThmeUhRZkljeGVvVEVuOXB4NmZON01VUmg2M0FLb3Q3WFlYcURiN0FrcFBuY2xVSkJJX1FxdDAzXzJPX21jYTUwUjRHN0ZLQlZGREU5TG9BTmc?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTC1nUDNQYV9qUWYtUmJMcTl1V3EyTjgzQ0VQMWdhczVQT2dqS0xKYzdGWS04TlNqSzl6SkxxUERmcmRtSVRkZlBMTmJHSDU3VXVmYzBZY3F3eDlxUTBOM2pvUW9sVl9LVjV0S1FsYlZzczd1NWVnVHFpZHpBMTR0M1ZtS0l4aHByUGRTM3hqN3VxanA0Y2RSOUk4ZXNWRVlQQnJUZ2ZzQTBnamd0NDZsWTlxWFBsQlNl?oc=5"
     },
     {
      "kind": "story",
@@ -399,13 +406,6 @@
      "date": "2026-12-15",
      "source": "JD Supra",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcjNxTjV4N1UzUzNxRnJxb3k5OVcxS2xvVFZmVENyTmlrZV9KVUJDekNnSDZraURrd0hwVEkwUEN5WmdSY0FnYUVMYWR6ZjJwdG1SRmlHYWpMcGE2djhnWXh5SGdiZGJUN0N0WHAwalZFQlVaQ09PUmFEVkg2cGFJcHVn?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "The effects of commodity price shocks and cycles on fiscal policy in commodity exporters",
-     "date": "2026-12-12",
-     "source": "CEPR",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWGFaOGNmU2ZuTlJuTW52NWVxN05ITmEzMGRaSzNGWFFvMnQwUkFETkR0eC1MY0FJTkhZRGkxS05WQ0l2STJxYUVLOFVEVHAtOGxybW9RNUtqLUczcVFhQzlfR2MwVG1rYXFTd2NQVlpjdlljRUljTG4xd2d1X19pNVM4bUludFp0eXdoRTJMcmVudkxaMGVzaWJzcFhPckk2MlN1aXVoU29XUQ?oc=5"
     }
    ],
    "lesson": "You can now trace raw material jumps to margin erosion by understanding Commodity Hedging. This is using financial tools to offset losses when prices fall or rise unexpectedly. Without hedging, a sudden drop in iron ore prices could wipe out your profit from selling steel appliances.\n\nConsider LNG, Natural gas cooled for transport, which acts like oil but burns cleaner. Recent stories show US LNG supply sinking European demand while Asia premiums hold. This disconnect means European retailers might face higher heating costs if they lack long-term contracts.\n\nIron Ore and Grain Trade drive inflation lags. Global Trade Outlook notes energy prices hit consumers late, often after core inflation peaks [Global Trade Outlook and Statistics April 2024, p. 8]. When Permian supply surges locally, it squeezes Houston Ship Channel prices, showing how regional shocks ripple globally.\n\nWeak consumer demand mitigates some transport delays, but safety stocks are key [Global Trade Outlook and Statistics April 2024, p. 39]. If you hold too much grain inventory during a price spike, your margins collapse once the market corrects. You must anticipate these cycles before competitors react to news like rising US LNG supply or global gas price slides.",
@@ -502,10 +502,10 @@
     },
     {
      "kind": "story",
-     "title": "Monday’s iOS app deals and freebies: ATOM RPG, Stockout Zero, Skel and Defense, more",
-     "date": "2026-12-07",
-     "source": "9to5Toys",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZN2xkWU95eHBNN1FWd2RmTEFoOVZ6dkpLM2FFM2lYX0RYXzZKaW9OZEVDdVkwbmFRQWxhSlczSGtoT2o3VTZpSmlqb0N2aWdORWU3YnQtb1U4cFJ6Y3I3TEZDWmRraDRnZnhMaw?oc=5"
+     "title": "India May Import Up to 3 Million Tonnes of Sugar in 2026-27 to Bridge Domestic Supply Gap",
+     "date": "2026-12-18",
+     "source": "Bold News",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUHA3alVEVkNiYlh2NkNIMTFpZGVmM2RZNklZM2czNE0wNjdWRlZleFNmM3Zic1hkdVZJOFhSV2NFanEzdDg5RzZKdUxpSjZoaWFoNG9CbEJ3S1JpMDh1QzhSbkNYM1NHRHFrdWVKUldtU2dQOXlNdjAxUUExZmlhREJQM3RPd1RGTXF0Y2pHSXdEQnFQU0RVcmFNRmkzM1NOWm9IRGRPTzk3WC1IQ3M2TXJYUXNDSmct?oc=5"
     }
    ],
    "lesson": "The market is overheating when demand outpaces supply, causing prices to spike before competitors notice. This creates an inventory drain where goods vanish from shelves faster than they can be restocked. Just-In-Time Inventory minimizes storage costs but leaves brands vulnerable if a shipment fails. A stockout occurs when a product runs out entirely, often due to these drains.\n\nRecent stories show this dynamic clearly. Senegal is becoming a new gateway for Algerian products into West Africa as five companies secure shelf space in ten major outlets [دزاير تيوب]. This suggests supply chains are tightening around specific regions. Meanwhile, the Road2Retail event highlights that small brands need proven supply to win retail shelf space [Net Influencer]. Retailers prioritize reliability over novelty when markets heat up.\n\nMaritime data confirms these pressures. Trade volumes grew 2.4% in 2023 after contracting in 2022, yet the Asia-Europe Westbound route contracted again between 2023 and 2024 [Review of maritime transport 2024: Navigating maritime chokepoints, p. 20]. This contraction signals a bottleneck that will drain inventory downstream. Agricultural products saw a sharp 32% increase in dollar value compared to pre-pandemic levels [Global Trade Outlook and Statistics April 2024, p. 20], indicating high demand that strains logistics.\n\nYou must detect the drain before it hits your shelves. Watch for route shifts and rising freight costs as early signals. If a key artery like the Westbound route contracts, expect inventory to deplete in dependent markets within weeks.",
@@ -589,24 +589,24 @@
     },
     {
      "kind": "story",
+     "title": "Italy’s €700 billion export ambition: the geopolitics behind Rome’s trade strategy",
+     "date": "2026-12-18",
+     "source": "Decode39",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1lBeWtLdmxnLWNZX1VFMjRHUWFtc0JVWGtlUnFuZ050elo4MnZfeksxeEMzXzNLaGFnamd5czZKUE9rdzVfeTcxQllOTWlNZ0poeE84X29XZ2JmbEx1YXNMU01oT1NxWTdhTlctN3Q5OTNpY3BZZ0tOMHhydWltVnpGS3Z0R1g0ek55dzRPdnIxZ29sVTVZbXg4Y1ZxNzQzMFZvWE05VnlTMGc?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea",
+     "date": "2026-12-18",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbHQ0Q1hnVG5fdFBsUk9lZjZ1X2NwN0FHdGtLSzlfYmpsSzdXbGEyXzU5Z21VLWh2MjBpcWJkUW1CeXFna1daY1Z4Z1kwVVhKbE8zaWxfYTJuQTZ1NHBnZzVHUGczbjJuWHlvM092dFhwQkpUUHAwRk90T0UxdllSZzFYTHNIMFJsVHp2TExFZHVWOFpUQnVPZTNkS0ZEazRYUDFnc0RRZVNjZ1lLVlpjUVlqbEJNSTRSREo2SGJSOWh0NVhSNmw0Uw?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "US MATCH Act faces growing opposition in Europe over risks to global chip supply chains",
      "date": "2026-12-17",
      "source": "Global Times",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55WUFfaTBrVTBLZWd1R0IycnF6UXdTVVBTbTZSYlFCVzJWYlZyNExVc3o1U3NqbGNRVE5CSWVhUWRveVdxSjdFUFIxaUw1MFdjbkxNckppRW55RFRNU0JxUWpn?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Commentary: Huawei bakes five-layer AI cake, but chip supply runs short",
-     "date": "2026-12-16",
-     "source": "digitimes",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbklGaWlEVElkUmpYaUJWUmtjNGl3LXBqcVhCdnlyWmtXRFZESWRrWjUtSjJ6R1NBODhVdDNpekhfdHhjOTlKaUJWMjVjNG9xVEs2a3VMckJzWWR2amFpYnFURE5iWVk4eUoxMVBsZTlzU2ptZ2haUlo4aVh6ZGdtelBnZW5QUUd4SVJzM0VB?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "The New Corporate Diplomacy: How Companies Can Shape the Geopolitics of Trade and Investment",
-     "date": "2026-12-16",
-     "source": "World Economic Forum",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEw0c1A5ajlBZm1zQnFJTF9SS1pjOW9Sb1RFTjI4SmlYRkMzQWxld0RkRGFobW5DWkFBVmcyejhKRUlVdk1ma0p0cDlaMHcwRUhVNXdPaThxV3VZWjJ1Qy1CUFlJS1I5ZVpHNElCU0k5aUU3MTRVNkdlZlM2X2tmNzM3Q19KYmUwc3BTbDUyRTNiVEMwblI3X1dCTGxyNGpRT1B0U3lHb1hBMFVkZEZEUm41YVc0WXd2ZjBfSHBUQi1ZRm8?oc=5"
     },
     {
      "kind": "story",
@@ -697,58 +697,58 @@
     },
     {
      "kind": "story",
-     "title": "Sportsman's Warehouse Holdings, Inc. Enters into Merger Agreement with Great Outdoors Group, LLC for $3.05 per Share",
-     "date": "2026-12-15",
-     "source": "Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR3M3U1JTV09PVmJTNlBBVkVhbFhXR2pKbE1GY1ZQTW1xY2lZMGpsdE1HSHJ5VGNrMWNFLTBoenNJZUZQUlhsZ0pHWDhWSVpHaXVzWHNSYllTSVJnV1VVSGhDRVdWSGFGQk1IQVZSSGlKUzdGbTQteE45dXFad0lIaUIyOG5NdnZpVEJxRWRlam9EaU1lRHI0NDcwQ29HQXh4ZWVhR2FTRVozU0VNM2VkaUNGNVJ5YlBGb0E?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Mayer Brown advises Deret Group on the acquisition by GEODIS of the majority of its transport and logistics operations",
-     "date": "2026-12-15",
-     "source": "Mayer Brown",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQckNJR0NzWkE0MVZfR0M4RDUtNjFIcHNFUEJPS2NWM3EwRzhIbnZiZmtWUEMtVFVoVllKMy1TVEM0VVIxSlJpTm8xZHN4alY2LWFsbnBaSE9hZ1ZqbkJUenJuY2lwZFpJa2g4akQ4a0NING1NTGdhYVVlR090UE0yejFESVhNM1FuaXZ0SjIzLVNmMF9XdzZCVzB5d1dSb0pMbWVDZjBjTlN5N214OGt4X1ZZZno3SWVvY3pqU3dBbVhHM05TV0hBRTYyaEQwQmlQTU1DcWp0SncxX0tvZUljTXl2NERFSlJCTm9mdXRUWmU2RW8?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
-     "date": "2026-12-11",
+     "title": "Kuehne+Nagel to buy Nordic motor carrier Freja",
+     "date": "2026-12-18",
      "source": "FreightWaves",
-     "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help"
+     "url": "https://www.freightwaves.com/news/kuehnenagel-to-buy-nordic-motor-carrier-freja"
     },
     {
      "kind": "story",
-     "title": "Backcountry Adds 50+ Retail Stores in Christy Sports Acquisition",
-     "date": "2026-11-18",
-     "source": "GearJunkie",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTkZVRDdBM2V6S2ZYVEcwSlJ0MkllejI5a3Z6UHNhSHhKdENXdDdkelc3VW1ORXNzRjdGZ3RRN191SktTQlV5Z21HTGNONW0xTTVDNVNQUXhnZktEMTVId2hFNk5aWWo3NjFOcEZLWTZMdF9xMXZQbWpoZ1VUUU1rag?oc=5"
+     "title": "Velocity Adds Direct Retail Lending With $99M Toorak Acquisition",
+     "date": "2026-12-18",
+     "source": "National Mortgage Professional",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEVkTjdaVzY3U05lTE5zY25IbjJsUkk2RmtzYU55UUVydjNfZGpWLVMwMGN6LWEtcVc4djNZNVhjeWZhUE83OFhzRHhKZ3NiSVNJd01sSmN4UFQwTmhtVW1DenU4aFp3bExCaDJlTGVxWFpiYWZ3UFE2YzNGelEyYmllOW51SVVIQ3F5ekdXM2tmYU5SS2RzVUVVTU1Yc2o4QXkzZ0FDMA?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Sysco closes $29B deal following 8-month FTC probe",
+     "date": "2026-12-17",
+     "source": "FreightWaves",
+     "url": "https://www.freightwaves.com/news/sysco-closes-29b-deal-following-8-month-ftc-probe"
+    },
+    {
+     "kind": "story",
+     "title": "Couche-Tard closes on acquisition of Irving Oil’s retail fuel and cardlock assets in Canada",
+     "date": "2026-12-17",
+     "source": "CSP Daily News",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGtBYWx6WDN2T3pBTHBxeUZSemRaWjREVE9YcWhLcnBBeVZKX0xRQzBYaHhHUUFyZUZ6bTE0ZjZOaFM5RjlKVl9ic1RBUHk4c2Y2V0dNQWJFTTg0S2dUNHhCeUFySUdVSWk1Wnd6ZUxpY3VKY3pnVWdNbkNqYmo1OGg2d3FidWNpTlN5RDJWQU5jYUZZVUNoUVVvdHBxZzV1WjA3SGpjVVhkenp5RE1LZnFPRngzeXNzd3ZHTQ?oc=5"
     }
    ],
-   "lesson": "You are seeing a shift from passive logistics monitoring to active strategic signaling. Deals now reveal who controls the flow of goods, not just who moves them.\n\nM&A means acquiring another company to gain assets or market share. It signals intent to expand physical reach or secure resources before rivals do. A recent example is Georgia Ports Authority backing the Union Pacific-Norfolk Southern merger [Transportation Today]. This isn't just about trains; it locks in deep-water port access for decades, bypassing current Red Sea bottlenecks.\n\nStrategic partnerships are alliances where two firms share risk and reward without full ownership. They often form when a deal is too big or politically sensitive to close alone. ZentrumHub adding custom development via Techspian [PhocusWire] shows how tech firms partner to build localized supply chains, reducing reliance on distant manufacturing hubs.\n\nMarket Access is the ability to sell goods where customers are. It is the ultimate goal of M&A. Backcountry acquiring Christy Sports [GearJunkie] isn't just about inventory; it grants immediate entry into a specific regional market with established distribution networks.\n\nSupply Capability refers to the physical and logistical power to produce, store, or move goods reliably. When companies merge during volatile trade periods, they are often stacking supply capability. The Georgia Ports deal ensures that if one rail line fails, another route exists, creating redundancy against future shocks.\n\nThese stories happen now because the world is too fragmented for single players to dominate everything. Deals act as early warnings of where the next bottleneck will be.",
+   "lesson": "Recent M&A activity is a loud signal that supply capability is shifting or new market access is opening. When Kuehne+Nagel buys Freja, it signals intent to control more motor carrier capacity in the Nordic region [Review of maritime transport 2024: Navigating maritime chokepoints, p. 76]. This isn't just about buying trucks; it means better control over last-mile delivery during disruptions.\n\nVelocity's $99M Toorak acquisition shows retail companies now need direct lending to manage cash flow when inventory drains [Inventory Drain & Market Heat]. Sysco closing a massive deal after an FTC probe indicates supply chains are so tight that even giants need new partners to move food globally [Global Trade Outlook and Statistics April 2024, p. 38]. Couche-Tard buying Irving Oil assets in Canada signals the need for fuel security at retail sites, especially as Red Sea crises disrupt ocean freight routes [Review of maritime transport 2024: Navigating maritime chokepoints, p. 118].\n\nThese deals happen because traditional supply chains are fragile. Companies are partnering to bypass bottlenecks before competitors do.",
    "check": [
     {
-     "q": "What does a merger between a port authority and a rail carrier signal regarding supply capability?",
-     "a": "It signals an intent to create redundant, multi-modal routes to bypass potential future bottlenecks."
+     "q": "What does Kuehne+Nagel buying Freja signal about Nordic motor carrier capacity?",
+     "a": "It signals an intent to gain better control over last-mile delivery capacity in the Nordic region."
     },
     {
-     "q": "How do strategic partnerships differ from full M&A in terms of risk?",
-     "a": "Partnerships allow firms to share risk and reward without the full legal and financial burden of ownership."
+     "q": "Why did Velocity acquire Toorak for $99M?",
+     "a": "To provide direct retail lending, addressing cash flow needs when inventory drains occur."
     },
     {
-     "q": "Why is market access considered the ultimate goal of many modern acquisitions?",
-     "a": "Because it grants immediate entry into specific regional markets with established customer bases and distribution networks."
+     "q": "What does Sysco's post-FTC deal reveal about supply chain pressure?",
+     "a": "It reveals extreme tightness in global food supply chains requiring new partnerships to move goods."
     },
     {
-     "q": "What role do deals play when global trade volatility increases?",
-     "a": "They act as early warnings, showing companies are stacking supply capability to ensure reliability."
+     "q": "How do Couche-Tard and Irving Oil assets relate to Red Sea disruptions?",
+     "a": "They signal the urgent need for fuel security at retail sites due to disrupted ocean freight routes."
     }
    ],
    "ask": [
-    "What other recent M&A activity signals a shift in raw material dominance?",
-    "How might a strategic partnership with a local manufacturer help avoid future tariffs?",
-    "Can you identify another port-rail merger that could impact global freight rates?"
+    "How can you use M&A data to predict which regions will face capacity shortages next quarter?",
+    "What specific supply capability does a fuel asset acquisition like Couche-Tard's imply for Canadian retailers?",
+    "Can you identify other recent deals that signal a shift in global food or retail logistics power?"
    ],
-   "writtenAt": "2026-12-06T19:04:56.526Z",
+   "writtenAt": "2026-12-18T16:57:42.083Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -913,24 +913,24 @@
     },
     {
      "kind": "story",
+     "title": "Behind Nvidia's 364-Day Credit Terms: AI Giants' Push Into Custom Chips Shakes Up Computing Power Pricing Power",
+     "date": "2026-12-18",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaGEwUzA3YzEwUnZ4SUtoMGloT3JscUJEUnItZksxN1B1eTg1VUFSd1VtdE1PeUNVQ3BjS3JoSERrS3pJMkFmSXFwQXRoLU5NcWctdG83T0xTNzR3VmFPRDZnOXY2ZTBJQzZuVWY5dlhYM3JLMUE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "3 Rail Stocks to Watch for Pricing Power and Freight Growth in 2027",
+     "date": "2026-12-16",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORU96VWJkNm85V21lV09ISnVnRVY0akx5S25VOWRiVlNUWWVaN2lPR0VDTzAtVDVKdXdwS3QxMFpJQUplZV9rRUpHLUdXVVpNN0tBN2VMQ2gzZTNnbzZqNWoxVWZPdHlkZGNyQTlQRHpMQkwta0dLWW8zY2JKbG05c3dMcmh4enFPZllFODhtYjJveFFELUFF?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Houthi Threats to Saudi Exports Give Non-Gulf Oil Producers Pricing Power",
      "date": "2026-12-14",
      "source": "Crux Investor",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFJaaGFvTEZ4VlJjcDNrZ2l1ZkNqNEE2eHBMZHpMeUd2SE04SEJFMEo4NXNXNmpDVFp4YXRJVS1XWllXZTYwc1hLbE05d3ZjN0F2cXVERGplNENYTWN3QTNReUk0a19fcEwzQmRSZGRXVDMwYU1waGtGaldHLVRVczBMMEFmV0hWLUEwaWZLeUlqVG5OdmhMYUZlNXJqVnFaSm9yNHhKWlBHWWMz?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power",
-     "date": "2026-12-12",
-     "source": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3pILV96a1FGcE1DUXpqanJQZDJTRGQwaU1SZ3pHcWNLeTNoLUpiZ0hlS0VfS0ZBNzB0a0tKWnhnaEZMU3BFSkhQdlM1WnB3N293bUpFZy1tSHBMWDdJTGVQUFdGQnZjNWs5NjZyQTJTekp3amVJTHd1UzQyeWt4bVI4dWpYWXc1ekhJQ0pEclRfN3NiZ0ZfREdWeG8zbEJmaE9nQTZEVkZkZHMxQVR2M3ZRQlVLd25WSGZB?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
-     "date": "2026-12-10",
-     "source": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS0k2OGZkeHpQeFh6S0JxOVNxWVgtVDhNMWNxUXc2YXNYT21vWVZoeVRqMTgyeDktaUJFcFVTMWthWmJSaFF3OWZSdS1TRmQtdTZwVXJSZXhxRjlhM1RzU3N2dGo1Zk80X3lPVFREcmloWE9teFd0UnlXQ09tNFRwdGRTYjYzNzN2ME4wVk95ZE4xUmxySFFNQjc5RDcwek1HekZubEhkOHpjRXVLRWdSNHg5OUNtZ0hxamQxMGVZTjlGV2dudnBZYlJEVU9iT2plQ09yTGMzdk1ZQ00?oc=5"
     },
     {
      "kind": "story",

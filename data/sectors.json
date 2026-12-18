@@ -2,22 +2,22 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "The US tariff landscape is shifting from a broad freeze to targeted probes and bilateral deals; the Trump administration has opened six Section 301 tariff probes while simultaneously negotiating specific reductions, such as cutting Indonesia's rate to 18% and establishing an interim India deal where India faces a 17% tariff but commits to buying $500 billion in US goods over five years. Meanwhile, global trade tensions remain high as China prepares for a full-blown trade war, Mexico exited the G20 without a US deal, and Texas importers have already paid $47 billion in new tariffs. In the retail sector, thousands of US firms are still waiting for tariff refunds, creating uncertainty about when major retailers will deploy their capital.",
+    "state": "The US tariff landscape has shifted from a broad freeze to targeted probes and bilateral deals, with the Trump administration opening six Section 301 tariff probes while negotiating specific reductions like cutting Indonesia's rate to 18% and establishing an interim India deal where India faces a 17% tariff but commits to buying $500 billion in US goods over five years. Meanwhile, global trade tensions remain high as China prepares for a full-blown trade war, Mexico exited the G20 without a US deal, and Texas importers have already paid $47 billion in new tariffs. In the retail sector, thousands of US firms are still waiting for tariff refunds, creating uncertainty about when major retailers will deploy their capital.",
     "money": "Walmart faces existential risk as Congress investigates repealing Trump's tariffs, which could deplete its $2.9 billion refund pool before it can be used to cut prices or pass costs to consumers; in contrast, Costco has successfully deployed $489 million of its refund pool directly to members via price cuts, establishing a competitive advantage that Best Buy and TJX cannot yet match due to their undisclosed but unutilized refund positions.",
     "watch": "Monitor whether Congress enacts legislation to repeal tariffs before major retailers exhaust their refund pools and observe if the US Supreme Court's recent turn-down of the Apple Watch import ban signals broader shifts in trade enforcement authority. Additionally, track how new drone tariff rules might impact defense contractors like AeroVironment as China export volumes rise amid looming import bans on critical supplies like tungsten.",
-    "briefedAt": "2026-12-17T17:07:10.062Z"
+    "briefedAt": "2026-12-18T16:45:50.041Z"
   },
   {
     "id": "logisticsfreightrates",
     "heat": 2,
-    "state": "Global port congestion remains at near-pandemic levels, causing critical bottlenecks in the UK, India (Kandla), Nigeria (B'Odogwu), and Ghana (Tema), which are driving demurrage threats and forcing carriers like Hapag-Lloyd, MSC, and Maersk to divert calls to Liverpool. Freight costs have surged with a $1,000 hike on the India-Europe route and rising Asia-Europe rates despite record capacity, while futures signal a potential February collapse driven by Panama Canal drought risks.",
+    "state": "Port congestion remains at near-pandemic levels in the UK, India (Kandla), Nigeria (B'Odogwu), Ghana (Tema), and Gdansk, causing demurrage threats and forcing carriers like Hapag-Lloyd, MSC, and Maersk to divert calls to Liverpool. Freight costs have surged with a $1,000 hike on the India-Europe route announced for January 2027, while futures signal a potential February collapse driven by Panama Canal drought risks despite record capacity.",
     "money": "Shipping lines are winning the near-term rate rally; Höegh Autoliners posted a prorated net rate of $81.1 per CBM in November, and Yang Ming reported revenue up 66% year-on-year to NT$21.17 billion as they absorb costs passed to retailers.",
     "watch": "The next move is whether major carriers can absorb rising demurrage threats from ports like B'Odogwu without further passing costs to retailers, while FedEx and Atlas Air attempt to develop air cargo alternatives amid slowing Asia-Europe trade volume growth.",
-    "briefedAt": "2026-12-17T17:09:09.751Z"
+    "briefedAt": "2026-12-18T16:51:32.364Z"
   },
   {
     "id": "retailinventorystockouts",
-    "heat": 4,
+    "heat": 3,
     "state": "Lands' End faces rising fulfillment costs and shipment backlogs during its warehouse management system rollout, while nearly 30% of containers at the Port of Los Angeles have sat nine days or longer due to rail backlog issues. Medicine shortages are worsening because of Durban port congestion, prompting dairy suppliers to adopt touchless merchandising tech like ReposiTrak to manage weekday stock visibility.",
     "money": "WELCORP remains the clear winner with record H1 EBITDA driven by strong backlog orders that are currently tempering regional supply-chain risks. Australian winemakers successfully captured Canadian shelf space after U.S. wine exports plunged 78%, while new distributors are actively competing for limited retail outlets in West Africa.",
     "watch": "Industry leaders must monitor how the deepening energy crisis impacts future resolution of global supply gaps and if persistent port backlogs force further SKU reductions in travel retail.",
@@ -25,11 +25,11 @@
   },
   {
     "id": "geopoliticalsupplyrisks",
-    "heat": 3,
+    "heat": 2,
     "state": "Geopolitical friction is escalating in East Asia as the U.S. raises concerns over Korean auto and chip supply chains, while South Korea challenges American claims of chip overcapacity. Simultaneously, Russia warns it will respond 'globally' to Ukrainian attacks on its vessels outside conflict zones, and Iran's energy crisis continues to force school closures and industrial disruptions as the U.S. alleges China has cut off oil exports. In the semiconductor sector, Nvidia unveiled an AI chip supply overhaul to stop China diversion by sharing data with U.S. authorities, though lawmakers criticize existing protections as 'leaky'.",
     "money": "Nvidia is positioned to win the immediate market reaction as Nomura sees a 52% AI chip supply surge in 2027 following its new controls, driving SanDisk stock up over 12%. In contrast, Dell fell nearly 7% and Micron shares corrected sharply after Nvidia's supply model changes, while Chinese automakers like Nio, Xpeng, and Li Auto address concerns as China's smart-car chip supply chain runs out of time.",
     "watch": "Investors must watch if Russia's global response impacts energy and trade routes, and how the $1bn steel import bill drives the push for domestic production. The outcome hinges on whether existing chip protections are deemed 'leaky' during the U.S. Senate probe into Nvidia-linked networks linked to Alice Huang.",
-    "briefedAt": "2026-12-16T20:15:58.590Z"
+    "briefedAt": "2026-12-18T16:47:53.835Z"
   },
   {
     "id": "commoditymarkets",
@@ -42,26 +42,26 @@
   {
     "id": "strategicpartnershipsma",
     "heat": 2,
-    "state": "The Union Pacific-Norfolk Southern rail merger faces active opposition from farmers, labor unions, and state attorneys general in Arkansas, Oregon, Nebraska, North Carolina, California, and Georgia, while the FTC-led lawsuit targeting rising pet care prices now includes 13 states. Conversely, the Georgia Ports Authority has backed the deal to boost connectivity, and UPS is finalizing its $350 million acquisition of Smartways Logistics to expand Asia Pacific healthcare operations alongside Lufthansa Cargo's planned deal with Fiege Air Cargo in Frankfurt.",
-    "money": "UPS is winning by securing the $350M Smartways acquisition and expanding regional healthcare logistics capabilities, whereas Union Pacific remains under pressure from multiple stakeholders skeptical of its cost-saving claims.",
-    "watch": "The next critical movement will be whether state attorneys general successfully block further consolidation in logistics or supply chains, particularly if regulators confirm price suppression risks beyond the veterinary sector.",
-    "briefedAt": "2026-12-13T02:41:01.009Z"
+    "state": "Union Pacific faces active opposition from farmers, unions, and attorneys general in Arkansas, Oregon, Nebraska, North Carolina, California, and Georgia regarding cost-cutting claims, while the Georgia Ports Authority supports the deal to boost connectivity. Simultaneously, Sysco closed a $29 billion acquisition following an eight-month FTC probe, and Kuehne+Nagel is acquiring Nordic motor carrier Freja to expand its trucking division.",
+    "money": "Sysco is winning by successfully closing its $29B deal after surviving regulatory scrutiny, whereas Union Pacific remains under pressure from stakeholders skeptical of its shipping cost reduction promises.",
+    "watch": "Regulators will determine if price suppression risks extend beyond the veterinary sector in the Covetrus/MWI lawsuit, and whether state attorneys general succeed in blocking further logistics consolidation.",
+    "briefedAt": "2026-12-18T16:43:35.295Z"
   },
   {
     "id": "portactivityinfrastructu",
-    "heat": 2,
-    "state": "Global port congestion has intensified, driving reliability to a 2026 low with nearly 50 edible oil vessels awaiting discharge at Kandla. Major carriers are suspending calls in Southampton and diverting traffic to Liverpool due to UK delays, while India's VOC Port Authority invests ₹517.19 crore in a third terminal to arrest cargo migration. In contrast, Taiwan's Farglory Free Trade Zone profit surged 68.5% with President Lai Chia-ling projecting 2027 cargo volume to rise to 932,000 tons.",
-    "money": "Yang Ming captures record November revenue of NT$21.17 billion driven by US Section 301 tariffs, while Adani Ports wins with cargo volume rising 33% year-over-year to 138.1 MMT.",
-    "watch": "Monitor the completion of Shanghai's 1.4 million TEU expansion and whether VOC Port Authority's new terminal alleviates Indian bottlenecks before they cascade into global supply shocks.",
-    "briefedAt": "2026-12-17T17:13:03.017Z"
+    "heat": 3,
+    "state": "Global port congestion has intensified, driving reliability to a 2026 low with nearly 50 edible oil vessels awaiting discharge at Kandla. Major carriers are suspending calls in Southampton due to UK delays while CMA CGM and the Port of Los Angeles plan a combined $1 billion expansion. In South Africa, TPT continued manual cargo processing when its NAVIS system failed, and India's VOC Port Authority is investing ₹517 crore in a new terminal at Berth 7.",
+    "money": "Taiwan's Farglory Free Trade Zone profit surged 68.5% with President Lai Chia-ling projecting 2027 cargo volume to rise to 932,000 tons. Meanwhile, the Port of Los Angeles touts record November growth in cargo volume despite the massive infrastructure investment.",
+    "watch": "Monitor whether VOC Port Authority's new terminal alleviates Indian bottlenecks before they cascade into global supply shocks and if the pre-CNY shipping rush increases congestion further.",
+    "briefedAt": "2026-12-18T16:41:50.111Z"
   },
   {
     "id": "freightlinesshipping",
     "heat": 3,
-    "state": "China-to-US ocean freight rates remain flat ahead of the Lunar New Year, defying Xeneta's forecast for a 30% global spot rate drop in 2027, while East Coast rates stay above $10,000 per container. Service reliability is now the primary risk driver as U.S. sanctions target Greek and Iranian shipping entities, prompting shippers to prioritize uptime over cost savings.",
-    "money": "Hapag-Lloyd is winning the acquisition war by submitting revised bids to purchase Israeli carrier ZIM, while Cosco Shipping expands capacity by ordering 12 and leasing four vessels. In contrast, Great Eastern Shipping Company closed a ₹735.61 crore buyback despite its share price falling for the second straight day.",
-    "watch": "The Supreme Court's potential reversal of emergency rate strikes if new tariffs are proposed could alter cost structures, while Algeria considers creating a new privately participated shipping company.",
-    "briefedAt": "2026-12-17T17:11:06.543Z"
+    "state": "China-to-US ocean freight rates remain flat ahead of the Lunar New Year, with East Coast costs exceeding $10,000 per container despite Xeneta's forecast for a global rate drop in 2027. Service reliability is now the primary risk driver as U.S. sanctions target Greek and Iranian shipping entities, while India sees export volumes driving rates up from its ports. Meanwhile, Great Eastern Shipping Company closed a ₹735.61 crore buyback despite its share price falling for the second straight day.",
+    "money": "Hapag-Lloyd is winning the acquisition war by submitting revised bids to purchase Israeli carrier ZIM, while Cosco Shipping expands capacity by ordering 12 and leasing four vessels.",
+    "watch": "The Supreme Court's potential reversal of emergency rate strikes if new tariffs are proposed could alter cost structures, while Platts sees potential decline in ocean freight rates in 2027.",
+    "briefedAt": "2026-12-18T16:49:40.084Z"
   },
   {
     "id": "regionalsupplychains",

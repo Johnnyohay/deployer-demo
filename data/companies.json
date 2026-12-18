@@ -12,7 +12,7 @@
     "aliases": [
       "AMZN"
     ],
-    "latest": "2026-12-04: Amazon negotiates with Samsung and SK Hynix for Trainium4 memory chip supply; analysts bullish on memory industry approaching a \"Taiwan Semiconductor moment\""
+    "latest": "2026-12-17: Senator calls on retailers to keep tariff refunds out of executive pay packages"
   },
   {
     "id": "walmart",
@@ -27,7 +27,7 @@
     "aliases": [
       "WMT"
     ],
-    "latest": "2026-12-15: Walmart’s $2.9 billion tariff refund subject of customer lawsuit"
+    "latest": "2026-12-17: Senator calls on retailers to keep tariff refunds out of executive pay packages"
   },
   {
     "id": "maersk",
@@ -284,7 +284,7 @@
     "sectors": [],
     "about": "Leading semiconductor manufacturer whose leadership uncertainty and supply chain issues with Korean partners are impacting global chip availability.",
     "aliases": [],
-    "latest": "2026-12-14: Musk’s Terafab aims to expand chip supply, not necessarily to rival Nvidia",
+    "latest": "2026-12-18: Behind Nvidia's 364-Day Credit Terms: AI Giants' Push Into Custom Chips Shakes Up Computing Power Pricing Power",
     "addedAt": "2026-11-12T18:51:59.428Z"
   },
   {
@@ -338,7 +338,7 @@
     ],
     "about": "Federal Trade Commission investigating corporate practices regarding tariff refunds and mergers.",
     "aliases": [],
-    "latest": "2026-11-23: Arkansas joins FTC and 12 other states in lawsuit challenging merger between Covetrus and MWI supply veterinary clinics",
+    "latest": "2026-12-17: Sysco closes $29B deal following 8-month FTC probe",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-12-16: China has been prepping for a full-blown trade war with the US, says Economist Andy Xie",
+    "latest": "2026-12-17: GEOPOLITICS | Howard Lutnick Defends China Export Controls Amid Cabinet Rifts",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-12-16: Natural Gas Faces $4 Barrier as Warm Weather Keeps Supply Heavy",
+    "latest": "2026-12-18: Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -392,7 +392,7 @@
     ],
     "about": "Generic term for news outlets; excluded as it is not a specific entity like a company, port, or country.",
     "aliases": [],
-    "latest": "2026-12-16: Importers Face Demurrage Threat as Tin Can Customs Confirms B’Odogwu Disruption – First with the news",
+    "latest": "2026-12-18: News Fears a pre-CNY shipping rush could increase port congestion",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -447,7 +447,7 @@
     ],
     "about": "Major US retailer receiving significant tariff refunds that boosted quarterly profits and sales outlook.",
     "aliases": [],
-    "latest": "2026-12-04: Target Stock Leads A Tariff Refund Story Retail Investors May Want To Track",
+    "latest": "2026-12-17: Senator calls on retailers to keep tariff refunds out of executive pay packages",
     "addedAt": "2026-11-19T19:38:50.924Z"
   },
   {
@@ -475,7 +475,7 @@
     ],
     "about": "A financial instrument tracking the price of natural gas, reflecting supply-demand dynamics and influencing energy-related retail costs and logistics pricing.",
     "aliases": [],
-    "latest": "2026-12-03: See-sawing Natural Gas Futures Weaken Ahead of Weekly Inventory Data",
+    "latest": "2026-12-17: Natural Gas Futures Slump After EIA Storage Print Shows Ballooning Supply Surpluses",
     "addedAt": "2026-11-20T19:15:36.933Z"
   },
   {
@@ -738,7 +738,7 @@
     "sectors": [],
     "about": "A major semiconductor equipment manufacturer facing production bottlenecks, whose output constraints are driving up pricing power in the AI trade sector.",
     "aliases": [],
-    "latest": "2026-12-16: Cavotec to supply shore power to European container terminal",
+    "latest": "2026-12-18: Behind Nvidia's 364-Day Credit Terms: AI Giants' Push Into Custom Chips Shakes Up Computing Power Pricing Power",
     "addedAt": "2026-12-11T04:37:36.142Z"
   },
   {
@@ -808,7 +808,36 @@
     ],
     "about": "A major port operator in India investing billions in expanding its container terminal infrastructure to boost logistics capacity.",
     "aliases": [],
-    "latest": "2026-12-15: VOC Port to invest ₹5.17 billion in third container terminal",
+    "latest": "2026-12-18: VOC Port Plans ₹517 Crore Container Terminal at Berth 7",
     "addedAt": "2026-12-16T05:11:34.249Z"
+  },
+  {
+    "id": "cma-cgm",
+    "name": "CMA CGM",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu",
+      "strategicpartnershipsma"
+    ],
+    "about": "French global container shipping company investing heavily in US port infrastructure.",
+    "aliases": [],
+    "latest": "2026-12-18: CMA CGM and Port of Los Angeles plan $1bn container terminal expansion",
+    "addedAt": "2026-12-18T16:55:33.444Z"
+  },
+  {
+    "id": "port-of-los-angeles",
+    "name": "Port of Los Angeles",
+    "kind": "port",
+    "type": "Port",
+    "sectors": [
+      "portactivityinfrastructu",
+      "regionalsupplychains"
+    ],
+    "about": "Major West Coast US port partnering with CMA CGM for terminal expansion.",
+    "aliases": [],
+    "latest": "2026-12-18: CMA CGM and Port of Los Angeles plan $1bn container terminal expansion",
+    "addedAt": "2026-12-18T16:55:33.444Z"
   }
 ]

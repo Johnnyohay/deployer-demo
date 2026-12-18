@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-18",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "51 new stories since the last brief. The busiest areas: trade policy & tariffs and port activity & infrastructure.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+      "what": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target.",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261217-senator-calls-on-retailers-to-keep-tariff-refunds-"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "News Fears a pre-CNY shipping rush could increase port congestion",
+      "what": "News Fears a pre-CNY shipping rush could increase port congestion",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261218-news-fears-a-pre-cny-shipping-rush-could-increase-"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "Natural Gas Futures Slump After EIA Storage Print Shows Ballooning Supply Surpluses",
+      "what": "Natural Gas Futures Slump After EIA Storage Print Shows Ballooning Supply Surpluses",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261217-natural-gas-futures-slump-after-eia-storage-print-"
+    },
+    {
+      "tag": "Retail Strategy & Pricing",
+      "h": "Behind Nvidia's 364-Day Credit Terms: AI Giants' Push Into Custom Chips Shakes Up Computing Power Pricing Power",
+      "what": "Behind Nvidia's 364-Day Credit Terms: AI Giants' Push Into Custom Chips Shakes Up Computing Power Pricing Power",
+      "you": "Understanding retail strategy helps anticipate how supply shocks will be priced to consumers.",
+      "ref": "u-20261218-behind-nvidia-s-364-day-credit-terms-ai-giants-pus"
+    },
+    {
+      "tag": "Strategic Partnerships & M&A",
+      "h": "Velocity Adds Direct Retail Lending With $99M Toorak Acquisition",
+      "what": "Velocity Adds Direct Retail Lending With $99M Toorak Acquisition",
+      "you": "Major deals often signal shifts in supply capability or new market access.",
+      "ref": "u-20261218-velocity-adds-direct-retail-lending-with-99m-toora"
+    }
+  ],
+  "watch": {
+    "h": "India and Canada Clinch Trade Deal After Years of Talks",
+    "why": "Around December 18. India and Canada have successfully concluded trade negotiations after years of discussions."
+  },
+  "idea": {
+    "h": "tradepolicytariffs",
+    "why": "Anticipate that China and India will accelerate near-shoring to bypass potential 40% tariffs, while the EU may seek deeper integration with Asia to mitigate supply chain fragmentation. Trump's repeated tariff threats have rattled Asian markets, yet investors are already pricing in a 'shrink-wrap' scenario where trade deals are finalized quickly to avoid penalties."
+  },
+  "auto": true
+}

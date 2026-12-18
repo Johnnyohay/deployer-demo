@@ -1413,6 +1413,62 @@
     "ref": "u-20261217-us-match-act-faces-growing-opposition-in-europe-ov"
   },
   {
+    "id": "c-20270101-hapag-lloyd-freight-rate-hike-on-india-north-ameri",
+    "d": "2027-01-01",
+    "approx": false,
+    "title": "Hapag-Lloyd freight rate hike on India–North America and Europe routes",
+    "why": "Container rates increase by $1,000 per unit starting in January 2027",
+    "sectors": [
+      "logisticsfreightrates",
+      "commoditymarkets"
+    ],
+    "ref": "u-20261218-hapag-lloyd-announces-us-1-000-per-container-freig"
+  },
+  {
+    "id": "c-20270101-hapag-lloyd-freight-rate-hike-on-india-europe-rout",
+    "d": "2027-01-01",
+    "approx": false,
+    "title": "Hapag-Lloyd freight rate hike on India–Europe routes",
+    "why": "Container rates increase by $1,000 per unit starting in January 2027",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261217-hapag-lloyd-freight-rate-hike-1-000-on-india-europ"
+  },
+  {
+    "id": "c-20270101-copper-price-forecast-for-2027",
+    "d": "2027-01-01",
+    "approx": false,
+    "title": "Copper price forecast for 2027",
+    "why": "Market analysis on the metals market's potential AI trade rally and pricing trends",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261218-copper-price-forecast-for-2027-can-the-metals-mark"
+  },
+  {
+    "id": "c-20270101-global-ocean-freight-rates-forecast-for-2027",
+    "d": "2027-01-01",
+    "approx": false,
+    "title": "Global ocean freight rates forecast for 2027",
+    "why": "Analysis on whether global ocean freight rates could decline in the coming year",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261217-global-ocean-freight-rates-could-decline-in-2027"
+  },
+  {
+    "id": "c-20270101-us-tariff-policy-and-trade-deals-outlook-for-2027",
+    "d": "2027-01-01",
+    "approx": false,
+    "title": "US tariff policy and trade deals outlook for 2027",
+    "why": "Insight into how US tariff policy and trade deals are expected to take shape in the new year",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261217-outlook-27-insight-us-tariff-policy-trade-deals-to"
+  },
+  {
     "id": "c-20270103-potential-us-tariff-escalation-targeting-canada",
     "d": "2027-01-03",
     "approx": true,
