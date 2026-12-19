@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-19",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "29 new stories since the last brief. The busiest areas: trade policy & tariffs and freight lines & shipping.",
+  "stories": [
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Newly-launched Parañaque container yard to ease Manila port congestion",
+      "what": "Newly-launched Parañaque container yard to ease Manila port congestion",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261219-newly-launched-para-aque-container-yard-to-ease-ma"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "US Fines Greek Shipping Company $2 Million for Ocean Pollution: What the Interunity Case Means for China–US Maritime Trade Relations",
+      "what": "US Fines Greek Shipping Company $2 Million for Ocean Pollution: What the Interunity Case Means for China–US Maritime Trade Relations",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261219-us-fines-greek-shipping-company-2-million-for-ocea"
+    },
+    {
+      "tag": "Retail Strategy & Pricing",
+      "h": "Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too",
+      "what": "Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too",
+      "you": "Understanding retail strategy helps anticipate how supply shocks will be priced to consumers.",
+      "ref": "u-20261218-import-prices-smashed-all-estimates-on-memory-chip"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "Micron (MU) Price Target Raised to $1,575 on Tight Memory Chip Supply",
+      "what": "Micron (MU) Price Target Raised to $1,575 on Tight Memory Chip Supply",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261217-micron-mu-price-target-raised-to-1-575-on-tight-me"
+    },
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Kocaeli includes a price increase at the City Theatres in its draft revenue tariff for 2027",
+      "what": "Kocaeli includes a price increase at the City Theatres in its draft revenue tariff for 2027",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261216-kocaeli-includes-a-price-increase-at-the-city-thea"
+    }
+  ],
+  "watch": {
+    "h": "Brazil Aircraft Tariff Decision",
+    "why": "Around December 20. The US proposal of a 10% duty on Brazilian aircraft imports is anticipated to be finalized around the end of December."
+  },
+  "idea": {
+    "h": "logisticsfreightrates",
+    "why": "Prepare for a 10-15% increase in freight costs between Japan and Europe due to port congestion, which will squeeze margins for retailers relying on just-in-time delivery. Recent reports of stranded boxships in Japanese ports and Suez return-induced European congestion indicate that infrastructure bottlenecks are worsening alongside tariff uncertainty."
+  },
+  "auto": true
+}

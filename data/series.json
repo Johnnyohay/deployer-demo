@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T16:39:54.058Z",
+ "updatedAt": "2026-12-19T15:42:07.837Z",
  "series": [
   {
    "id": "retail-sales",
@@ -1701,7 +1701,8 @@
     "pct": 6.03
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z"
+   "fetchedAt": "2026-12-18T16:38:46.277Z",
+   "error": "HTTP 403"
   },
   {
    "id": "retail-inventory-ratio",
@@ -3399,7 +3400,8 @@
     "pct": -1.45
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z"
+   "fetchedAt": "2026-12-18T16:38:46.277Z",
+   "error": "HTTP 403"
   },
   {
    "id": "import-prices",
@@ -5345,7 +5347,8 @@
     "pct": 9.7
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z"
+   "fetchedAt": "2026-12-18T16:38:46.277Z",
+   "error": "HTTP 403"
   },
   {
    "id": "deep-sea-freight",
@@ -7219,7 +7222,8 @@
     "pct": 45.92
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z"
+   "fetchedAt": "2026-12-18T16:38:46.277Z",
+   "error": "HTTP 403"
   },
   {
    "id": "brent",
@@ -9645,7 +9649,8 @@
     "pct": 35.39
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z"
+   "fetchedAt": "2026-12-18T16:38:46.277Z",
+   "error": "HTTP 403"
   },
   {
    "id": "imports-china",
@@ -11679,7 +11684,8 @@
     "pct": 36.39
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z"
+   "fetchedAt": "2026-12-18T16:38:46.277Z",
+   "error": "HTTP 403"
   },
   {
    "id": "imports-mexico",
@@ -13713,7 +13719,8 @@
     "pct": 38.26
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z"
+   "fetchedAt": "2026-12-18T16:38:46.277Z",
+   "error": "HTTP 403"
   },
   {
    "id": "world-port-traffic",
@@ -13799,8 +13806,16 @@
     "pct": 6.99
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z"
+   "fetchedAt": "2026-12-19T15:41:05.068Z"
   }
  ],
- "failed": []
+ "failed": [
+  "retail-sales: HTTP 403",
+  "retail-inventory-ratio: HTTP 403",
+  "import-prices: HTTP 403",
+  "deep-sea-freight: HTTP 403",
+  "brent: HTTP 403",
+  "imports-china: HTTP 403",
+  "imports-mexico: HTTP 403"
+ ]
 }

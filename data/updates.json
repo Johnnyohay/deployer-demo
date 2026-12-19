@@ -1,5 +1,141 @@
 [
   {
+    "id": "u-20261219-harmonized-tariff-schedule",
+    "d": "2026-12-19",
+    "title": "Harmonized Tariff Schedule",
+    "body": "Harmonized Tariff Schedule",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "United States International Trade Commission (.gov)",
+      "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5cnp0ZzVLNm1lMjZkdVB2c3Ntdi1xeUZNQUhRWHdPUkwxdUhzNmFlY0oxTGRHOFVvdmJ5eF9IbDl4MXNFenplakdqX3hadm1qSzNB?oc=5",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261219-newly-launched-para-aque-container-yard-to-ease-ma",
+    "d": "2026-12-19",
+    "title": "Newly-launched Parañaque container yard to ease Manila port congestion",
+    "body": "Newly-launched Parañaque container yard to ease Manila port congestion",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [],
+    "src": {
+      "t": "Inquirer.net",
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS21Sb3ptMlU3M1ZINVIxdlFQZW85VHV4djBDZXBzaUxCbEcxVktNZHFnaHUxRnVNMlVfNHNZb09UUHRtRXEyXzZyT0xWaUMwWDByUkd5TzVrR3BNX2NNM2VOUVFHMmRjc1hleFhfQ3pSU2tXZ3htdUdzZG1SajVKRkdscmZFZTdMSzNEamptSE56dEVRb2QxSnRQbjFDckpzRkZlRUd5ZXdLQ0R40gGyAUFVX3lxTE9kMGRydU9WZ0tNbExxVG5ZcWxIaDdhS1cxNjF6cEYwcTFXanUtMDdhaFJBQ05PdmV2WjlrV3ZHblZ1YlNKRHFILUlhai0zeHVsbktkYmpibFg0bHBReXZYVWZfNDBySEZlZzZJdC1NQnk3SnlFSFl5d1Jvd3RpSGFyUHBobTFkS056TUtNcFowOU9TWjdWclpRNEtEWmhpeUdNS0Y0WUdLcy1VTkdJMm5PV0E?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261219-abalos-vows-to-ease-port-congestion-as-para-aque-c",
+    "d": "2026-12-19",
+    "title": "Abalos vows to ease port congestion as Parañaque container yard opens",
+    "body": "Abalos vows to ease port congestion as Parañaque container yard opens",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [],
+    "src": {
+      "t": "The Manila Times",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbTAwR2UzZTFhZktiR2I1T1VUU0ZLYjJabkdKVThKU05iOXFJbkFhaUllcEFJLXoyVGRPcE1MR3BVS1dHeE5NTXBENlZUYkk2MFY1Z0JtdlBNeDJ5V1VsUEk1Qkd5a3hqekotQzR4WG55Z2Nqc1A5Y09HdHc2QmRBR29XMzM5NWtveDRnN3BYWnI4dm9LOWMyR3NwcFFZUEx1Zkt4MXNINVY5Ump5a1dLa1czX0hlcURhQWQ4WjVR0gHDAUFVX3lxTE4zdVBkazQ4R0U0VmdndEZWcjF5S2c5RDd2dDVTaTVLUHRHWHlEc0VBVzA0UG5QOHMtM1hjam1qN1RLNnJpNndmX1dMeElNbndyTEJIMEl6R0szS2JjTWpnNGRBQVVaTkR4TFZRMGhOLXVEUXgxZ2hUaXI5MlZMLVhCRS1TX3RIRS1vbllvVVRJXzktNUlFakc0MjB1aDhXdk5tRUpMY2RVVUpKNF9sMTltdDYwT19vRWxhaTFQWWU5TXhkOA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261219-manila-philippines-cabinet-secretary-benhur-abalos",
+    "d": "2026-12-19",
+    "title": "MANILA, Philippines — Cabinet Secretary Benhur Abalos vowed to put an end to port congestion at the launch of the Parañaque Container Exchange on Friday.",
+    "body": "MANILA, Philippines — Cabinet Secretary Benhur Abalos vowed to put an end to port congestion at the launch of the Parañaque Container Exchange on Friday.",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [
+      "Parañaque Container Exchange"
+    ],
+    "src": {
+      "t": "LinkedIn",
+      "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXQ0N3gxLVV5N3VGY3NfLVh1cVNubXk3MUJuS3VkNU5hZU1iLTdORHp3SzFHcUctRGdJblhGQ2lsbnJlVjVVUXdXbjhBaEowVVVVNHNQdi1uYm8xR2h1OVRHdVBnc1JMQWFvRmRyd3MxcGtJcVh0NGY2QmFyaFg3VTdBQUtMcDhGc1NZT3gyUXhscFdoUUtqQTQ5aXhQaktFQ25NdGxVVWpmbGZreUwzbm1DVnBlOXNmbUFCcjRWMDZqcmc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "Parañaque Container Exchange"
+    ]
+  },
+  {
+    "id": "u-20261219-bpcl-entitled-to-70-abatement-on-ocean-freight-for",
+    "d": "2026-12-19",
+    "title": "BPCL Entitled To 70% Abatement On Ocean Freight For Imported Crude Oil: CESTAT Mumbai",
+    "body": "BPCL Entitled To 70% Abatement On Ocean Freight For Imported Crude Oil: CESTAT Mumbai",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "BPCL"
+    ],
+    "src": {
+      "t": "LiveLawBiz",
+      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQm02WFMyTVZQd2d4QlBodk9NcEFMbEhxY1N2MEZPdnZfNG9YVjgzd0ZsQzlYWVVWY0lIQTJVeUpnNThpTFNOeVZJeklYZkZscFRIcGx1eEh4aFNuVF93THZ3RFVyc3I3STBONGdxejVPWjNsLWhBcEc3VERHa09jWXluNHI4SGZ1dWZQUWZVTXlIRGhvUFhuaVJFTGJoa3FuVTNpTkdSN3hhS2FJVEZ6VTgyWkI0RFBibEdEN2tfY3luWXppOXViZNIBzgFBVV95cUxNUWxJai03T1pmdnFsbUUtTl84LU8zY2xOb3FaTXVteXc1ZjNjNVZ6bEtwc1JkaEJwbE9MR3BVbU0wdzVPWXI1UFI5NWpQRkJ6d2RUSWJFTWpOTmZpeHlkRV96SXZIaXJTRzN2Skc1MlR0VjNIMUE3LU0yWVp0UEVCZFVUV0ktalhWTGlIclEzTnM1bmRCeXpPYnlvOGxmQlk5a2QxUlUwb3V0bE4wNWtRSC1aTm5hNjNzVUJINjZaS1FGX0pDOUNMMDZhNFNMQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "BPCL"
+    ]
+  },
+  {
+    "id": "u-20261219-us-fines-greek-shipping-company-2-million-for-ocea",
+    "d": "2026-12-19",
+    "title": "US Fines Greek Shipping Company $2 Million for Ocean Pollution: What the Interunity Case Means for China–US Maritime Trade Relations",
+    "body": "US Fines Greek Shipping Company $2 Million for Ocean Pollution: What the Interunity Case Means for China–US Maritime Trade Relations",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "China",
+      "US Maritime Trade Relations"
+    ],
+    "src": {
+      "t": "Business Upturn",
+      "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZDY5bzMzcU04YmpnZkhvNjVCb2xyUlo2Q0hQMjNZZ3Bwekpva2VOT0xDRkRjSl9acnh0WEtzcWpSLWFpcS11Q3J6X0lWZFRJckd0TEFNdmU1SXl6WFRNLUNDSTNoa08yaUVZTk5UUjFrRjdzWkY0NmQzUi1PYUtfeWg1MTNKVF84cy1rUE5NZlRNVUdTTG1wbFBoaWVCMTlOY0ZFNXpsYWN6dkVXdDU2eXBUbEJuT09QVHc5THdYRzhLYnRybklYbVJPWklYRnA0N3YxVVlFRExNbXJPZDJfSnZjb3N6LVZhOVNYY1RIcms3YVRPUlRfSk9IaHJmNVdGYXhNMS0wUmRuZjJnVHVlSg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "US Maritime Trade Relations"
+    ]
+  },
+  {
     "id": "u-20261218-kuehne-nagel-to-buy-nordic-motor-carrier-freja",
     "d": "2026-12-18",
     "title": "Kuehne+Nagel to buy Nordic motor carrier Freja",
@@ -544,6 +680,406 @@
     "orgs": [
       "Nvidia",
       "AI Giants"
+    ]
+  },
+  {
+    "id": "u-20261218-us-agrees-to-extend-trump-tariff-refunds-for-small",
+    "d": "2026-12-18",
+    "title": "US agrees to extend Trump tariff refunds for smaller importers",
+    "body": "US agrees to extend Trump tariff refunds for smaller importers",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Reuters",
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-canada-slaps-tariff-on-some-imports-containing-rus",
+    "d": "2026-12-18",
+    "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+    "body": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Reuters",
+      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc19wbDczeVNMeFRBWjBkQmRSMlNsNDRNN0tnTVVEWmdaeDlIcWVrVjVCcHJZV1N4bzhNVkoweG8zcnNMMlMyWlNPVUloR0gxTmROVHhyNk9KTU1pZzdZVDV3SWFaV1ZzeFo5T1FGTkpUVTVfMGFleVZnQUdJaVdTTG5RVGZXeEg5RHRZVUpiQURab1BUTTZOSDE0X09iOUd1X05HbkIzZTJRU2hEVmF3bTd6TUVHSXU3VEJQdWNldw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-canada-us-almost-there-on-tariff-deal-carney-tells",
+    "d": "2026-12-18",
+    "title": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
+    "body": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Bloomberg",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOXgwZmlaSmhnSktGczk4dl85VTFoOVpaNEFkdU5EV0hDZU04VkdjV3UyeTlNM0MzNVRzMDR3RlJmSDFSMUdNdUNKemZuQjg2ekRPWjFDa2prcFF2ZDY0b3JxWDdKNGtDSEYxUDQwdElPRXBSX1NLYWVOUFI4dXpNaGJzcHg4RFY1dFFrbkxMMUdSaEVqRDNtU2hFeUJEaEstQXVRSDRadEY?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-judge-orders-trump-tariff-refunds-in-class-action-",
+    "d": "2026-12-18",
+    "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
+    "body": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Bloomberg",
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-harmonized-tariff-schedule",
+    "d": "2026-12-18",
+    "title": "Harmonized Tariff Schedule",
+    "body": "Harmonized Tariff Schedule",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "United States International Trade Commission (.gov)",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83YjV2VmhuZHJOVEV5bm43T2JTY0pJWHZPdi0yemxBUGFrelZlRTItWHdoQkZPNXJ0bmI1VjdEVG5ZSHJPZ1lUVzVKRlJmVUYzUnpVYnFR?oc=5",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-new-developments-in-tariff-litigation",
+    "d": "2026-12-18",
+    "title": "New Developments in Tariff Litigation",
+    "body": "New Developments in Tariff Litigation",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Sandler, Travis & Rosenberg, P.A.",
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT3JWUEFMV0Q1Q09VOWJDUldzX0twa0FkVk9KVVlibjQtRHhyWHhYQlliTjBvUXBxUDByS3pwRW9MQno3QkVEWDNjLTRjZW5wTFVUNDk0T2JGSHMxdndWRmQzQVg5OVFNV19BNkZuWTYzVVpEaTduTXJzYVRRSUY2ZUs0RUUxNTNKZjA4bllKUGdvY215dGRzRFE2MFNTVUQ0M1RNSXNFcVdNb0lhSUE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-us-government-to-extend-trump-tariff-refunds-to-sm",
+    "d": "2026-12-18",
+    "title": "US government to extend Trump tariff refunds to small importers",
+    "body": "US government to extend Trump tariff refunds to small importers",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Al Jazeera",
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-nahb-coalition-urge-administration-to-delay-jan-1-",
+    "d": "2026-12-18",
+    "title": "NAHB, Coalition Urge Administration to Delay Jan. 1 Tariff Hikes",
+    "body": "NAHB, Coalition Urge Administration to Delay Jan. 1 Tariff Hikes",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "National Association of Home Builders | NAHB",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50QTNLTUJwWVUwWnc0MHhKTlphRjFYd3RTQzVQTm9kZTZFSTVwUUxyUV9jSm5nQWNhYnNjTkJlNXpRM01TbmlCcU9KUXpQWWVCakVCcWIxQjA0QQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "Coalition Urge Administration"
+    ]
+  },
+  {
+    "id": "u-20261218-small-businesses-end-2026-with-healthy-looking-sal",
+    "d": "2026-12-18",
+    "title": "Small businesses end 2026 with 'healthy-looking sales and thin margins' as tariff bills pile up",
+    "body": "Small businesses end 2026 with 'healthy-looking sales and thin margins' as tariff bills pile up",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Fortune",
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOGpZNEpiZDk3X29BNzR2NUFKRm1ycEg0X3ZvYlVMTEJKYS1OclJFTGFXbllJTU9pT3FnZ0hJSERDamZ6TUMtb09JUXBDcTFCUUFKaXl1M3hxeXQzQXhuNHAyOWhMSHg4Q3JQZ3hvTEdIMjJIcmRiYUlUQ29lXzkwMlphX2NFS1RKYVE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-ny-provides-tariff-relief-to-farmers",
+    "d": "2026-12-18",
+    "title": "NY provides tariff relief to farmers",
+    "body": "NY provides tariff relief to farmers",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "The River Reporter",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTXBfd0lwS2loMktFdlM2eHNaZHVlTGFKVnBPTWU5cjJTMUYwSXU1T3VZaDlnSlZVWmwwUS1QTUY0cUhsejhyVl9nYjR3c2kxMXhDdFRuVlVsR2F6UkctQXZ1a1VFZEZsTkxVc3dnRXJYU09lMWhBUWFYMkd6aUNnbkRHWQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-canadian-town-reverses-american-flag-ban-amid-trum",
+    "d": "2026-12-18",
+    "title": "Canadian Town Reverses American Flag Ban Amid Trump Trade War",
+    "body": "Canadian Town Reverses American Flag Ban Amid Trump Trade War",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Newsweek",
+      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZTFGVk1ncldsQy1WYXdhMXBpRkpaNHJrcHBteGdKZ3MxTlhWMmFMenhnOGdNWjdRcGlRUDRmVURDZXFnRDhuQkNqQ205MHRUbktlYXpIRlRwR09hSm1CcDdaZGRCaXlXWDlmNkJOQ2Y4alF3X1ZUa0x5ajFhQVI4ckNrM2Nfd2R2YVZTV2czVUtMdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-stock-market-today-dec-18-apple-rises-on-micron-me",
+    "d": "2026-12-18",
+    "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+    "body": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "Apple"
+    ],
+    "src": {
+      "t": "The Motley Fool",
+      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc1VKSkN6LTdiaERFUW03czlCTG0zS3ZGTG5kazF2TklLWkxaQ0cxTUN6U0poMWJUMDFmWGdVc2tUTU5LNko0VC1WYkhvU1hoVHlWY0hSNm5jUVlnRGRNaHk3M0dHemxQUG51ZUo5TnpVNUhIdFFpcWR6X0h0c3h3d2xIS19VY2ZGM2FGaF9fWXdxMUtwcWpZX0NJTV9zM0hWOEFfQTRNSHJQcTNXNXRRb1lXY05VZ21palVZRldvYXk1OFBETFJwUHJzTzF2eHJXZUpF?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "Apple"
+    ]
+  },
+  {
+    "id": "u-20261218-mea-has-enough-natural-gas-for-winter-but-long-ter",
+    "d": "2026-12-18",
+    "title": "MEA has enough natural gas for winter, but long-term supply concerns remain",
+    "body": "MEA has enough natural gas for winter, but long-term supply concerns remain",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Natural Gas",
+      "MEA"
+    ],
+    "src": {
+      "t": "Mat-Su Sentinel",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkpDRm90a3FmMkpibHlSZUdob2VSeGFRdVRPalQzWVBUMkpnSUtaVkg2WlJIOVVZcl8tUGk0NG5nNUNDNXRvZVRRSFQ0eUh0WnBoRDRRLU5mUEZfVkpFQWFhNWNjLUJsSkJ4OUtmaG1pQTFxbzJ5STNRY2JTZ1JEYkQxTWRhSFExN0VHaWhSbDA4OFhodWlyekthZE5VcVFIWVBLSUZtbjY?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "MEA"
+    ]
+  },
+  {
+    "id": "u-20261218-allianz-trade-to-sell-brazilian-joint-venture-to-s",
+    "d": "2026-12-18",
+    "title": "Allianz Trade to sell Brazilian joint venture to Solunion",
+    "body": "Allianz Trade to sell Brazilian joint venture to Solunion",
+    "why": "Major deals often signal shifts in supply capability or new market access.",
+    "sectors": [
+      "strategicpartnershipsma"
+    ],
+    "type": "Strategic Partnership",
+    "companies": [
+      "Allianz Trade",
+      "Solunion"
+    ],
+    "src": {
+      "t": "Business Insurance",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjc3bXRMbFo2bU92ajZNV2xTTGZISWUzUzRYem45NlFnVjF0eENQdWJGemd6YnMtajU4ZkNCT1BFV2lhb0ZiRE83V3QxZzgzREFkaHZXUTJnc3pRaTVlalNjWDdocHgzQTFCdVJfV2x5cEY1bHYyek5ldlFtQ3NiR1RyLXQzamdSVXVZSFpOZGJHRURuam5n?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "Allianz Trade",
+      "Solunion"
+    ]
+  },
+  {
+    "id": "u-20261218-greek-shipping-company-pleads-guilty-in-u-s-over-i",
+    "d": "2026-12-18",
+    "title": "Greek Shipping Company Pleads Guilty in U.S. Over Illegal Discharges of Oily Waste",
+    "body": "Greek Shipping Company Pleads Guilty in U.S. Over Illegal Discharges of Oily Waste",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "Greek Shipping Company"
+    ],
+    "src": {
+      "t": "Data Portuaria",
+      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQkJaS00xX21DYzRwTVNwVThLUElmNHRZeW9ZaUMwSGREZEpfT0h1WTRyRS1Zbm51LTNvZGZjRElreTNpUDB2R2ZLQVp1YTFBRkdCcXhIdy02amcxNWlyTkZ1SlRlTGdqQlllQlZVTlM0djdJd3pXbTRhdHpScklnVDNScm9XVjhYUms3aGVNOXJEZVI0TkZiY2tPMlA1U2I4M2YxalFQUmRhZHRaY084M0R2MzlVOEg0d2FTTzAwaWVRUVhSbHVr?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "Greek Shipping Company"
+    ]
+  },
+  {
+    "id": "u-20261218-varun-shipping-company-ltd-share-price-fundamental",
+    "d": "2026-12-18",
+    "title": "Varun Shipping Company Ltd – Share Price, Fundamentals & Ratios",
+    "body": "Varun Shipping Company Ltd – Share Price, Fundamentals & Ratios",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "Varun Shipping Company Ltd",
+      "Fundamentals & Ratios"
+    ],
+    "src": {
+      "t": "Multibagg AI",
+      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jM25zTXNlazhIWnYtVENGdjhIX0xaNngySF9KTF84VExuYTM5UDRsdC1RSWpnNTUyQTF6QnJ3OTljSVZWVng2VUUwX1h0X0xmektfdlJUSncycjYwdWpjd1hydXpyRDllVWU4UnZVamFiZHhSVGpz?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "Varun Shipping Company Ltd",
+      "Fundamentals & Ratios"
+    ]
+  },
+  {
+    "id": "u-20261218-gujarat-hc-orders-refund-of-igst-on-ocean-freight-",
+    "d": "2026-12-18",
+    "title": "Gujarat HC orders refund of IGST on ocean freight for July 2017 with 6% interest; appellate order on limitation set aside",
+    "body": "Gujarat HC orders refund of IGST on ocean freight for July 2017 with 6% interest; appellate order on limitation set aside",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "Gujarat HC",
+      "IGST"
+    ],
+    "src": {
+      "t": "TaxCorp AI",
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTWNLTDhBa3JxbXFxUFg0emh4SW9nbERpX3RSM2hURU53dzNzVm5lR1lXaERWd3NaWk5FMDNYLXpTcDlIbldnRG95TGNVVUpIaEJMT25rb3JOdHdzVDdaRzRjVnZlR0U4NWpJMlNJWDlNdlFMQjg5OVhaYWRuTktDanJMWURPODQwc1lFU0ExWXBWY210bjJKZHkyRXpwbHg1YWwta3FyMFlVSkxzQ0E?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "Gujarat HC",
+      "IGST"
+    ]
+  },
+  {
+    "id": "u-20261218-import-prices-smashed-all-estimates-on-memory-chip",
+    "d": "2026-12-18",
+    "title": "Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too",
+    "body": "Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too",
+    "why": "Understanding retail strategy helps anticipate how supply shocks will be priced to consumers.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "type": "News",
+    "companies": [
+      "Fed",
+      "Power",
+      "Micron"
+    ],
+    "src": {
+      "t": "TIKR.com",
+      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ2ZyczVMdGlQT3ZiUkhibGpwTUVvZkQ4NHlHT3U2Ny1yel9idmk4cXJvSncxRmlrU25leXBiOUpVdHZLS2RrT29HY0VpMGJoZlJKajJMLS0tRDBkOUF6d1BINUZqOXVkbTdKYkcxLWt4Z3JsaXZ2NVBtZzdma0t4dDZtXzJ5T2pZRGlMOGtWcEZEVjZiNlJpWXJGNVJkQlRaRVJRLW5faG5CRjNsbS1HaDZnd0tLUDl0SFBFZ1owNndSS2x2Wmc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "Micron",
+      "Fed"
     ]
   },
   {
@@ -1255,6 +1791,52 @@
       "q": "news"
     },
     "addedAt": "2026-12-18T16:38:42.231Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-us-customs-lifts-import-ban-on-giant",
+    "d": "2026-12-17",
+    "title": "US Customs lifts import ban on Giant",
+    "body": "US Customs lifts import ban on Giant",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "US Customs and Border Protection"
+    ],
+    "src": {
+      "t": "Escape Collective",
+      "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44b0Q2Q2ZFOVJ1NTFGYlc3TTJ1RDBwbVd0MXlWblIyZVp5dEJFWk5ucHJnb1Y1cjlzaVE2eTNhRm9TUVhfeUtvNFhlanJITHNOaGdZOVZGV1JkZlBCV0VpQnloc3RYYjRnYlJxV2ZSdmg5NE9w?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "US Customs"
+    ]
+  },
+  {
+    "id": "u-20261217-micron-mu-price-target-raised-to-1-575-on-tight-me",
+    "d": "2026-12-17",
+    "title": "Micron (MU) Price Target Raised to $1,575 on Tight Memory Chip Supply",
+    "body": "Micron (MU) Price Target Raised to $1,575 on Tight Memory Chip Supply",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "Target"
+    ],
+    "src": {
+      "t": "GuruFocus",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3oxWGJFdmhmcEZtRTAzWTdiQzZBMk14U2xsYVNGX2NHa1ZZOWhld2lDRkdLaXMwT3dLY1AwTDh5TlRIN21jaGtzTkJZWkV3X2lmclJ0MHh0ZElWVGpDRnhpY1ZvRHNvRmMxUm1hMW5JQXVRdWRpbzJHeHEycTJwbjlJeGhSTGJEYmQycEo1ZTJhbk5uV0t2S3oyYy1KUGUtTk0yNDJEYw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
     "auto": true,
     "orgs": []
   },
@@ -2225,6 +2807,77 @@
     "addedAt": "2026-12-18T16:38:42.231Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261216-supreme-court-upholds-importer-s-right-to-release-",
+    "d": "2026-12-16",
+    "title": "Supreme Court Upholds Importer's Right to Release Goods Without Demurrage Charges — Customs Authorities' Detention Found Illegal. The court affirmed that the customs authorities cannot absolve themselves of liability for demurrage charges when their d",
+    "body": "Supreme Court Upholds Importer's Right to Release Goods Without Demurrage Charges — Customs Authorities' Detention Found Illegal. The court affirmed that the customs authorities cannot absolve themselves of liability for demurrage charges when their d",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "type": "Freight Rate Spike",
+    "companies": [
+      "Supreme Court",
+      "Customs Authorities"
+    ],
+    "src": {
+      "t": "Lawtext",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJb1JGM1RNMDRVUVZYeVhocHhQWVFjSUNnNjV0Z0J1eXdZZWNUVjAxQmZSNDYyLXc1SkpNNnNma29NSjJ2U2hhZzdyd2xhRXpBRXM5djFRMnd6SGhmcUVOdnFKUlB0Zw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "Supreme Court",
+      "Customs Authorities"
+    ]
+  },
+  {
+    "id": "u-20261216-micron-mu-expands-apple-partnership-with-u-s-made-",
+    "d": "2026-12-16",
+    "title": "Micron (MU) Expands Apple Partnership With U.S.-Made Memory Chip Supply Deal",
+    "body": "Micron (MU) Expands Apple Partnership With U.S.-Made Memory Chip Supply Deal",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "GuruFocus",
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd2Y4RThGODRsd3RtUXE5WV9SWVBFQ0JtaUtWTEdXbDhNX3lMME5TV2JHd1pSaElJRjRydFNRLXlYcjZlbjNpTkVxeGhRcWRuM3VUWFhIdW9VQXk5eDNGbkJMLVk5ZkdUTmp0RWQ1cG5xaW5XeXNWazhGMEpKMS02Ui04T1NRNkZDTjYzTVhuQUtxVzA4NHBnMFJTQTd2RzB1VnhFUWhXMlNYWXFmNDNV?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261216-kocaeli-includes-a-price-increase-at-the-city-thea",
+    "d": "2026-12-16",
+    "title": "Kocaeli includes a price increase at the City Theatres in its draft revenue tariff for 2027",
+    "body": "Kocaeli includes a price increase at the City Theatres in its draft revenue tariff for 2027",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs",
+      "retailstrategypricing"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "City Theatres"
+    ],
+    "src": {
+      "t": "Foro3D",
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOW16S1ZhTjlRRV9XbUhSM2paNWdUVkdmMXFOQW5kN01McEFJdEpvUXpyakN6RkRfWXhuU2tqRDJzNmlZOFR0bnd6MEI2VVRETTBvc1BwVEVpdnRPTXpibWg5MjVZMVFza1B5MmZSTGhnRXdSZ0UyNlVZdnJxTGhGc3A3N2p1MmliTWV4dFpJSnlDNktYX3p3ei1aQ3llVHZUZ08xS3BGYXhqODUzOHVKUg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": [
+      "City Theatres"
+    ]
   },
   {
     "id": "u-20261215-u-s-and-india-sign-trade-deal-with-tariff-details-",

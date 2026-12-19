@@ -1469,6 +1469,28 @@
     "ref": "u-20261217-outlook-27-insight-us-tariff-policy-trade-deals-to"
   },
   {
+    "id": "c-20270101-trump-tariff-hikes-implementation",
+    "d": "2027-01-01",
+    "approx": false,
+    "title": "Trump Tariff Hikes Implementation",
+    "why": "The NAHB coalition urges a delay to these tariff increases scheduled for the start of 2027.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261218-nahb-coalition-urge-administration-to-delay-jan-1-"
+  },
+  {
+    "id": "c-20270101-hapag-lloyd-freight-rate-hike",
+    "d": "2027-01-01",
+    "approx": false,
+    "title": "Hapag-Lloyd Freight Rate Hike",
+    "why": "Rates on India–North America and Europe trade routes are set to increase by US$1,000 per container.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "ref": "u-20261218-hapag-lloyd-announces-us-1-000-per-container-freig"
+  },
+  {
     "id": "c-20270103-potential-us-tariff-escalation-targeting-canada",
     "d": "2027-01-03",
     "approx": true,

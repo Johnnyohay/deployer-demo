@@ -2,18 +2,18 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "The US tariff landscape has shifted from a broad freeze to targeted probes and bilateral deals, with the Trump administration opening six Section 301 tariff probes while negotiating specific reductions like cutting Indonesia's rate to 18% and establishing an interim India deal where India faces a 17% tariff but commits to buying $500 billion in US goods over five years. Meanwhile, global trade tensions remain high as China prepares for a full-blown trade war, Mexico exited the G20 without a US deal, and Texas importers have already paid $47 billion in new tariffs. In the retail sector, thousands of US firms are still waiting for tariff refunds, creating uncertainty about when major retailers will deploy their capital.",
-    "money": "Walmart faces existential risk as Congress investigates repealing Trump's tariffs, which could deplete its $2.9 billion refund pool before it can be used to cut prices or pass costs to consumers; in contrast, Costco has successfully deployed $489 million of its refund pool directly to members via price cuts, establishing a competitive advantage that Best Buy and TJX cannot yet match due to their undisclosed but unutilized refund positions.",
+    "state": "The US mid-term election is approaching as the Trump administration faces six active Section 301 tariff probes while simultaneously negotiating bilateral deals, such as Canada's commitment to $250 billion in India investments under a new trade agreement. A federal judge recently ordered Trump tariff refunds in a class-action lawsuit, a ruling opposed by the US government that has forced an extension of refund eligibility for smaller importers despite thousands of firms still waiting for their capital. While major retailers like Walmart face existential risk from congressional investigations into repealing tariffs, Senator Edward Markey has sent letters to Amazon, Walmart, and Target urging them to keep these refunds out of executive pay packages.",
+    "money": "Walmart faces existential risk as Congress investigates repealing Trump's tariffs, potentially depleting its $2.9 billion refund pool before it can cut prices or pass costs to consumers. In contrast, Costco has successfully deployed $489 million of its refund pool directly to members via price cuts, establishing a competitive advantage that Best Buy and TJX cannot yet match due to their undisclosed but unutilized refund positions.",
     "watch": "Monitor whether Congress enacts legislation to repeal tariffs before major retailers exhaust their refund pools and observe if the US Supreme Court's recent turn-down of the Apple Watch import ban signals broader shifts in trade enforcement authority. Additionally, track how new drone tariff rules might impact defense contractors like AeroVironment as China export volumes rise amid looming import bans on critical supplies like tungsten.",
-    "briefedAt": "2026-12-18T16:45:50.041Z"
+    "briefedAt": "2026-12-19T15:48:13.731Z"
   },
   {
     "id": "logisticsfreightrates",
-    "heat": 2,
-    "state": "Port congestion remains at near-pandemic levels in the UK, India (Kandla), Nigeria (B'Odogwu), Ghana (Tema), and Gdansk, causing demurrage threats and forcing carriers like Hapag-Lloyd, MSC, and Maersk to divert calls to Liverpool. Freight costs have surged with a $1,000 hike on the India-Europe route announced for January 2027, while futures signal a potential February collapse driven by Panama Canal drought risks despite record capacity.",
-    "money": "Shipping lines are winning the near-term rate rally; Höegh Autoliners posted a prorated net rate of $81.1 per CBM in November, and Yang Ming reported revenue up 66% year-on-year to NT$21.17 billion as they absorb costs passed to retailers.",
-    "watch": "The next move is whether major carriers can absorb rising demurrage threats from ports like B'Odogwu without further passing costs to retailers, while FedEx and Atlas Air attempt to develop air cargo alternatives amid slowing Asia-Europe trade volume growth.",
-    "briefedAt": "2026-12-18T16:51:32.364Z"
+    "heat": 3,
+    "state": "Port congestion persists at pandemic levels in the UK, India (Kandla), Nigeria (B'Odogwu), Ghana (Tema), and Gdansk, with carriers suspending calls to Liverpool. A newly launched Parañaque container yard aims to ease Manila congestion, though nearly 50 edible oil vessels remain awaiting discharge at Kandla. Global port congestion reliability has fallen to a 2026 low, driving Asia-Europe freight rates higher despite record capacity.",
+    "money": "Shipping lines are winning the near-term rate rally; Hapag-Lloyd announced a $1,000 per-container hike on India-Europe routes for January 2027. Höegh Autoliners posted a prorated net rate of $81.1 per CBM in November, while Yang Ming reported revenue up 66% year-on-year as they absorb costs passed to retailers.",
+    "watch": "Futures signal a potential February collapse in container freight rates driven by Panama Canal drought risks, contrasting with the current rate hike. The next move is whether major carriers can absorb rising demurrage threats without further passing costs to retailers while FedEx and Atlas Air attempt to develop air cargo alternatives amid slowing trade volume growth.",
+    "briefedAt": "2026-12-19T15:47:06.590Z"
   },
   {
     "id": "retailinventorystockouts",
@@ -26,18 +26,18 @@
   {
     "id": "geopoliticalsupplyrisks",
     "heat": 2,
-    "state": "Geopolitical friction is escalating in East Asia as the U.S. raises concerns over Korean auto and chip supply chains, while South Korea challenges American claims of chip overcapacity. Simultaneously, Russia warns it will respond 'globally' to Ukrainian attacks on its vessels outside conflict zones, and Iran's energy crisis continues to force school closures and industrial disruptions as the U.S. alleges China has cut off oil exports. In the semiconductor sector, Nvidia unveiled an AI chip supply overhaul to stop China diversion by sharing data with U.S. authorities, though lawmakers criticize existing protections as 'leaky'.",
-    "money": "Nvidia is positioned to win the immediate market reaction as Nomura sees a 52% AI chip supply surge in 2027 following its new controls, driving SanDisk stock up over 12%. In contrast, Dell fell nearly 7% and Micron shares corrected sharply after Nvidia's supply model changes, while Chinese automakers like Nio, Xpeng, and Li Auto address concerns as China's smart-car chip supply chain runs out of time.",
+    "state": "Geopolitical friction in East Asia has intensified as the U.S. raises concerns over Korean auto and chip supply chains, while South Korea challenges American claims of chip overcapacity. Simultaneously, Iran's energy crisis continues to force school closures and industrial disruptions, with the U.S. alleging China has cut off oil exports. In the semiconductor sector, Nvidia unveiled an AI chip supply overhaul to stop China diversion by sharing data with U.S. authorities, though lawmakers criticize existing protections as 'leaky'.",
+    "money": "Nvidia is positioned to win the immediate market reaction as Nomura sees a 52% AI chip supply surge in 2027 following its new controls, driving SanDisk stock up over 12%. In contrast, Dell fell nearly 7% and Micron shares corrected sharply after Nvidia's supply model changes, though GuruFocus raised Micron's price target to $1,575 citing tight memory chip supply.",
     "watch": "Investors must watch if Russia's global response impacts energy and trade routes, and how the $1bn steel import bill drives the push for domestic production. The outcome hinges on whether existing chip protections are deemed 'leaky' during the U.S. Senate probe into Nvidia-linked networks linked to Alice Huang.",
-    "briefedAt": "2026-12-18T16:47:53.835Z"
+    "briefedAt": "2026-12-19T15:49:31.879Z"
   },
   {
     "id": "commoditymarkets",
     "heat": 2,
-    "state": "Global natural gas prices extended a slide as U.S. supply surged, squeezing Houston Ship Channel capacity and pushing domestic markets past a $4 barrier despite failed close attempts. European prices hit two-month lows driven by rising U.S. LNG exports, even as warming weather dampened winter demand and cold fronts failed to lift cash prices.",
-    "money": "U.S. utilities are winning reliability as major providers meet demand at reduced costs, while the Natural Gas Supply Association leveraged $280,000 in lobbying funding to influence regulatory reviews on export permits.",
-    "watch": "Monitor if the bipartisan permitting bill accelerates export capacity to offset potential Gulf disruptions and track whether appeals panels grant environment waivers for natural gas exports.",
-    "briefedAt": "2026-12-17T17:14:49.670Z"
+    "state": "U.S. natural gas prices remain stuck above $4/MMBtu due to a Permian supply surge that has squeezed Houston Ship Channel capacity, while warm weather and ballooning storage levels have driven European prices to two-month lows. Copper is rising from a one-year low as China's supply squeeze offsets demand concerns, contrasting with wheat futures hitting contract lows amid global surpluses.",
+    "money": "U.S. utilities are winning reliability by meeting demand at reduced costs despite the price floor, while Russia races to export LNG to Europe ahead of potential bans and ANR is securing $917M for a Canadian pipeline expansion.",
+    "watch": "Monitor if the bipartisan permitting bill accelerates U.S. export capacity to offset Gulf disruptions and track whether Iran's continued vessel attacks in the Hormuz Strait force further oil price spikes.",
+    "briefedAt": "2026-12-19T15:45:32.230Z"
   },
   {
     "id": "strategicpartnershipsma",
@@ -58,10 +58,10 @@
   {
     "id": "freightlinesshipping",
     "heat": 3,
-    "state": "China-to-US ocean freight rates remain flat ahead of the Lunar New Year, with East Coast costs exceeding $10,000 per container despite Xeneta's forecast for a global rate drop in 2027. Service reliability is now the primary risk driver as U.S. sanctions target Greek and Iranian shipping entities, while India sees export volumes driving rates up from its ports. Meanwhile, Great Eastern Shipping Company closed a ₹735.61 crore buyback despite its share price falling for the second straight day.",
-    "money": "Hapag-Lloyd is winning the acquisition war by submitting revised bids to purchase Israeli carrier ZIM, while Cosco Shipping expands capacity by ordering 12 and leasing four vessels.",
-    "watch": "The Supreme Court's potential reversal of emergency rate strikes if new tariffs are proposed could alter cost structures, while Platts sees potential decline in ocean freight rates in 2027.",
-    "briefedAt": "2026-12-18T16:49:40.084Z"
+    "state": "China-to-US ocean freight rates remain flat ahead of the Lunar New Year, with East Coast costs exceeding $10,000 per container despite Xeneta's forecast for a global rate drop in 2027. Service reliability is now the primary risk driver as U.S. sanctions target Greek and Iranian shipping entities, while India sees export volumes driving rates up from its ports. Hapag-Lloyd is winning the acquisition war by submitting revised bids to purchase Israeli carrier ZIM, while Great Eastern Shipping Company closed a buyback despite share price declines.",
+    "money": "Hapag-Lloyd is winning the acquisition war by revising its offer to purchase Israeli carrier ZIM, while Great Eastern Shipping Company closed a ₹735.61 crore buyback despite falling share prices.",
+    "watch": "The Supreme Court's potential reversal of emergency rate strikes if new tariffs are proposed could alter cost structures, and global ocean freight rates may decline in 2027 according to Platts.",
+    "briefedAt": "2026-12-19T15:46:19.900Z"
   },
   {
     "id": "regionalsupplychains",
@@ -74,9 +74,9 @@
   {
     "id": "retailstrategypricing",
     "heat": 2,
-    "state": "Manufacturing and logistics constraints are driving pricing power, with ChronoScale securing a 72% price increase on existing GPU capacity through an 18-month contract extension. Simultaneously, EU steelmakers backed by J.P. Morgan are maintaining margins via trade curbs while HRC mills firm prices due to limited supply alternatives. In retail, White Dove is expanding independent strategy with mattress collections and Myer is launching a multi-million-dollar Sydney Beauty Hall, though Home Depot faces leadership shake-ups.",
-    "money": "Manufacturers with constrained supply chains are winning pricing battles, evidenced by SanDisk's tight NAND demand, EU steelmakers' margin growth, and ChronoScale's massive capacity hikes. Conversely, carriers like ChronoScale are locking in increases to protect revenue while food stocks gain leverage as tariffs raise cost pressure.",
-    "watch": "Monitor whether the 57.5% SME cost pass-through rate translates into broader retail price hikes as tariffs strain food stocks, and observe if ASML's inability to scale AI machine production limits further semiconductor pricing power.",
-    "briefedAt": "2026-12-16T05:03:18.107Z"
+    "state": "Manufacturers with constrained supply chains are winning pricing battles: ChronoScale secured a 72% price increase on existing GPU capacity via an 18-month contract extension, while Broadcom's custom chips now dictate market terms. EU steelmakers backed by J.P. Morgan maintain margins through trade curbs, and HRC mills firm prices due to limited supply alternatives. In retail, White Dove expands independent strategy with three mattress collections, Myer launches a multi-million-dollar Sydney Beauty Hall, and Aliro hired Campbell Aitken to lead retail strategy.",
+    "money": "Who's winning: Manufacturers with constrained supply chains are winning pricing battles, evidenced by ChronoScale's massive capacity hikes, Broadcom's custom chip dominance, SanDisk's tight NAND demand, and EU steelmakers' margin growth. Conversely, carriers like ChronoScale lock in increases to protect revenue while food stocks gain leverage as tariffs raise cost pressure.",
+    "watch": "What to watch next: Monitor whether the 57.5% SME cost pass-through rate translates into broader retail price hikes as tariffs strain food stocks, and observe if ASML's inability to scale AI machine production limits further semiconductor pricing power.",
+    "briefedAt": "2026-12-19T15:49:13.318Z"
   }
 ]

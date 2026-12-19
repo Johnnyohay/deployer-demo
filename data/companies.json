@@ -147,7 +147,7 @@
     "aliases": [
       "CBP"
     ],
-    "latest": ""
+    "latest": "2026-12-17: US Customs lifts import ban on Giant"
   },
   {
     "id": "suez-canal-authority",
@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-12-17: GEOPOLITICS | Howard Lutnick Defends China Export Controls Amid Cabinet Rifts",
+    "latest": "2026-12-19: US Fines Greek Shipping Company $2 Million for Ocean Pollution: What the Interunity Case Means for China–US Maritime Trade Relations",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -366,7 +366,7 @@
     ],
     "about": "Federal Reserve, central bank influencing interest rates and monetary policy which directly impacts logistics costs and trade financing.",
     "aliases": [],
-    "latest": "2026-11-14: Gov't Tells Fed. Circ. States Can't Revive Temporary Tariff Suit",
+    "latest": "2026-12-18: Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too",
     "addedAt": "2026-11-15T17:43:04.427Z"
   },
   {
@@ -419,7 +419,7 @@
     ],
     "about": "The US Supreme Court recently ruled on importer rights regarding demurrage charges and tariff refunds, impacting customs detention policies and potential financial liabilities for importers.",
     "aliases": [],
-    "latest": "2026-12-14: US Supreme Court turns down Apple Watch import ban case",
+    "latest": "2026-12-16: Supreme Court Upholds Importer's Right to Release Goods Without Demurrage Charges — Customs Authorities' Detention Found Illegal. The court affirmed that the customs authorities cannot absolve themselves of liability for demurrage charges when their d",
     "addedAt": "2026-11-18T19:29:38.195Z"
   },
   {
@@ -839,5 +839,19 @@
     "aliases": [],
     "latest": "2026-12-18: CMA CGM and Port of Los Angeles plan $1bn container terminal expansion",
     "addedAt": "2026-12-18T16:55:33.444Z"
+  },
+  {
+    "id": "supply",
+    "name": "Supply",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "commoditymarkets",
+      "logisticsfreightrates"
+    ],
+    "about": "Generic term for oversupply or supply surpluses, often used in commodity markets and logistics contexts regarding natural gas and shipping capacity.",
+    "aliases": [],
+    "latest": "2026-12-17: Natural Gas Futures Slump After EIA Storage Print Shows Ballooning Supply Surpluses",
+    "addedAt": "2026-12-19T15:48:43.461Z"
   }
 ]
