@@ -1088,6 +1088,407 @@
     "ref": "u-20261127-endy-expands-canadian-store-network-as-small-forma"
   },
   {
+    "id": "c-20261221-harmonized-tariff-schedule-updates-united-states-i",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "Harmonized Tariff Schedule updates (United States International Trade Commission)",
+    "why": "Updated tariff classifications will impact import duties and trade policy compliance.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261219-harmonized-tariff-schedule"
+  },
+  {
+    "id": "c-20261221-para-aque-container-yard-opens-to-ease-manila-port",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "Parañaque container yard opens to ease Manila port congestion",
+    "why": "The new facility aims to reduce bottlenecks at the main Manila port.",
+    "sectors": [
+      "portactivityinfrastructu",
+      "regionalsupplychains"
+    ],
+    "ref": "u-20261219-newly-launched-para-aque-container-yard-to-ease-ma"
+  },
+  {
+    "id": "c-20261221-cabinet-secretary-abalos-vows-to-end-port-congesti",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "Cabinet Secretary Abalos vows to end port congestion with Parañaque yard launch",
+    "why": "Government leadership confirms the strategic opening of the new container exchange.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "ref": "u-20261219-abalos-vows-to-ease-port-congestion-as-para-aque-c"
+  },
+  {
+    "id": "c-20261221-bpcl-entitled-to-70-abatement-on-ocean-freight-for",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "BPCL entitled to 70% abatement on ocean freight for imported crude oil",
+    "why": "A court ruling provides significant cost relief for energy imports.",
+    "sectors": [
+      "commoditymarkets",
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261219-bpcl-entitled-to-70-abatement-on-ocean-freight-for"
+  },
+  {
+    "id": "c-20261221-us-fines-greek-shipping-company-2-million-for-ocea",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "US fines Greek shipping company $2 million for ocean pollution",
+    "why": "The penalty highlights enforcement of maritime environmental standards and trade relations.",
+    "sectors": [
+      "logisticsfreightrates",
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261219-us-fines-greek-shipping-company-2-million-for-ocea"
+  },
+  {
+    "id": "c-20261221-henry-hub-natural-gas-futures-contract-specs",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "Henry Hub Natural Gas Futures Contract Specs",
+    "why": "Standardized contract specifications affect natural gas trading and hedging strategies.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261219-henry-hub-natural-gas-futures-contract-specs"
+  },
+  {
+    "id": "c-20261221-tema-port-congestion-chokes-ghanaian-industry-as-b",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "Tema port congestion chokes Ghanaian industry as B5 Plus suffers production shutdowns",
+    "why": "Port delays are causing significant industrial disruption in Ghana.",
+    "sectors": [
+      "regionalsupplychains",
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261219-tema-port-congestion-chokes-ghanaian-industry-as-b"
+  },
+  {
+    "id": "c-20261221-nashville-leaps-to-no-1-retail-market-in-us-as-she",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "Nashville leaps to No. 1 Retail Market in US as shelf space vanishes",
+    "why": "Retail competition is intensifying as available display real estate decreases.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "ref": "u-20261219-nashville-leaps-to-no-1-retail-market-in-us-as-she"
+  },
+  {
+    "id": "c-20261221-trump-s-50-tariff-threat-on-canada-auto-sector-as-",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "Trump's 50% Tariff Threat on Canada Auto Sector as Deadline Nears",
+    "why": "An impending deadline creates urgency for trade negotiations and supply chain adjustments.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261219-trump-s-50-tariff-threat-on-hangs-over-canada-auto"
+  },
+  {
+    "id": "c-20261221-tis-the-season-for-ieepa-tariff-refunds",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "'Tis the Season for IEEPA Tariff Refunds",
+    "why": "Seasonal timing coincides with ongoing administrative processes for tariff refunds.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261219-tis-the-season-for-ieepa-tariff-refunds"
+  },
+  {
+    "id": "c-20261221-ieag-expresses-outrage-over-tema-port-congestion-a",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "IEAG Expresses Outrage Over Tema Port Congestion As B5 Plus Shuts Down",
+    "why": "International organizations are reacting to the economic impact of port delays.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "ref": "u-20261219-ieag-expresses-outrage-over-tema-port-congestion-a"
+  },
+  {
+    "id": "c-20261221-geopolitics-fuels-global-commodity-shocks",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "Geopolitics fuels global commodity shocks",
+    "why": "Political tensions are driving volatility in international markets.",
+    "sectors": [
+      "commoditymarkets",
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261219-geopolitics-fuels-global-commodity-shocks"
+  },
+  {
+    "id": "c-20261221-container-terminal-port-of-durban-south-africa",
+    "d": "2026-12-21",
+    "approx": true,
+    "title": "Container terminal, Port of Durban, South Africa",
+    "why": "Updates on port operations in South Africa affect regional logistics.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "ref": "u-20261219-container-terminal-port-of-durban-south-africa"
+  },
+  {
+    "id": "c-20261222-us-agrees-to-extend-trump-tariff-refunds-for-small",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "US agrees to extend Trump tariff refunds for smaller importers",
+    "why": "Policy adjustment aims to support small businesses affected by trade barriers.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261218-us-agrees-to-extend-trump-tariff-refunds-for-small"
+  },
+  {
+    "id": "c-20261222-canada-slaps-tariff-on-some-imports-containing-rus",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+    "why": "New trade restrictions impact supply chains involving specific materials.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261218-canada-slaps-tariff-on-some-imports-containing-rus"
+  },
+  {
+    "id": "c-20261222-canada-us-almost-there-on-tariff-deal-carney-tells",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Canada, US 'Almost There' on Tariff Deal, Carney Tells CBC",
+    "why": "Negotiators are closing in on a resolution to ongoing trade tensions.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261218-canada-us-almost-there-on-tariff-deal-carney-tells"
+  },
+  {
+    "id": "c-20261222-judge-orders-trump-tariff-refunds-in-class-action-",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
+    "why": "Legal rulings are shaping the enforcement and refund mechanisms of trade tariffs.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261218-judge-orders-trump-tariff-refunds-in-class-action-"
+  },
+  {
+    "id": "c-20261222-new-developments-in-tariff-litigation",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "New Developments in Tariff Litigation",
+    "why": "Ongoing legal battles are influencing trade policy interpretations.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261218-new-developments-in-tariff-litigation"
+  },
+  {
+    "id": "c-20261222-us-government-to-extend-trump-tariff-refunds-to-sm",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "US government to extend Trump tariff refunds to small importers",
+    "why": "Administrative extension provides relief for smaller market participants.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261218-us-government-to-extend-trump-tariff-refunds-to-sm"
+  },
+  {
+    "id": "c-20261222-nahb-coalition-urge-administration-to-delay-jan-1-",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "NAHB, Coalition Urge Administration to Delay Jan. 1 Tariff Hikes",
+    "why": "Industry groups are lobbying against scheduled increases in January.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261218-nahb-coalition-urge-administration-to-delay-jan-1-"
+  },
+  {
+    "id": "c-20261222-small-businesses-end-2026-with-healthy-looking-sal",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Small businesses end 2026 with 'healthy-looking sales and thin margins' as tariff bills pile up",
+    "why": "Tariff costs are squeezing profit margins despite apparent sales growth.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "ref": "u-20261218-small-businesses-end-2026-with-healthy-looking-sal"
+  },
+  {
+    "id": "c-20261222-ny-provides-tariff-relief-to-farmers",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "NY provides tariff relief to farmers",
+    "why": "State-level policy offers specific exemptions or reductions for agricultural imports.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261218-ny-provides-tariff-relief-to-farmers"
+  },
+  {
+    "id": "c-20261222-canadian-town-reverses-american-flag-ban-amid-trum",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Canadian Town Reverses American Flag Ban Amid Trump Trade War",
+    "why": "Local political shifts occur in response to broader trade conflict dynamics.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261218-canadian-town-reverses-american-flag-ban-amid-trum"
+  },
+  {
+    "id": "c-20261222-stock-market-today-dec-18-apple-rises-on-micron-me",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+    "why": "Strategic supply deals are driving market sentiment and stock performance.",
+    "sectors": [
+      "strategicpartnershipsma"
+    ],
+    "ref": "u-20261218-stock-market-today-dec-18-apple-rises-on-micron-me"
+  },
+  {
+    "id": "c-20261222-mea-has-enough-natural-gas-for-winter-but-long-ter",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "MEA has enough natural gas for winter, but long-term supply concerns remain",
+    "why": "Short-term adequacy contrasts with ongoing worries about sustained availability.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261218-mea-has-enough-natural-gas-for-winter-but-long-ter"
+  },
+  {
+    "id": "c-20261222-allianz-trade-to-sell-brazilian-joint-venture-to-s",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Allianz Trade to sell Brazilian joint venture to Solunion",
+    "why": "The sale represents a major shift in energy trading partnerships.",
+    "sectors": [
+      "strategicpartnershipsma"
+    ],
+    "ref": "u-20261218-allianz-trade-to-sell-brazilian-joint-venture-to-s"
+  },
+  {
+    "id": "c-20261222-greek-shipping-company-pleads-guilty-in-u-s-over-i",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Greek Shipping Company Pleads Guilty in U.S. Over Illegal Discharges of Oily Waste",
+    "why": "The conviction reinforces regulatory enforcement in the shipping sector.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261218-greek-shipping-company-pleads-guilty-in-u-s-over-i"
+  },
+  {
+    "id": "c-20261222-varun-shipping-company-ltd-share-price-fundamental",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Varun Shipping Company Ltd – Share Price, Fundamentals & Ratios",
+    "why": "Market data reflects the financial health of a major shipping entity.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261218-varun-shipping-company-ltd-share-price-fundamental"
+  },
+  {
+    "id": "c-20261222-gujarat-hc-orders-refund-of-igst-on-ocean-freight-",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Gujarat HC orders refund of IGST on ocean freight for July 2017 with 6% interest; appellate order on limitation set aside",
+    "why": "Legal precedent regarding tax refunds on historical freight charges.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261218-gujarat-hc-orders-refund-of-igst-on-ocean-freight-"
+  },
+  {
+    "id": "c-20261222-import-prices-smashed-all-estimates-on-memory-chip",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Import Prices 'Smashed All Estimates' on Memory Chips. Micron's Pricing Power Is Now the Fed's Problem, Too",
+    "why": "Supply chain dynamics and pricing power are influencing monetary policy considerations.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261218-import-prices-smashed-all-estimates-on-memory-chip"
+  },
+  {
+    "id": "c-20261222-exports-prop-up-south-central-natural-gas-forwards",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Exports Prop Up South Central Natural Gas Forwards as Mild Weather Lingers",
+    "why": "Export demand is supporting forward market prices despite local weather conditions.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261218-exports-prop-up-south-central-natural-gas-forwards"
+  },
+  {
+    "id": "c-20261222-tell-congress-tariff-refunds-belong-to-working-fam",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Tell Congress Tariff Refunds Belong to Working Families",
+    "why": "Advocacy efforts are pushing for consumer protection in trade policy.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261218-tell-congress-tariff-refunds-belong-to-working-fam"
+  },
+  {
+    "id": "c-20261222-cards-against-humanity-just-refunded-customers-the",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Cards Against Humanity Just Refunded Customers Their Tariff Money. It's a Masterclass in Guerrilla Marketing",
+    "why": "Corporate response to tariffs involves direct refunds and marketing strategies.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "ref": "u-20261218-cards-against-humanity-just-refunded-customers-the"
+  },
+  {
+    "id": "c-20261222-canadian-stock-market-today-tsx-futures-nudge-high",
+    "d": "2026-12-22",
+    "approx": true,
+    "title": "Canadian Stock Market Today: TSX Futures Nudge Higher On Oil Spike And Retail Test",
+    "why": "Market movements are driven by commodity prices and retail sector performance.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261218-canadian-stock-market-today-tsx-futures-nudge-high"
+  },
+  {
+    "id": "c-20261223-us-customs-lifts-import-ban-on-giant",
+    "d": "2026-12-23",
+    "approx": true,
+    "title": "US Customs lifts import ban on Giant",
+    "why": "The removal of an import ban facilitates trade and supply chain continuity.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261217-us-customs-lifts-import-ban-on-giant"
+  },
+  {
+    "id": "c-20261223-micron-mu-price-target-raised-to-1-575-on-tight-me",
+    "d": "2026-12-23",
+    "approx": true,
+    "title": "Micron (MU) Price Target Raised to $1,575 on Tight Memory Chip Supply",
+    "why": "Analysts are adjusting valuations based on constrained supply conditions.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261217-micron-mu-price-target-raised-to-1-575-on-tight-me"
+  },
+  {
     "id": "c-20261225-pre-christmas-reefer-shutoff-risk",
     "d": "2026-12-25",
     "approx": true,

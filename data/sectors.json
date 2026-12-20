@@ -2,10 +2,10 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "The US mid-term election is approaching as the Trump administration faces six active Section 301 tariff probes while simultaneously negotiating bilateral deals, such as Canada's commitment to $250 billion in India investments under a new trade agreement. A federal judge recently ordered Trump tariff refunds in a class-action lawsuit, a ruling opposed by the US government that has forced an extension of refund eligibility for smaller importers despite thousands of firms still waiting for their capital. While major retailers like Walmart face existential risk from congressional investigations into repealing tariffs, Senator Edward Markey has sent letters to Amazon, Walmart, and Target urging them to keep these refunds out of executive pay packages.",
-    "money": "Walmart faces existential risk as Congress investigates repealing Trump's tariffs, potentially depleting its $2.9 billion refund pool before it can cut prices or pass costs to consumers. In contrast, Costco has successfully deployed $489 million of its refund pool directly to members via price cuts, establishing a competitive advantage that Best Buy and TJX cannot yet match due to their undisclosed but unutilized refund positions.",
-    "watch": "Monitor whether Congress enacts legislation to repeal tariffs before major retailers exhaust their refund pools and observe if the US Supreme Court's recent turn-down of the Apple Watch import ban signals broader shifts in trade enforcement authority. Additionally, track how new drone tariff rules might impact defense contractors like AeroVironment as China export volumes rise amid looming import bans on critical supplies like tungsten.",
-    "briefedAt": "2026-12-19T15:48:13.731Z"
+    "state": "The US government extended refund eligibility for smaller importers following a federal judge's class-action ruling that Trump administration opposed, while major retailers face congressional investigations into repealing tariffs. Canada is simultaneously negotiating a trade deal to commit $250 billion in India investments and has imposed new tariffs on imports containing Russian steel and aluminum. A Colorado utility commission approved a tariff on data centers to prevent passing costs to customers, and the US International Trade Commission published its Harmonized Tariff Schedule.",
+    "money": "Walmart faces existential risk as Congress investigates repealing tariffs, threatening its $2.9 billion refund pool before it can cut prices or pass costs to consumers. In contrast, Costco successfully deployed $489 million of its refund pool for member price cuts, creating an advantage Best Buy and TJX cannot yet match due to their unutilized positions.",
+    "watch": "Monitor whether Congress enacts legislation to repeal tariffs before major retailers exhaust their refund pools and observe if the US Supreme Court's recent turn-down of the Apple Watch import ban signals broader shifts in trade enforcement authority.",
+    "briefedAt": "2026-12-20T16:02:38.457Z"
   },
   {
     "id": "logisticsfreightrates",
@@ -18,10 +18,10 @@
   {
     "id": "retailinventorystockouts",
     "heat": 3,
-    "state": "Lands' End faces rising fulfillment costs and shipment backlogs during its warehouse management system rollout, while nearly 30% of containers at the Port of Los Angeles have sat nine days or longer due to rail backlog issues. Medicine shortages are worsening because of Durban port congestion, prompting dairy suppliers to adopt touchless merchandising tech like ReposiTrak to manage weekday stock visibility.",
-    "money": "WELCORP remains the clear winner with record H1 EBITDA driven by strong backlog orders that are currently tempering regional supply-chain risks. Australian winemakers successfully captured Canadian shelf space after U.S. wine exports plunged 78%, while new distributors are actively competing for limited retail outlets in West Africa.",
-    "watch": "Industry leaders must monitor how the deepening energy crisis impacts future resolution of global supply gaps and if persistent port backlogs force further SKU reductions in travel retail.",
-    "briefedAt": "2026-12-12T04:03:10.183Z"
+    "state": "Nashville has overtaken New York as the US's No. 1 retail market, yet shelf space is vanishing there; Port of Los Angeles container dwell time remains at 29.7% for nine days or longer due to rail backlogs; UniUni has suspended all US pickups during peak season while Lands' End faces rising fulfillment costs and shipment delays from its WMS rollout.",
+    "money": "WELCORP continues to dominate with record H1 EBITDA driven by strong backlog orders that are currently tempering regional supply-chain risks, while new distributors in Senegal are aggressively competing for limited shelf space in 10 major West African retail outlets.",
+    "watch": "The duration of UniUni's US pickup suspension and whether persistent port backlogs force further SKU reductions in travel retail will determine if Nashville's dominance translates into inventory availability.",
+    "briefedAt": "2026-12-20T16:01:32.556Z"
   },
   {
     "id": "geopoliticalsupplyrisks",
@@ -34,10 +34,10 @@
   {
     "id": "commoditymarkets",
     "heat": 2,
-    "state": "U.S. natural gas prices remain stuck above $4/MMBtu due to a Permian supply surge that has squeezed Houston Ship Channel capacity, while warm weather and ballooning storage levels have driven European prices to two-month lows. Copper is rising from a one-year low as China's supply squeeze offsets demand concerns, contrasting with wheat futures hitting contract lows amid global surpluses.",
-    "money": "U.S. utilities are winning reliability by meeting demand at reduced costs despite the price floor, while Russia races to export LNG to Europe ahead of potential bans and ANR is securing $917M for a Canadian pipeline expansion.",
-    "watch": "Monitor if the bipartisan permitting bill accelerates U.S. export capacity to offset Gulf disruptions and track whether Iran's continued vessel attacks in the Hormuz Strait force further oil price spikes.",
-    "briefedAt": "2026-12-19T15:45:32.230Z"
+    "state": "U.S. natural gas prices remain stuck above $4/MMBtu due to a Permian supply surge that is squeezing Houston Ship Channel capacity, while warm weather and ballooning storage levels have pushed European prices to two-month lows. Copper is rising from a one-year low as China's supply squeeze offsets demand concerns, contrasting with wheat futures hitting new contract lows amid global surpluses. U.S. utilities are maintaining reliability by meeting demand at reduced costs despite the price floor, while Russia races to export LNG to Europe ahead of potential bans and ANR has secured $917M for a Canadian pipeline expansion.",
+    "money": "U.S. utilities are winning reliability by meeting demand at reduced costs despite the price floor, while Russia is aggressively exporting LNG to Europe ahead of potential bans and ANR is securing $917M for a Canadian pipeline expansion.",
+    "watch": "Monitor if bipartisan permitting accelerates U.S. export capacity to offset Gulf disruptions and track whether Iran's continued vessel attacks in the Hormuz Strait force further oil price spikes.",
+    "briefedAt": "2026-12-20T16:02:36.060Z"
   },
   {
     "id": "strategicpartnershipsma",
@@ -50,10 +50,10 @@
   {
     "id": "portactivityinfrastructu",
     "heat": 3,
-    "state": "Global port congestion has intensified, driving reliability to a 2026 low with nearly 50 edible oil vessels awaiting discharge at Kandla. Major carriers are suspending calls in Southampton due to UK delays while CMA CGM and the Port of Los Angeles plan a combined $1 billion expansion. In South Africa, TPT continued manual cargo processing when its NAVIS system failed, and India's VOC Port Authority is investing ₹517 crore in a new terminal at Berth 7.",
-    "money": "Taiwan's Farglory Free Trade Zone profit surged 68.5% with President Lai Chia-ling projecting 2027 cargo volume to rise to 932,000 tons. Meanwhile, the Port of Los Angeles touts record November growth in cargo volume despite the massive infrastructure investment.",
-    "watch": "Monitor whether VOC Port Authority's new terminal alleviates Indian bottlenecks before they cascade into global supply shocks and if the pre-CNY shipping rush increases congestion further.",
-    "briefedAt": "2026-12-18T16:41:50.111Z"
+    "state": "Global port congestion has intensified, driving shipping reliability to a 2026 low as nearly 50 edible oil vessels await discharge at India's Kandla. In Southeast Asia, the Philippines is addressing Manila congestion with a newly launched Parañaque container yard, while Ghana faces severe disruptions in Tema that have caused production shutdowns for B5 Plus. Meanwhile, South Africa's TPT has resumed manual cargo processing after its NAVIS system failure, and Port of Los Angeles reports record November growth despite planning a combined $1 billion expansion.",
+    "money": "Who's winning: The Port of Los Angeles is capitalizing on record volume growth, while the Philippines government is successfully mobilizing agencies to open the Parañaque Container Exchange to relieve Manila bottlenecks. Conversely, Ghanaian industry is losing production capacity due to Tema port congestion, and Azerbaijan saw its foreign trade cargo volume fall 6.4%.",
+    "watch": "Monitor whether the opening of the Parañaque container yard alleviates Philippine congestion before it cascades into global supply shocks, and if the pre-CNY shipping rush increases congestion further.",
+    "briefedAt": "2026-12-20T16:02:45.518Z"
   },
   {
     "id": "freightlinesshipping",

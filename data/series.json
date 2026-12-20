@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:42:07.837Z",
+ "updatedAt": "2026-12-20T15:58:26.963Z",
  "series": [
   {
    "id": "retail-sales",
@@ -9649,8 +9649,7 @@
     "pct": 35.39
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z",
-   "error": "HTTP 403"
+   "fetchedAt": "2026-12-20T15:57:06.620Z"
   },
   {
    "id": "imports-china",
@@ -13806,7 +13805,7 @@
     "pct": 6.99
    },
    "notable": null,
-   "fetchedAt": "2026-12-19T15:41:05.068Z"
+   "fetchedAt": "2026-12-20T15:57:06.620Z"
   }
  ],
  "failed": [
@@ -13814,7 +13813,6 @@
   "retail-inventory-ratio: HTTP 403",
   "import-prices: HTTP 403",
   "deep-sea-freight: HTTP 403",
-  "brent: HTTP 403",
   "imports-china: HTTP 403",
   "imports-mexico: HTTP 403"
  ]

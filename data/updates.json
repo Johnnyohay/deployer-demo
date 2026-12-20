@@ -1,5 +1,47 @@
 [
   {
+    "id": "u-20261220-the-surabaya-container-terminal-tps-will-support-s",
+    "d": "2026-12-20",
+    "title": "The Surabaya Container Terminal (TPS) will support smooth logistics flows ahead of Christmas 2026 and New Year 2027",
+    "body": "The Surabaya Container Terminal (TPS) will support smooth logistics flows ahead of Christmas 2026 and New Year 2027.",
+    "why": "Port bottlenecks are the physical manifestation of supply chain friction.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "www.islnewstv.com",
+      "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RVVFlaUtwMlpaejB0SXdwVWhIMk9WZTY2T0pWWFZ5RXh1RzVFY2l3cjNzNDhMei0tNXp5dEl1Q0dUZkVPZ19Ia3lYR3BrTEhmNXJncXFXSTVaVl9XUXFpY2VUNUR1ZFQya0w2NnFIQ1BYZjhxMGFfZXhBUnBxb3c?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": [
+      "TPS"
+    ]
+  },
+  {
+    "id": "u-20261220-alleged-mixing-of-palm-oil-shipping-company-to-tak",
+    "d": "2026-12-20",
+    "title": "Alleged mixing of palm oil: Shipping company to take matter to court",
+    "body": "Alleged mixing of palm oil: Shipping company to take matter to court.",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The Vibes",
+      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDRzdDlrZTI2eTVNOWFmbDF3SU9kVE1oalktel9YTWkyMlhqNG1XaWJ4aWo1LUROQ0hkMU1Fend2cHBQM19BbDh2aUFwMHFZZlpheVJuc3BpcnhBNFpmYTRJQkZYNTRoV3lTWjZncGx1c3FWOEhwVXhpbXR3VG9lYnlCcEZOTnhqR28xV2hSR1dwVUZSYno0eTNuS29WbFpkeTgzWVlkaFpZLWdSNkdSRFVUMUo5ZXVR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261219-harmonized-tariff-schedule",
     "d": "2026-12-19",
     "title": "Harmonized Tariff Schedule",
@@ -134,6 +176,184 @@
     "orgs": [
       "US Maritime Trade Relations"
     ]
+  },
+  {
+    "id": "u-20261219-henry-hub-natural-gas-futures-contract-specs",
+    "d": "2026-12-19",
+    "title": "Henry Hub Natural Gas Futures Contract Specs",
+    "body": "Henry Hub Natural Gas Futures Contract Specs.",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Natural Gas",
+      "Natural Gas Futures",
+      "Henry Hub Natural Gas Futures"
+    ],
+    "src": {
+      "t": "CME Group",
+      "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYnVwcnJsSW80djRId2VUQnFVQU9Wb3QwbmRYZmMzNG1uZkhUR2Jvajc4bkZMN0xDRnE3dC1PcTdlX0hZakpWS25xek4tVVZPb1BVcm83dmZiTGNXRnRaTG02eUdVNEdaVE5sbHg2SXBjaHR3N0ZCZ0ZPSU5Td2pjY0NBQlhkcGg1eFA2WEVuVmthcGEtcFRmeTBiaDFwdDFJOUNmZWJoZk81Nlk4eXV3TzFvWW5NODFSM0MzQ1dzV1p3MDNUVjRMNE00eWdocW00bDBRTkJUTmVOaGpaME1ySUlPTUxEN3hncGROcFJER3JjcWZRLVdROHhjRzNObGs?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": [
+      "Henry Hub Natural Gas Futures"
+    ]
+  },
+  {
+    "id": "u-20261219-tema-port-congestion-chokes-ghanaian-industry-as-b",
+    "d": "2026-12-19",
+    "title": "Tema port congestion chokes Ghanaian industry as B5 Plus suffers production shutdowns",
+    "body": "Tema port congestion chokes Ghanaian industry as B5 Plus suffers production shutdowns.",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [
+      "B5 Plus"
+    ],
+    "src": {
+      "t": "GhanaWeb",
+      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSmNxTUtNWFRwQ3lGTzZYVW5IMkxEYlMyVzBWM2d3M2g3TlVDbXJDUkhqRXZDSWV2UFVCWEdiSXZxb2lzR2Z1ZHY5OXZzYTRuVG9SY2xIWkROblZGaDNnTEpIQlIwck43WDB1dGRoR0hrQi1fWUJ0U2x5VGVoYXJCYW5ibEhXV2VGc1A2a0ZWVk1oVUpjX1VwQlgtYnVjTkJWeEE5d05EZGJGMHdJLXVZLXpEaDRMVWRvbnJ1VEVoS19GLVQ0d0ZuREI3Q2tIeEMwbEM0S0JFXzE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": [
+      "B5 Plus"
+    ]
+  },
+  {
+    "id": "u-20261219-nashville-leaps-to-no-1-retail-market-in-us-as-she",
+    "d": "2026-12-19",
+    "title": "Nashville Leaps to No. 1 Retail Market in US as Shelf Space Vanishes",
+    "body": "Nashville Leaps to No. 1 Retail Market in US as Shelf Space Vanishes.",
+    "why": "Seeing inventory drain before competitors reveals where the market is overheating.",
+    "sectors": [
+      "retailinventorystockouts"
+    ],
+    "type": "Inventory Alert",
+    "companies": [
+      "Nashville Leaps"
+    ],
+    "src": {
+      "t": "Hoodline",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaF9kdWhhSGpJZGVTaUdOek51aXUzLTRMM0duNXZQdEtCN1RCTnROaU9iTmdvSVkwVkxWMEZUUUdLSUxIUTN1SUhxRUxSZDF5QkJnOVVKRUxNQkJsWnhTTThjcmJkME1vMUJyQ1VzQXpMNnF2OVBoWk1sajUycWxRS3hJUDFySkludFZ2eWFKX3VxMGtmNV9pbFh0djljZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": [
+      "Nashville Leaps"
+    ]
+  },
+  {
+    "id": "u-20261219-trump-s-50-tariff-threat-on-hangs-over-canada-auto",
+    "d": "2026-12-19",
+    "title": "Trump’s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears",
+    "body": "Trump's 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Bloomberg",
+      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261219-tis-the-season-for-ieepa-tariff-refunds",
+    "d": "2026-12-19",
+    "title": "'Tis the Season for IEEPA Tariff Refunds",
+    "body": "'Tis the Season for IEEPA Tariff Refunds.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Reason Magazine",
+      "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT3prZUt1REhJNk1XdW1WMFlHQzFaRnEyNUVhQy1UVFpKRWlQdkl4ZEcwRnBnWTRFbHRwcnZsTHFBeS1IVktpSGdjUHV1b05JWWdZZklDUU5XQmthdWI1LXFSb1ZwWHF5bUl0SzQ3UjYxOU5pTWY1X0M5ODNzSjBvbVRnSQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": [
+      "IEEPA"
+    ]
+  },
+  {
+    "id": "u-20261219-ieag-expresses-outrage-over-tema-port-congestion-a",
+    "d": "2026-12-19",
+    "title": "IEAG Expresses Outrage Over Tema Port Congestion As B5 Plus Shuts Down",
+    "body": "IEAG Expresses Outrage Over Tema Port Congestion As B5 Plus Shuts Down.",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [],
+    "src": {
+      "t": "NewsGhana",
+      "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeUh4NWdYd2kyZ2lUQ0UzWF9rT1dTcTJrNmg1eWZtdWxfT3ljbnlNZVpNaFltRUpzWjhVV0dRY1ZHamNhcGRBaEFRLVdDQldIc3hUdzNxM2ZHVFdjREQyb3ZLdDdRRnFQSTREQzVXVXh4akpXT3F2eXFzeUZFbEFGTS1zTTlFckIwTy1jbmZzeVRJa3p2RDBBNFdldXJTNlNVV3lIdkpYZmsxb2E2QkVZZEtJSi1IWi1yUjNTRkZMWjl0QzNzVFREZ2JMMzVkQUJKNmIwcGprZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261219-geopolitics-fuels-global-commodity-shocks",
+    "d": "2026-12-19",
+    "title": "Geopolitics fuels global commodity shocks",
+    "body": "Geopolitics fuels global commodity shocks.",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Arab News",
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2JBbU9wb3lCOU1uNWx3by1UamNMZlFtZXVNOG1QdEdTTk5KWXZhc1E1cTItV2o4VFhxZzJ1eE1XMEFwdmZFRnZNREZGYUZqUlZiNkNlTmVpUzZObkl3YXFjQU1VNFU4U3ZQZUJ6dHhIMGR0M3IzWDZhZjFLR3hPcl9PNDJMX2JMQVE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261219-container-terminal-port-of-durban-south-africa",
+    "d": "2026-12-19",
+    "title": "Container terminal, Port of Durban, South Africa",
+    "body": "Container terminal, Port of Durban, South Africa.",
+    "why": "Port bottlenecks are the physical manifestation of supply chain friction.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "UNU | United Nations University",
+      "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5BRS1Hb0kzbjNpVHl3aHJVaFloSV9tMWNNTTVDVThHaEFQQXZzNU1xc3ZOUkdRVE0ydXBKQkpURjE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261218-kuehne-nagel-to-buy-nordic-motor-carrier-freja",
@@ -1083,6 +1303,104 @@
     ]
   },
   {
+    "id": "u-20261218-exports-prop-up-south-central-natural-gas-forwards",
+    "d": "2026-12-18",
+    "title": "Exports Prop Up South Central Natural Gas Forwards as Mild Weather Lingers",
+    "body": "Exports Prop Up South Central Natural Gas Forwards as Mild Weather Lingers.",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Natural Gas",
+      "Central Natural Gas"
+    ],
+    "src": {
+      "t": "Natural Gas Intelligence",
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnJEY095cFNWdE1WUGM1NjdMV2ZUWW82aUZtZkNWdndvOTJsUE9NZjdQQmM2eUdKbmtJY0F6clMyd2xBMmdfUXpMbHg2TnFJSzVWT0FycmR4ZnJ4Ry1TYjROS2FnMXkyRXVNWWxFc2VNby1WS19ubkNFU0hNSHJxeF9sQXdJckpncnIzODNoNHhlSW82dlA0eDlMT3Zkb3VWaTU5VFVrOWNuSlhr?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": [
+      "Central Natural Gas"
+    ]
+  },
+  {
+    "id": "u-20261218-tell-congress-tariff-refunds-belong-to-working-fam",
+    "d": "2026-12-18",
+    "title": "Tell Congress Tariff Refunds Belong to Working Families",
+    "body": "Tell Congress Tariff Refunds Belong to Working Families.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Congress"
+    ],
+    "src": {
+      "t": "actionnetwork.org",
+      "u": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPcGVyM18yWS12YnN1Qnl1dmdRSWQyUlpWYXFhZi1SNV9YbXY0dTMxeTVxWW9CTlRBUUgzbXNoeUtwOEVBT2lMNnhVamRiYWJOSUpsVTNtZldtRXl0TDJxRjFTeVJvR0VPMVBST2RfUmxTMG45NkFVM2ZLc0ppd0Z3cnpxazZ0SHF0emZDNXh5ZWV4NDFjU0pnbVBLaVdrRDh2R0VrT2JKQXo4X044aVkyU01hRGQzeFdKOXZJTGc0MkNQOU9GcHJER1F4ek1fX3NzRXBLUGFvYkd4WWNQZkhSTktjUVdKdjZzTHJLS1dXdGtGZUI1czcxZmlFRjF2Q3JNd0VvWE5NZnJkMHBGQ2E0UC15blZ0R1U3SEZHMlg1Y2l5OWppckxqQ2NvMmoxNEd5RGkyZjRvb3BQY2hSbWxjel9TbmNUbndGeUhFTXlQLU9qZjdMZE9wNkxpN2xMcVk1M1VHckhuNmhTZHhTMU1rSk5DU0dYQU9lTVlJ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": [
+      "Congress",
+      "Families"
+    ]
+  },
+  {
+    "id": "u-20261218-cards-against-humanity-just-refunded-customers-the",
+    "d": "2026-12-18",
+    "title": "Cards Against Humanity Just Refunded Customers Their Tariff Money. It's a Masterclass in Guerrilla Marketing",
+    "body": "Cards Against Humanity Just Refunded Customers Their Tariff Money. It's a Masterclass in Guerrilla Marketing.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Against Humanity"
+    ],
+    "src": {
+      "t": "Inc.com",
+      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUmppUUdaZzh3RmczNVhQX1RDVzFhY185VG5wZzlSLWd4T1pTclJvMHd2YVA0UFQwX1M1djdQR3lMa0hQRVRBdTQ1Qkk2OVY1TWpvejc4Q3NXNzFUUlFEdHVEQjlYelRLc2haQjZ3alJ5NHNQaUE5WEVhMV90SmY2U3BXeXlDWk9oVVczRWpLNFREZGhsdTk4SUFmWmZJZ1NTc1E?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": [
+      "Against Humanity"
+    ]
+  },
+  {
+    "id": "u-20261218-canadian-stock-market-today-tsx-futures-nudge-high",
+    "d": "2026-12-18",
+    "title": "Canadian Stock Market Today: TSX Futures Nudge Higher On Oil Spike And Retail Test",
+    "body": "Canadian Stock Market Today: TSX Futures Nudge Higher On Oil Spike And Retail Test.",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Canadian Stock Market"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSDQ3VnROZnpxWS0xWklIYmtoOFNBM0pSZG0tZUxzYWh3TVVRYVBYZ21SV0VHWXRDcWtKLTV5RkZfZXNaY291Q3p6bG9yVU5ZckpyZ3hneERPZ3NacEpkM19rcjBZY09UdkZ0QzhJTUtkSjBCcVRROWZhUWc4SEVIZDlLU0NXVGt4YlB0ZWxCb0ZkZHJEVDl2a3J4UGU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": [
+      "Canadian Stock Market"
+    ]
+  },
+  {
     "id": "u-20261217-outlook-27-insight-us-tariff-policy-trade-deals-to",
     "d": "2026-12-17",
     "title": "OUTLOOK '27: INSIGHT: US tariff policy, trade deals to take shape",
@@ -1837,6 +2155,28 @@
       "q": "news"
     },
     "addedAt": "2026-12-19T15:41:03.191Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-lutnick-s-testimony-highlights-how-nvidia-scandal-",
+    "d": "2026-12-17",
+    "title": "Lutnick’s Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War",
+    "body": "Lutnick's Testimony Highlights How Nvidia Scandal Could Spark U.S.-China Trade War.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Nvidia"
+    ],
+    "src": {
+      "t": "Barron's",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTERHdlBJeXhDNUV0cVdvajA5MnlwaWFTYTZxY3pmazVPTUctWE9qQUJEZ2lVMlpkeE84MXFUdF8tRnQweEQ5SW5RUVdaWm84NTFiSGQ1a0phZUZ1NDA0b0ZKN1V5OGRDOTQ4ZHpOalhhS05Rd2F4MTBvdkRzLU9Wd3Z4S2FYUHRicW1MR1FoYnRUSzlF?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-20T15:57:03.924Z",
     "auto": true,
     "orgs": []
   },

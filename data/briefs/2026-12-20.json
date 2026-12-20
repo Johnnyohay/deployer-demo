@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-20",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "15 new stories. The new stories are led by trade policy & tariffs; the top five are about commodity markets, logistics & freight rates, port activity & infrastructure, retail inventory & stockouts, trade policy & tariffs.",
+  "stories": [
+    {
+      "tag": "Commodity Markets",
+      "h": "Henry Hub Natural Gas Futures Contract Specs",
+      "what": "Henry Hub Natural Gas Futures Contract Specs.",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261219-henry-hub-natural-gas-futures-contract-specs"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Tema port congestion chokes Ghanaian industry as B5 Plus suffers production shutdowns",
+      "what": "Tema port congestion chokes Ghanaian industry as B5 Plus suffers production shutdowns.",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261219-tema-port-congestion-chokes-ghanaian-industry-as-b"
+    },
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Tell Congress Tariff Refunds Belong to Working Families",
+      "what": "Tell Congress Tariff Refunds Belong to Working Families.",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261218-tell-congress-tariff-refunds-belong-to-working-fam"
+    },
+    {
+      "tag": "Retail Inventory & Stockouts",
+      "h": "Nashville Leaps to No. 1 Retail Market in US as Shelf Space Vanishes",
+      "what": "Nashville Leaps to No. 1 Retail Market in US as Shelf Space Vanishes.",
+      "you": "Seeing inventory drain before competitors reveals where the market is overheating.",
+      "ref": "u-20261219-nashville-leaps-to-no-1-retail-market-in-us-as-she"
+    },
+    {
+      "tag": "Port Activity & Infrastructure",
+      "h": "The Surabaya Container Terminal (TPS) will support smooth logistics flows ahead of Christmas 2026 and New Year 2027",
+      "what": "The Surabaya Container Terminal (TPS) will support smooth logistics flows ahead of Christmas 2026 and New Year 2027.",
+      "you": "Port bottlenecks are the physical manifestation of supply chain friction.",
+      "ref": "u-20261220-the-surabaya-container-terminal-tps-will-support-s"
+    }
+  ],
+  "watch": {
+    "h": "Brazil Aircraft Tariff Decision",
+    "why": "Around December 20. The US proposal of a 10% duty on Brazilian aircraft imports is anticipated to be finalized around the end of December."
+  },
+  "idea": {
+    "h": "commoditymarkets",
+    "why": "Monitor sugar and aircraft import duties as early indicators of broader trade policy shifts that could disrupt raw material costs for fashion and automotive retailers. Specific tariff proposals on Brazilian sugar and Embraer aircraft suggest a targeted approach to commodities, which often precedes wider sectoral protectionism."
+  },
+  "auto": true
+}
