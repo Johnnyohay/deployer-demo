@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T15:58:26.963Z",
+ "updatedAt": "2026-12-21T20:04:46.472Z",
  "series": [
   {
    "id": "retail-sales",
@@ -9649,7 +9649,7 @@
     "pct": 35.39
    },
    "notable": null,
-   "fetchedAt": "2026-12-20T15:57:06.620Z"
+   "fetchedAt": "2026-12-21T20:03:15.016Z"
   },
   {
    "id": "imports-china",
@@ -13805,7 +13805,8 @@
     "pct": 6.99
    },
    "notable": null,
-   "fetchedAt": "2026-12-20T15:57:06.620Z"
+   "fetchedAt": "2026-12-20T15:57:06.620Z",
+   "error": "The operation was aborted due to timeout"
   }
  ],
  "failed": [
@@ -13814,6 +13815,7 @@
   "import-prices: HTTP 403",
   "deep-sea-freight: HTTP 403",
   "imports-china: HTTP 403",
-  "imports-mexico: HTTP 403"
+  "imports-mexico: HTTP 403",
+  "world-port-traffic: The operation was aborted due to timeout"
  ]
 }

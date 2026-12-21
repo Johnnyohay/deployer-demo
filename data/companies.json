@@ -244,7 +244,7 @@
     ],
     "about": "Indian shipping firm focusing on gas carriers, with recent dividend declarations and profit jumps.",
     "aliases": [],
-    "latest": "2026-12-16: The Great Eastern Shipping Company - Acme Solar Holdings among 5 stocks that dropped below their VWAPs",
+    "latest": "2026-12-21: Great Eastern Shipping Company Contracts to Sell Jag Pushpa",
     "addedAt": "2026-11-07T16:59:35.572Z"
   },
   {
@@ -258,7 +258,7 @@
     ],
     "about": "A shipping firm experiencing significant Q2 profit growth and seasonal trading activity, relevant to freight rates and logistics performance.",
     "aliases": [],
-    "latest": "2026-11-05: The Great Eastern Shipping Company Limited (GESHIP.NS) Seasonal returns chart - Yahoo Finance",
+    "latest": "2026-12-18: The Great Eastern Shipping Company Limited (GESHIP.NS) Stock Price, News, Quote & History",
     "addedAt": "2026-11-09T14:59:08.636Z"
   },
   {
@@ -284,7 +284,7 @@
     "sectors": [],
     "about": "Leading semiconductor manufacturer whose leadership uncertainty and supply chain issues with Korean partners are impacting global chip availability.",
     "aliases": [],
-    "latest": "2026-12-18: Behind Nvidia's 364-Day Credit Terms: AI Giants' Push Into Custom Chips Shakes Up Computing Power Pricing Power",
+    "latest": "2026-12-20: How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain",
     "addedAt": "2026-11-12T18:51:59.428Z"
   },
   {
@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-12-19: US Fines Greek Shipping Company $2 Million for Ocean Pollution: What the Interunity Case Means for China–US Maritime Trade Relations",
+    "latest": "2026-12-21: GEOPOLITICS | China Warns US Against ‘Silicon Curtain’ as Chip Export Curbs Near",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-12-19: Henry Hub Natural Gas Futures Contract Specs",
+    "latest": "2026-12-21: NYMEX Natural Gas Eases as Hefty Supply Pressures Prices",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -573,7 +573,7 @@
     ],
     "about": "Indian port experiencing a 35% jump in cargo volume, highlighting strong regional trade activity and infrastructure utilization.",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-21: Deendayal Port Handles Record 12 Rice Vessels Amid Port Congestion",
     "addedAt": "2026-11-25T20:38:58.307Z"
   },
   {
@@ -738,7 +738,7 @@
     "sectors": [],
     "about": "A major semiconductor equipment manufacturer facing production bottlenecks, whose output constraints are driving up pricing power in the AI trade sector.",
     "aliases": [],
-    "latest": "2026-12-18: Behind Nvidia's 364-Day Credit Terms: AI Giants' Push Into Custom Chips Shakes Up Computing Power Pricing Power",
+    "latest": "2026-12-21: Vertiv locks in three-year power chip supply from Infineon for AI data centers",
     "addedAt": "2026-12-11T04:37:36.142Z"
   },
   {
@@ -752,7 +752,7 @@
     ],
     "about": "Major US retailer recouping $489M in tariff refunds and using them to cut Kirkland Signature prices, impacting retail strategy and pricing.",
     "aliases": [],
-    "latest": "2026-12-12: ‘Did anybody get the check?’: Costco gets tariff refunds back as Gee, Ursula ask where theirs are",
+    "latest": "2026-12-21: Costco is cutting prices on popular items after receiving $489 million in tariff refunds",
     "addedAt": "2026-12-12T04:06:00.874Z"
   },
   {
@@ -851,7 +851,49 @@
     ],
     "about": "Generic term for oversupply or supply surpluses, often used in commodity markets and logistics contexts regarding natural gas and shipping capacity.",
     "aliases": [],
-    "latest": "2026-12-17: Natural Gas Futures Slump After EIA Storage Print Shows Ballooning Supply Surpluses",
+    "latest": "2026-12-21: NYMEX Natural Gas Eases as Hefty Supply Pressures Prices",
     "addedAt": "2026-12-19T15:48:43.461Z"
+  },
+  {
+    "id": "ieepa",
+    "name": "IEEPA",
+    "kind": "tradegroup",
+    "type": "Trade Group",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "about": "The International Emergency Economic Powers Act is a US federal law that allows the President to take emergency actions in times of national emergency, frequently used to impose tariffs and restrict imports. Recent rulings have extended tariff refund eligibility under this act.",
+    "aliases": [],
+    "latest": "2026-12-18: Tax Trends Summit Encore: The IEEPA Tariff Ruling and Its Aftermath",
+    "addedAt": "2026-12-21T20:16:20.470Z"
+  },
+  {
+    "id": "sony",
+    "name": "Sony",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "retailstrategypricing",
+      "geopoliticalsupplyrisks"
+    ],
+    "about": "A Japanese multinational conglomerate known for electronics, gaming, and entertainment. Recently involved in a legal dispute regarding consumer entitlement to US tariff refunds, which it successfully challenged.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-21T20:16:20.470Z"
+  },
+  {
+    "id": "asml",
+    "name": "ASML",
+    "kind": "containerline",
+    "type": "Container Line",
+    "sectors": [
+      "logisticsfreightrates",
+      "commoditymarkets",
+      "strategicpartnershipsma"
+    ],
+    "about": "Dutch technology company that manufactures the world's most advanced lithography machines used in semiconductor fabrication. It is a critical bottleneck in the global AI chip supply chain, controlling key infrastructure for major players like NVIDIA and TSMC.",
+    "aliases": [],
+    "latest": "2026-12-10: ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
+    "addedAt": "2026-12-21T20:16:20.470Z"
   }
 ]

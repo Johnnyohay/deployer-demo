@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-21",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "38 new stories. The new stories are led by trade policy & tariffs; the top five are about commodity markets, freight lines & shipping, geopolitical supply risks, logistics & freight rates, trade policy & tariffs.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Costco is cutting prices on popular items after receiving $489 million in tariff refunds",
+      "what": "Costco is cutting prices on popular items after receiving $489 million in tariff refunds.",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261221-costco-is-cutting-prices-on-popular-items-after-re"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "The Great Eastern Shipping Company Limited (GESHIP.NS) Stock Price, News, Quote & History",
+      "what": "The Great Eastern Shipping Company Limited (GESHIP.NS) Stock Price, News, Quote & History.",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261218-the-great-eastern-shipping-company-limited-geship-"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "NYMEX Natural Gas Eases as Hefty Supply Pressures Prices",
+      "what": "NYMEX Natural Gas Eases as Hefty Supply Pressures Prices.",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261221-nymex-natural-gas-eases-as-hefty-supply-pressures-"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Deendayal Port Handles Record 12 Rice Vessels Amid Port Congestion",
+      "what": "Deendayal Port Handles Record 12 Rice Vessels Amid Port Congestion.",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261221-deendayal-port-handles-record-12-rice-vessels-amid"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "Vertiv locks in three-year power chip supply from Infineon for AI data centers",
+      "what": "Vertiv locks in three-year power chip supply from Infineon for AI data centers.",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261221-vertiv-locks-in-three-year-power-chip-supply-from-"
+    }
+  ],
+  "watch": {
+    "h": "Harmonized Tariff Schedule updates (United States International Trade Commission)",
+    "why": "Around December 21. Updated tariff classifications will impact import duties and trade policy compliance."
+  },
+  "idea": {
+    "h": "Geopolitical Supply Risks",
+    "why": "Monitor the Trump administration's six new Section 301 tariff probes and China's prepping for a full-blown trade war to anticipate sudden import cost spikes. These developments signal an imminent escalation in US-China tensions, which could disrupt supply chains before competitors react to the resulting price volatility."
+  },
+  "auto": true
+}

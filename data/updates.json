@@ -1,5 +1,620 @@
 [
   {
+    "id": "u-20261221-costco-is-cutting-prices-on-popular-items-after-re",
+    "d": "2026-12-21",
+    "title": "Costco is cutting prices on popular items after receiving $489 million in tariff refunds",
+    "body": "Costco is cutting prices on popular items after receiving $489 million in tariff refunds.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Costco"
+    ],
+    "src": {
+      "t": "ConsumerAffairs",
+      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQmVpaVFyRGdMZUMwZW5CY0Iwbm01SV9zRmZfS1AwMXJDcXhTUE82MmM0YUltaWI1YWI1cl94YmZWWDZIZDhjdV90dHJpcHpUaWl5Q2ZsY0ZNbzQ3QXZEeHVHNTN3c1FYc25iMWJVNkVlXzVJbmJ6OFJYZFZzbWFNRU4xX2plcjFpdFJ0UEFPMDVaSmFRSkNaREZQbmJrbTVWek1Bd3BpM3A1Zkl6enMxa2pJRVdGSnhjblpiRXUwMVlWeWpnajQ3X1hXb1FWdFRwbnc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-nymex-natural-gas-eases-as-hefty-supply-pressures-",
+    "d": "2026-12-21",
+    "title": "NYMEX Natural Gas Eases as Hefty Supply Pressures Prices",
+    "body": "NYMEX Natural Gas Eases as Hefty Supply Pressures Prices.",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Natural Gas",
+      "Supply"
+    ],
+    "src": {
+      "t": "Natural Gas Intelligence",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeFBweFJsTm1hd3R3bDFEMUFFS3dIWUdvYVJlb0RRM3h5MS1LZVY5Q0xXdkd1aENfNU1Ha0lKM1JWNS1XREg1Y0wxRjJJRzVoTHhCYmF2VkdVUVVMcmNCSmZEanpoWWp0Tnlxd2J4THpnRy1PUTQ2dnh5WGowX0VJUDM1SUw0TDZoQmxsQ1dLVjhENnhz?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Natural Gas"
+    ]
+  },
+  {
+    "id": "u-20261221-natural-gas-and-oil-forecast-brent-holds-88-68-as-",
+    "d": "2026-12-21",
+    "title": "Natural Gas and Oil Forecast: Brent Holds $88.68 as Goldman Ties WTI Gap to Freight",
+    "body": "Natural Gas and Oil Forecast: Brent Holds $88.68 as Goldman Ties WTI Gap to Freight.",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Natural Gas"
+    ],
+    "src": {
+      "t": "FXEmpire",
+      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQjh2elh3NGtXLXlwZTJrZXFDMlUyYy1Fb3JOamlnaVF6Rm1fUUVVR3J1OWJ0S3dfN3I0SlE2MmxBeXBCM1h2TjYyNm5jd0w0dWFSb3dJaWdUV0pyWlJGVy10SmNTclNzemVuWUQ3RFVtZFNWeUxSX2N6aWR4Z3RxTkh3WVkwR2ttQ2VyU2tTaVgzbWZhTkRVZWU3Nkt4UEJTYUhsQ1V5RnJWc29MNGlVTTlRZFpYWG9KMGRwQ3NWbUg5SV9RTWd3S1piN2k?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-trade-court-extends-ieepa-tariff-refunds-to-import",
+    "d": "2026-12-21",
+    "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion",
+    "body": "Importers could be due as much as $30 billion in refunds from illegal tariffs after a judge's trade court ruling .",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "FreightWaves",
+      "u": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "IEEPA"
+    ]
+  },
+  {
+    "id": "u-20261221-costco-cutting-prices-on-steaks-baby-wipes-and-mor",
+    "d": "2026-12-21",
+    "title": "Costco cutting prices on steaks, baby wipes and more with tariff refund",
+    "body": "Costco cutting prices on steaks, baby wipes and more with tariff refund.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Costco"
+    ],
+    "src": {
+      "t": "NewsNation",
+      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSTdITE1yTnpxSHJDQkJEdWVwc3dSZ1VWM1k2emNfTkdrVVViT0NpU3JEbEhlTGVaa3RQYkhhcElURVB4TDhvVk84YWlsZ0lIcUpGVlVaYjVISEMyXzRHRlQ0NTBhSjF0bTMxR3NwR2s2TXRmeTJGUW5RZUlrVHJ1UDUwNlFUTXktVjViamFmbU01Z9IBlwFBVV95cUxNelA2aVplaWVXRDk4T1ZfZVBqOGFjaXFtYm1YN01fWlpsU2F6OXFDT1lVcGwtMlZhZk5ib19SZFN5dTNPa081ZUFVTFFVMVBYOGdLVjVPSUVNai0wMjhxOS1maTBFWUJRS3VYMHlDMG03cUFkMEZxVER6QVFLVGNiNzJaRDY4UVFNNXppUElEanFHUUxPTnY0?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Costco"
+    ]
+  },
+  {
+    "id": "u-20261221-costco-ceo-says-company-is-passing-tariff-refunds-",
+    "d": "2026-12-21",
+    "title": "Costco CEO says company is passing tariff refunds to customers. Here are some discounted products",
+    "body": "Costco CEO says company is passing tariff refunds to customers. Here are some discounted products.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Costco"
+    ],
+    "src": {
+      "t": "WKYT",
+      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNczFPVVV6TVFwSmdaMXRnQmtJbllHdWZzSlJLekd1aUpjSTFKQzkzRDd6SXlGZy1WMzYtMUtzQVdzek5BTFhCMTB6d1hNV2dtZXFHTHU5UjJKZThQTDRnc1daN1llWlB2RXdlOUd1ZUdqd3hJaVk1M3BZTnFPaUwyQTBZTlp2LWdBWWZqREZvT3FhVkN4THFkeTJjQVJtM0NvSG5vWGtfZHJEbVgtTDRVaHpzM2hDdXJGbEhkSzRUWVd6anBI0gHYAUFVX3lxTE1TcHk1MkZFT0d2c29LN09Ldi1PazVTbVo5ZDJxTDVzUnlxZDlfVHh1Z1FGdlAyaV9lMl9fUjlpV3ByU0xkdUg0Ymx6X0FfSFNLeURXUXBoQThRSm9Oc1cxczR4OVVFRjdMdzMtUU5NT2hwN0tzSGNFWm1ja2xwNzlKOWtkdENObkkwc3V1enRtaXVKUkdKcGlDRF9HLWZMa2ZBalBiNDBzSjd4Njl4cHhiQ0VHbkdHV21xVzhkX2xtOXJaREZoZFN1U09fR1dDNFlTZWxIVXprVg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Costco"
+    ]
+  },
+  {
+    "id": "u-20261221-deendayal-port-handles-record-12-rice-vessels-amid",
+    "d": "2026-12-21",
+    "title": "Deendayal Port Handles Record 12 Rice Vessels Amid Port Congestion",
+    "body": "Deendayal Port Handles Record 12 Rice Vessels Amid Port Congestion.",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [
+      "Deendayal Port"
+    ],
+    "src": {
+      "t": "Mena FN",
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWF1RDB5WE8tbkJDaFFOZnRZRHlGOE14YXRKazdvek9lRS0tRlFGTllzSXk1NFVlb1RETnQwdnR6VGJYdkhoclcwZzlvSmMxdXV2V1RRU2lZQkpLcklJX25BczNWOXhQYUU1Wl9zbE9GTVlDck42b3VYR0sxX2tZM0FXbEV2aXJ4WkdxYktGcmxtb2t5aVNBQ1ZsWWg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Deendayal Port Handles"
+    ]
+  },
+  {
+    "id": "u-20261221-vertiv-locks-in-three-year-power-chip-supply-from-",
+    "d": "2026-12-21",
+    "title": "Vertiv locks in three-year power chip supply from Infineon for AI data centers",
+    "body": "Vertiv locks in three-year power chip supply from Infineon for AI data centers.",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "Power",
+      "Supply"
+    ],
+    "src": {
+      "t": "Ohio Tech News",
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWZlaWVVZ0hCajJBMkNEdExGMmxFWkdIWnpybFBGbWFhT2NLdG5vZHYtUHpEYlpMVEhEWlFXcTdGR3I3bWpWVkVXai1NVURJRk5GMjVEQnV4RDdaSmRZWVlxTXVZQllqM2hMampFZVUyYWJtR0JHREVXRDBWYWpTc1hSXy05bldPY2c5Yy1FRVExMC1sbmg4c3RxMXM0Vkp5YlUwTjEwU0NBVkVx?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Infineon"
+    ]
+  },
+  {
+    "id": "u-20261221-described-in-general-note-15-of-the-tariff-schedul",
+    "d": "2026-12-21",
+    "title": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions",
+    "body": "Described in general note 15 of the tariff schedule and entered pursuant to its provisions.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "United States International Trade Commission (.gov)",
+      "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2V25GYzVCUTVrWVhyOTBZcG9EYW1PQXBsbGxRQ0piOTh4b3JidTMwVWIwWHNYczZIX2x2RDhLV095eHRqTU5EQ0RLeFlEcmh4RWZB?oc=5",
+      "q": "primary"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-european-natural-gas-prices-plunge-over-7-as-lng-s",
+    "d": "2026-12-21",
+    "title": "European natural gas prices plunge over 7% as LNG supplies surge",
+    "body": "European natural gas prices plunge over 7% as LNG supplies surge.",
+    "why": "Raw material price jumps are the root cause of retail margin erosion.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "type": "Commodity Price Jump",
+    "companies": [
+      "Natural Gas"
+    ],
+    "src": {
+      "t": "Anadolu Ajansı",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXhFbHhfMG91QVp3c3dUSkJGNEFieUFfT1dSR0JsbWI3YzlHOHVObjZseURCSF95WnhnMWJBT0xoNnZvbmlsV3dhVWZxS3kwN0hyQW5KeV9hN0JmazZZMjhhSXVYcFRmTEhTMEJpa2xlR1dyUGVVR0tLbm9SUGUwYzhyQVdXMjU3V0U4RGw4YnU4U2t3dGp1dDlhUFdfMkU1c0xxMVd1aw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-when-a-tariff-is-not-a-tariff-how-refund-expectati",
+    "d": "2026-12-21",
+    "title": "When a tariff is not a tariff: How refund expectations muted the 2025 US tariff shock",
+    "body": "When a tariff is not a tariff: How refund expectations muted the 2025 US tariff shock.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "CEPR",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUW1JdWcyNkVidHFrUy1NQjdQazd5dlpmUUJEazJVaWhzcUdhSzhNd25Na1EzZU4wVkxOdkhRODd5WW0wNERHbi1icE9OdkJ0d3l5WTluOEpHUV9iLWh4MWdEVTBDaHR2dWlORHVJMzJUdkhxd2puTU9iSVBXdGJreEV4R2pxVjVIY29Xc2dnXzVuTWxjMVZIT0pHcVhFMl93bHdzSGF1MA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-sony-defeats-consumer-lawsuit-that-sought-share-of",
+    "d": "2026-12-21",
+    "title": "Sony defeats consumer lawsuit that sought share of Trump tariff refunds",
+    "body": "Sony defeats consumer lawsuit that sought share of Trump tariff refunds.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Reuters",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTFRqRHdZYnFrWXg1cHNGUmY4TEZUOGtWdHh3NzZoS0FJekNxN3UtMFNxdlJJOXlnY3h3YVpBcHJHcTJqOWNDYmswTE1KUS1LNDJVRjBqSVU4dGVCLVFaTm1fVTFYLUFLTTFxX01zWHhxUVY1TU5SS1BmLWhja0NNQW1NOW1BR21iek9VT1RlTlFhRHZGejZ3OHEtZUlKWDY2TUlfZmp2b0x5cF90Ul9CcUM0RGZUdk5tWFNhaHVR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Sony"
+    ]
+  },
+  {
+    "id": "u-20261221-tariff-debates-moved-from-short-form-posts-toward-",
+    "d": "2026-12-21",
+    "title": "Tariff debates moved from short-form posts toward longer commentary, then lost momentum | Newswise",
+    "body": "Tariff debates moved from short-form posts toward longer commentary, then lost momentum | Newswise.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Newswise",
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazAxZlhNN0JSSDhpZ2RwV2c4Y210UnI4LWJmZHo5ajBSZVdPN3hPY3hRN0REVVBXT29JLVFGNndBUmZfMVN3QmRIYVA1Z1FHTVJPZlJnRklUUzV4akVsYVdMN1RVdWxsY2xVRkFuWGFUcXp1LVFYUWZ2YUN6Z1kwTXN3T1BLdmM1TEotMDRMeVdoV2xqLWhIeHNodlhLZ1FhRTE5YktDTXZHZGcwR1p5c3B0aGxnTk0wWnFaMtIBvAFBVV95cUxNazAxZlhNN0JSSDhpZ2RwV2c4Y210UnI4LWJmZHo5ajBSZVdPN3hPY3hRN0REVVBXT29JLVFGNndBUmZfMVN3QmRIYVA1Z1FHTVJPZlJnRklUUzV4akVsYVdMN1RVdWxsY2xVRkFuWGFUcXp1LVFYUWZ2YUN6Z1kwTXN3T1BLdmM1TEotMDRMeVdoV2xqLWhIeHNodlhLZ1FhRTE5YktDTXZHZGcwR1p5c3B0aGxnTk0wWnFaMg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Newswise"
+    ]
+  },
+  {
+    "id": "u-20261221-judge-says-consumers-aren-t-owed-us-tariff-refunds",
+    "d": "2026-12-21",
+    "title": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+    "body": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Eurogamer.net",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlQyME5venZNMm5RaEdVLUs5QmJnNDY5a2tvN2FteWVyOEJXdDlxLWk2Y0dKbFBheGlnS3RGOE9ZX0g3M0J5Rzc1YnpsZ0NnLUk4ckFQY2dTNWFQX25uWHhnbHlKcUV3ZGRjUVA5TVBBbUtEb2hQX2RkZmZSMmVhNVI0OFY?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Sony"
+    ]
+  },
+  {
+    "id": "u-20261221-indonesia-seals-18-percent-tariff-in-us-trade-deal",
+    "d": "2026-12-21",
+    "title": "Indonesia seals 18 percent tariff in US trade deal amendment",
+    "body": "Indonesia seals 18 percent tariff in US trade deal amendment.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "The Jakarta Post",
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNUpVNGI2NmwtR01QLUQyZmlVVVpkNEU3TG00akxUc2oxTE96c05za1c0b1VGQ1JDMWV1TmxZbk5GNmdsc0lxMWoxUmktYkg3TFZYbzlybklCZllHd0Q4TU9mVXF1cUU4eU5sNkZVem5jaHBLTm5mazU4Wmwtc2tPY01VbHVmR0hTUlBDWmN3UVFtTlF0cE50SWxwTzBQN1AxMzlkaEcyZ0RKa1RsMjVldA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-county-farmers-face-rising-costs-tariff-disruption",
+    "d": "2026-12-21",
+    "title": "County farmers face rising costs, tariff disruptions but only 1% decline",
+    "body": "County farmers face rising costs, tariff disruptions but only 1% decline.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "10News.com",
+      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEJLWGhKdUZmaTE4YWtSSWVOUzJKN0l0Y2l1X2FzWUJDbWZBc081dzZpc1E2R3BfV295S2dvM0tybUp0TmJLb0pxb3Njd1dkMTYtMUtvVEFXNHdOREdVT2x0Um9UTC1BeHdfLW52VFVJMUlGbFU3M3lfcGNudzRsTExwVGhsX3hETExQVDF1RVloUlFrM3BtaHdLTmRNTk1XZ1RHcC01MUdUOU01clE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-apm-terminals-seeks-more-land-to-ease-port-congest",
+    "d": "2026-12-21",
+    "title": "APM Terminals Seeks More Land to Ease Port Congestion",
+    "body": "APM Terminals Seeks More Land to Ease Port Congestion.",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [],
+    "src": {
+      "t": "The New Dawn Liberia",
+      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2VCUktxamMzLTQ3M09XUWhzYmxHT1BaeXo5VnVMcEZMMEZIc2g0M0ZTOTlKdDNYQlVsZmNDdDVCekgzTmJTZmFxb285c2UxZDZBcENrRzZFRHpKNVJ3Ynl2Tkw5Z1JrRkJUa09pci12Y19XakJGaXQyVWdXMFl6eFROWDVCdUxBZEFFZ2U5Y3NiQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-geopolitics-china-warns-us-against-silicon-curtain",
+    "d": "2026-12-21",
+    "title": "GEOPOLITICS | China Warns US Against ‘Silicon Curtain’ as Chip Export Curbs Near",
+    "body": "GEOPOLITICS | China Warns US Against 'Silicon Curtain' as Chip Export Curbs Near.",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "China"
+    ],
+    "src": {
+      "t": "TradingView",
+      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeW5nTmJRNFFDMHkyWnRlTURCYzExNHJETkpyUDJUU3g1UXBzMzl1MkdmLTdVbkZabzhNU1NMYzRVVU91bWR6ODZOdVlKVThJMENQSnhMMTVyempaVG9EQzJqQTFSNDd3ZEVxQlRtc3MtRnc4S1FwVTRxOEtlX0t4VXhNNmYtUUthTFZkWGFvdGY0Y2tWMkh5Tno4UGhpUmdaSncwUUdNMVlTTXVQNE5jZFgyT0xPXzdLSW5wX0NxNHpBd1hFODR6WHprU0J4bmdsLWpHeDRn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-copper-price-forecast-trump-tariff-uncertainty-tes",
+    "d": "2026-12-21",
+    "title": "Copper Price Forecast: Trump Tariff Uncertainty Tests the Rebound",
+    "body": "Copper Price Forecast: Trump Tariff Uncertainty Tests the Rebound.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs",
+      "commoditymarkets"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "FXEmpire",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWlBIR0NsTlVuUFdrQkozNmc3TktJS1JqZ01FMmoxY3FVNkxHcERPU3hUU2FwNmlRLVlDTmxtSklZTnZWNFlWUUNZV056NnpSNXl0dlRPWjV2QTZTRU5QLWR4RzNKdEQyM2lDV3JOMEdCamxmbE5QbEpudUpxdjgzczZBZ3FyRE1qak9yRVlEd19vdU55Q1NnRUVDSXRLRG5NSkp5cGxYczFVY0pmUHdjd3NwVmt6UQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Trump"
+    ]
+  },
+  {
+    "id": "u-20261221-shipping-company-fined-2-million-for-concealing-oi",
+    "d": "2026-12-21",
+    "title": "Shipping company fined $2 million for concealing oily waste discharges",
+    "body": "Shipping company fined $2 million for concealing oily waste discharges.",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "safety4sea",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFlfdUFhS2JPN1F4RFVhSHg5cEtSZ2hoWUhuT2RfTjI1NndQcmtDblZrcWZtTk1CVXZKd2RpNUFRbVo4UzhlakpEN1NGWXk3SXktVFJpc3IwNEc0WWpjVjdvcC0tZ19FUnBQZkMxdUN5a0pqLVN5cnk4SkVlbmw2d0JHV1BjbzcxZGxPRUdGT2Y1ZG54ZHBCNg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-great-eastern-shipping-company-contracts-to-sell-j",
+    "d": "2026-12-21",
+    "title": "Great Eastern Shipping Company Contracts to Sell Jag Pushpa",
+    "body": "Great Eastern Shipping Company Contracts to Sell Jag Pushpa.",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "Great Eastern Shipping Company"
+    ],
+    "src": {
+      "t": "Multibagg AI",
+      "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LNTN0dEFjN0RBZ0pUVnluYWEydnRWVkItREgwb2EwR2F1MTljNTM0X1BITG41aWZDOEtjNkNnbXl5YjI1ZnRJalBGejdMU0UxTzJ0S1J6MmxHcXZTSWJlazk5YVJ1WjR2X1F3X3JmcGRuVU5KZDJuanRyYWtyNkk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Great Eastern Shipping Company"
+    ]
+  },
+  {
+    "id": "u-20261221-readers-speak-moderate-freight-rate-decline-leads-",
+    "d": "2026-12-21",
+    "title": "Readers Speak: Moderate freight rate decline leads expectations for 2027",
+    "body": "Readers Speak: Moderate freight rate decline leads expectations for 2027.",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "type": "Freight Rate Spike",
+    "companies": [],
+    "src": {
+      "t": "Container News",
+      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeFIzbmxBR01HbWVFNHk1ay1ZR0h0cHYtS0VTbElkTlV1V0t2M09Gc3o3dTdVX1J6aUxjaWNOUURNcldkdmNaamZsalZVbGRJQnlvYXkwSmNGTUw1TGdZS1FuM0pTYjBzMlg3SjNlbDFnZnVxb3F0QjhnMUd3ZFpEeVg2RmZyZHh1TzJQQ0RQXzdlTHoyVWJXVjBqd3ctZ0d2?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-katoen-natie-says-second-container-terminal-at-por",
+    "d": "2026-12-21",
+    "title": "Katoen Natie says second container terminal at Port of Montevideo is unviable as TCP expands",
+    "body": "Katoen Natie says second container terminal at Port of Montevideo is unviable as TCP expands.",
+    "why": "Port bottlenecks are the physical manifestation of supply chain friction.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "DatamarNews",
+      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU2ZBMXBveFAyRWFNVDZKbks5bnBtRVRYZ09JaFdBRTJDQ3VYeU9LUEROYlFWMGpwMmZvRGhVb3dMNW1CNEwtTEo4Mkh6a0RvdnJ4dnNyUWN1cXI1SG1halI5Q3hqQkxJdDJ2cFBfSVNieEZ5SF9oM1dBNXlFLTZ0dkdSdXhQZkt5UXZ0MEhUbERpRzZrbE1jeTZCZXB2ZW5zU2RiUTBoVDNRRE1aRngtV09jMTFYcEZhNUVyX1hRMTdCdzRE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "TCP"
+    ]
+  },
+  {
+    "id": "u-20261221-cestat-quashes-rs-98-62-crore-service-tax-demand-a",
+    "d": "2026-12-21",
+    "title": "CESTAT Quashes Rs. 98.62 Crore Service Tax Demand Against BPCL, Upholds 70% Abatement on Ocean Freight",
+    "body": "CESTAT Quashes Rs. 98.62 Crore Service Tax Demand Against BPCL, Upholds 70% Abatement on Ocean Freight.",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The Bar Bulletin",
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUUZqNk1ZMmNlNVhOSVgwaTRyaGxIb01qNjUxVm9RbUl3RjRMaTJaUEN3cFZmZFdlQW5LaGxoMjVwZEFfVFk3dWI3OW5mSW55WjJFS29zVmZWRFZMWFIyMHA2TC0wb0tiUVNMMjloRGpBd20wRWFub29wclh4N2Z5a1RwTFVyYWpRc3dDZGNKa0pkRUtjbHFJZXNJRzc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "BPCL"
+    ]
+  },
+  {
+    "id": "u-20261221-american-shipping-company-plans-cargo-and-fuel-ser",
+    "d": "2026-12-21",
+    "title": "American shipping company plans cargo and fuel service to Cuban ports by 2027",
+    "body": "American shipping company plans cargo and fuel service to Cuban ports by 2027.",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "CiberCuba",
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQekQ2dHFHVEN4cGRMSDdoaXgyV0s3MkJWME1PSHh1Q201a0dYb29xZzRCUjVfdG5VM0IwWEt0RHh6ejRNZVQyeTlYNnR6aWFmNmU5MEg2OFpBb2d2MXdnV3NvbkRfMjNWSDNweXVvbE1GTHFiYzRReUxBcU1RWWloc0s3UVNYcnFBVXFQdVh4SjR4SXdjelF2MGU5ZXRuNTVhcGdXanNtd3FVa0hrZnhKQkVNV0hVX0FkaGc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-trade-defense-measures-protected-626-trillion-vnd-",
+    "d": "2026-12-21",
+    "title": "Trade defense measures protected 626 trillion VND in domestic production revenue.",
+    "body": "Trade defense measures protected 626 trillion VND in domestic production revenue.",
+    "why": "Shifts in regional sourcing strategies reveal where supply is becoming more volatile.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Vietnam.vn",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHViTV9pNFJTblYzbno0bUZhcXp5S1VsV19XUk9WYkJvaE45SUlFT25GR0xUcll6Z1d1T3Vvalg2WnVxeERXdnFkRUgtemN0cHpoNlVyWFo4YU0xdVdOa3VERll1SXh0dE95cVFZcV9FeEZ5Ums3T29PVWFLNWFaWnF2TGlfakNQX0RSZkVyUEhSSVdIZXdKWFNsWFQ1eDQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261221-akb-opposes-excise-tax-on-powdered-milk-domestic-p",
+    "d": "2026-12-21",
+    "title": "AKB opposes excise tax on powdered milk: Domestic production is being punished and imports are being favored",
+    "body": "AKB opposes excise tax on powdered milk: Domestic production is being punished and imports are being favored.",
+    "why": "Shifts in regional sourcing strategies reveal where supply is becoming more volatile.",
+    "sectors": [
+      "regionalsupplychains"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Gazeta Express",
+      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcEx0eUF1ekg2eThNdWhoQTY2RGloTDg1ZmtvdE5qcndkTDF2ck9MVkVRZ0ZHMGtlZVp1a0h3MFF6N095YVNySzhNZ1VYX2g3b3hJRmEtRVdVYTZyaHpCSU85OGZkeWlLSm4wendjeEJpcWZCNWlzYmR4akgxWmRneUZaLU5yTG5RTjNmbkhmWkdleDhYVklIeWFRZWZiX0phYXM0c2M3UnZ3ckZQSVJaNWhsMjVmOGw5N3Z1cmVKWW4xXy1FQ19KSnRoVktYdXAyaldxZVZ3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "AKB"
+    ]
+  },
+  {
+    "id": "u-20261221-asus-strengthens-pan-india-retail-strategy-with-pr",
+    "d": "2026-12-21",
+    "title": "ASUS strengthens pan India retail strategy with Premium Exclusive Store in Kalaburagi",
+    "body": "ASUS strengthens pan India retail strategy with Premium Exclusive Store in Kalaburagi.",
+    "why": "Understanding retail strategy helps anticipate how supply shocks will be priced to consumers.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Cityairnews",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbXVkSHlGNUdFeEdDbEhxNzRLYUlBTHJWbnlUQW5kS3B2aUI4eE5HX0ZUTkJRUkNqbmN3UmZDUFlfYkhOZU8tTGdCMjRKMlRkZ1p6a1hDU2FWWFRHbGtSR0Z0RHZZbjBmWTZLdjhCYmlVOHVpVGgwTDZLemlMNXJ5YWxDQzQ3Tk9qUmVDUlBWUjdaUGF5c2Y3NlduYURPdUVFbU5zaktRd0U4aXFRUGtuTWJseGhIakgtdmcyR1pB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "ASUS"
+    ]
+  },
+  {
     "id": "u-20261220-the-surabaya-container-terminal-tps-will-support-s",
     "d": "2026-12-20",
     "title": "The Surabaya Container Terminal (TPS) will support smooth logistics flows ahead of Christmas 2026 and New Year 2027",
@@ -38,6 +653,162 @@
       "q": "news"
     },
     "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261220-costco-is-slashing-prices-on-these-popular-items-t",
+    "d": "2026-12-20",
+    "title": "Costco is slashing prices on these popular items thanks to a massive tariff windfall",
+    "body": "Costco is slashing prices on these popular items thanks to a massive tariff windfall.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "Costco"
+    ],
+    "src": {
+      "t": "New York Post",
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeDdJdlJjazNudUlXWmtJY2tkVVRpUTFKVk92anNMemVlOUpjQmdBd050YWdoNWszS1JTV2R2OUpiTmtxTWJhTmtqZEFWdWFycGlWazdWLU9vOXRueFZrZTRFR0hoWWVoNFhQNng5d1FrTC13d0g5SV9SeEd2NUN3VzRDYmI0Y2I3N3JqdEpmbXhyWkhjbWRMandOSmdXR1lrSmNBTGZJT3BoTy1WM3hn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261220-how-nvidia-tsmc-and-asml-control-the-world-s-most-",
+    "d": "2026-12-20",
+    "title": "How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain",
+    "body": "How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain.",
+    "why": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+    "sectors": [
+      "geopoliticalsupplyrisks"
+    ],
+    "type": "News",
+    "companies": [
+      "Nvidia",
+      "Supply"
+    ],
+    "src": {
+      "t": "The Business Standard",
+      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1RUb2hJWVllaHZ5Z0tHdDN5YmRnRlZqbjc4UHE1aGFUeVpEZS13RlVTZDNfekZWREVULXlEc2FWaDhUM0k0WkVQODhlUlZsdU5VQnB6UWVlbmFWem56YmNUSmx5Y2NZX2VNbTRrd3B2YmpkZUVvMmFlR0tZeUI5N0psN0plVU1Ba2g2bU9NWDdrMjJ3ZG5ud1JsTDlaMUN5Q3RvM09PVjM1TnYySnIwS3pPc3Q4UENn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "TSMC",
+      "ASML"
+    ]
+  },
+  {
+    "id": "u-20261220-judge-rules-that-sony-doesn-t-owe-customers-tariff",
+    "d": "2026-12-20",
+    "title": "Judge rules that Sony doesn’t owe customers tariff refunds, siding with PlayStation",
+    "body": "Judge rules that Sony doesn't owe customers tariff refunds, siding with PlayStation.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Game File | Stephen Totilo",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56anFxRXdjMTlSc3BXMmdCeGdmVEFPTzBJMUExZnZwRVBSQ3FOZ3FISmpNVjIyYVExLWF1bWdFamJzejhUYXE2WlFRY1BWY3lHZjVVYUJ6Z2YtNks5cWVvRVhDeFZNNVQzVG9GT2hWeTAtT2dTYi1jbUFxWQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Sony",
+      "PlayStation"
+    ]
+  },
+  {
+    "id": "u-20261220-tariff-headache",
+    "d": "2026-12-20",
+    "title": "Tariff headache",
+    "body": "Tariff headache.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Northwest Arkansas Democrat-Gazette",
+      "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1alp1M1pIak1Qd1dfbDhKRVJQa3ItalBJS0FETkFCV0Y5RnBSN0lVa1NVdXUxdTVsRjNnZWFJOE15NEpuVmZSMXVvNUlNTmNtMWpYZ01fWTVfV1dIZFFIbUtlUlJIX19rcTlZ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261220-philippines-moves-to-ease-manila-port-congestion",
+    "d": "2026-12-20",
+    "title": "Philippines moves to ease Manila port congestion",
+    "body": "Philippines moves to ease Manila port congestion.",
+    "why": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+    "sectors": [
+      "logisticsfreightrates",
+      "portactivityinfrastructu"
+    ],
+    "type": "Port Strike or Congestion",
+    "companies": [],
+    "src": {
+      "t": "Splash247",
+      "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKNE5YWG90MkZnWk5BcEtGZkl2eW1pV1JlUldPZnRFS1JJcHYyZjYxQUdHNW9kQXJqUGhvS09aVkZZblM2a1YtZTg1alhISXpoNjlFUE5wX2lPdFZYS2RuUlZ2ZHBQRXNxWjRMMTBnejFMZEluUWlicWMycw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261220-french-shipping-company-imposes-additional-fee-for",
+    "d": "2026-12-20",
+    "title": "French Shipping Company Imposes Additional Fee for Black Sea Shipments",
+    "body": "French Shipping Company Imposes Additional Fee for Black Sea Shipments.",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "French Shipping Company"
+    ],
+    "src": {
+      "t": "БТА",
+      "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GU01oc3NBVXhjZ0tjYkNKTXg2RXlUV3VqeUktMXBRVVd3WjBad3A5X3RWdmlSZFh0emxzMmtUbmVybmNOR1VLa3NGT2U0T0pjd1E?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "French Shipping Company"
+    ]
+  },
+  {
+    "id": "u-20261220-popular-shipping-company-pauses-deliveries",
+    "d": "2026-12-20",
+    "title": "Popular shipping company pauses deliveries",
+    "body": "Popular shipping company pauses deliveries.",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Yahoo",
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUmhaTGdzZFlhNVZqbkFwdjh4bTRNOWlvaG5WYkZfNlRfWndsVFBBU1VEdTVtU2VSRG5VY0tLWmF3ZldHUDRDcGZLOGdsaDJBZ2QxaEt2Q01Lem1hNHVWU2d6WGhiTF9XUzgzN1hOVDFSNjIzcE5rRnIyZnVSelh3M0kwQVgzcXVMQXRhUmxfSkZkMFozYXc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
     "auto": true,
     "orgs": []
   },
@@ -352,6 +1123,26 @@
       "q": "news"
     },
     "addedAt": "2026-12-20T15:57:03.924Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261219-how-did-the-underwood-simmons-tariff-act-change-u-",
+    "d": "2026-12-19",
+    "title": "How did the Underwood-Simmons Tariff Act change U.S. tariff rates?",
+    "body": "How did the Underwood-Simmons Tariff Act change U.S. tariff rates?",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [],
+    "src": {
+      "t": "Britannica",
+      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVAyQ1B2QXBhOHVjSlZ3YndtZWJMSWxERk1xUVoyamc3Sm1aV01ITkRQeTRSYjhxdVAtUmxBV2JGNWlGZUtmNXlXWTlrTi1SWHhuVmx6b05oY1VFbGZXNkpiUFpVRDY3UlZBN2V4cDFvRkhZYkxXd0lVOFBzVUdmNWdrams0TzBydkx4ZTN0N3QzcUQ1NnNHTHlGbzUzd3pkOUE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
     "auto": true,
     "orgs": []
   },
@@ -1398,6 +2189,59 @@
     "auto": true,
     "orgs": [
       "Canadian Stock Market"
+    ]
+  },
+  {
+    "id": "u-20261218-the-great-eastern-shipping-company-limited-geship-",
+    "d": "2026-12-18",
+    "title": "The Great Eastern Shipping Company Limited (GESHIP.NS) Stock Price, News, Quote & History",
+    "body": "The Great Eastern Shipping Company Limited (GESHIP.NS) Stock Price, News, Quote & History.",
+    "why": "Fleet reductions or route changes indicate long-term supply constraints.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "type": "News",
+    "companies": [
+      "Great Eastern Shipping Company",
+      "Great Eastern Shipping Company Limited",
+      "News"
+    ],
+    "src": {
+      "t": "Yahoo! Finance Canada",
+      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1peXh0UFFtUHo0NzJWVV9KSDVRWjFneVNpTHNaRDlUVTNRRmFOcXIwRlVRRE9JbXlNbGtiX2RkWVRRcUlKSUtaMzZSRUw3NnJETDhGNXBiRmY?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "Great Eastern Shipping Company Limited",
+      "News"
+    ]
+  },
+  {
+    "id": "u-20261218-nfu-horticulture-and-potatoes-board-chair-on-the-u",
+    "d": "2026-12-18",
+    "title": "NFU Horticulture and Potatoes Board Chair on the UK-Morocco agri-tariff review",
+    "body": "NFU Horticulture and Potatoes Board Chair on the UK-Morocco agri-tariff review.",
+    "why": "Early tariff signals indicate which products will face margin compression first.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "type": "Tariff Announcement",
+    "companies": [
+      "NFU Horticulture",
+      "Potatoes Board"
+    ],
+    "src": {
+      "t": "NFUonline",
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnFUNU9xTWpzZlMwVnE5b0lSTmhGZngtVzBQR1J1ZmdoZDhjNUZrRGQ1V0VjSTdzRHJUbVNqNVpwTmdacXA5SWVSZ21NWWNJUmNzNWMyOENoUEhsN2FVVDN1bW9Hb3NGUkJsRHFKUG9yYXlKb2l2R1c4TlpqbFJ2OXRMZk1pVVRpbW54bTdOSC1JWHRXRmJ1Nlo2Rjh6MlB1ZU11X091TzdyWUtnLXFZ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-21T20:03:11.109Z",
+    "auto": true,
+    "orgs": [
+      "NFU Horticulture",
+      "Potatoes Board"
     ]
   },
   {

@@ -86,27 +86,31 @@
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOGpZNEpiZDk3X29BNzR2NUFKRm1ycEg0X3ZvYlVMTEJKYS1OclJFTGFXbllJTU9pT3FnZ0hJSERDamZ6TUMtb09JUXBDcTFCUUFKaXl1M3hxeXQzQXhuNHAyOWhMSHg4Q3JQZ3hvTEdIMjJIcmRiYUlUQ29lXzkwMlphX2NFS1RKYVE?oc=5"
     }
    ],
-   "lesson": "To predict supply shocks, you must track the divergence between GDP growth and merchandise trade volume. Since 2010, trade has grown slower than GDP, unlike the post-2006 era where it outpaced economic output [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. This slowdown signals rising protectionism, a policy where nations impose higher taxes on finished goods to protect local industries. A key indicator is tariff escalation, which increases tax rates as products move up the value chain, making raw materials cheaper but complex assembly expensive.\n\nConsider the 2021 US tariffs on Chinese exports; this event coincided with a sharp drop in the trade-to-GDP ratio [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. The WTO projects that if current risks materialize, global trade growth in 2024 could swing from +5.8% to -1.6%, driven by a poly-crisis of geopolitical and economic instability [Global Trade Outlook and Statistics April 2024, p. 7]. Recent news confirms this volatility: Costco faced massive tariff refunds totaling $489M after cutting Kirkland prices to absorb costs [Recent stories]. Similarly, Canada's budget aims to counteract slowing growth caused by trade tensions [Recent stories].\n\nIdentify products facing margin compression first by looking for those in high-value chains where tariff escalation hits hardest. Raw materials often escape tariffs, but final assembly faces steep hikes. Monitor the trade-to-GDP ratio; when it falls, expect supply chain fragmentation and currency pressure on importers.",
+   "lesson": "To predict supply shocks, you must first understand that global merchandise trade is no longer growing faster than GDP. Since 2010, the trade-to-GDP ratio has declined because tariffs and protectionism have slowed expansion [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. This means demand for raw materials is weaker, compressing margins before any physical shortage occurs.\n\nTariff escalation is a critical signal. Governments tax raw imports less than finished goods to protect local industry. If you see high tariffs on finished steel but low rates on iron ore, your supply chain must move upstream immediately. This policy forces manufacturers to source closer to home, disrupting long-haul logistics.\n\nA trade deficit occurs when a country imports more than it exports, often forcing currency devaluation and triggering retaliatory tariffs. The US recently introduced export tariffs on Chinese goods in 2018, shifting this dynamic globally [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24].\n\nRecent reports show small businesses facing thin margins as tariff bills pile up, indicating early margin compression from policy shifts [Fortune]. The WTO projects trade growth could swing between -1.6% and 5.8% in 2024 due to a poly-crisis of protectionism and uncertainty [Global Trade Outlook and Statistics April 2024, p. 7].\n\nYou must monitor the divergence between GDP and maritime trade. When GDP grows faster than seaborne trade, as seen in 2021-2022, it signals a structural shift away from global supply chains [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. This pattern suggests domestic consumption is rising while imports are falling, a precursor to localized supply shocks.",
    "check": [
     {
-     "q": "What happened to the relationship between maritime trade and GDP growth after 2010?",
-     "a": "Merchandise trade grew at a slower rate than GDP, causing the trade-to-GDP ratio to decline."
+     "q": "What does the decline in the trade-to-GDP ratio since 2010 indicate about global demand?",
+     "a": "It indicates that merchandise trade is growing slower than GDP, signaling reduced reliance on global imports."
     },
     {
-     "q": "How does tariff escalation affect different stages of a product's value chain?",
-     "a": "It increases tax rates on products as they move further up the value chain, making raw materials cheaper but finished goods expensive."
+     "q": "How does tariff escalation affect a retailer's sourcing strategy?",
+     "a": "It forces retailers to source raw materials closer to the importing country to avoid higher taxes on finished goods."
     },
     {
-     "q": "What is the projected range for global merchandise trade growth in 2024 according to the WTO?",
-     "a": "The projection ranges from a high of 5.8% to a low of -1.6%."
+     "q": "What is the projected range for world merchandise trade growth in 2024 according to the WTO?",
+     "a": "The projection ranges from a low of -1.6% to a high of 5.8% due to protectionist risks."
+    },
+    {
+     "q": "Why did GDP growth exceed seaborne trade growth in 2021 and 2022?",
+     "a": "This divergent pattern suggests domestic consumption was rising while global import dependency was falling."
     }
    ],
    "ask": [
-    "Which specific industry sectors might see margin compression first due to tariff escalation on finished goods?",
-    "How would a drop in the trade-to-GDP ratio specifically impact your retail supply chain sourcing strategy?",
-    "What immediate operational changes should Costco make given their recent $489M tariff refund experience?"
+    "What specific finished goods sectors might face the highest tariff escalation risks next year?",
+    "How can a retailer use the trade-to-GDP divergence to forecast inventory needs for 2025?",
+    "Which countries are currently running significant trade deficits that could trigger new protectionist measures?"
    ],
-   "writtenAt": "2026-12-13T02:50:14.916Z",
+   "writtenAt": "2026-12-21T20:24:16.977Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -381,10 +385,24 @@
     },
     {
      "kind": "story",
-     "title": "Henry Hub Natural Gas Futures Contract Specs",
-     "date": "2026-12-19",
-     "source": "CME Group",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYnVwcnJsSW80djRId2VUQnFVQU9Wb3QwbmRYZmMzNG1uZkhUR2Jvajc4bkZMN0xDRnE3dC1PcTdlX0hZakpWS25xek4tVVZPb1BVcm83dmZiTGNXRnRaTG02eUdVNEdaVE5sbHg2SXBjaHR3N0ZCZ0ZPSU5Td2pjY0NBQlhkcGg1eFA2WEVuVmthcGEtcFRmeTBiaDFwdDFJOUNmZWJoZk81Nlk4eXV3TzFvWW5NODFSM0MzQ1dzV1p3MDNUVjRMNE00eWdocW00bDBRTkJUTmVOaGpaME1ySUlPTUxEN3hncGROcFJER3JjcWZRLVdROHhjRzNObGs?oc=5"
+     "title": "NYMEX Natural Gas Eases as Hefty Supply Pressures Prices",
+     "date": "2026-12-21",
+     "source": "Natural Gas Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeFBweFJsTm1hd3R3bDFEMUFFS3dIWUdvYVJlb0RRM3h5MS1LZVY5Q0xXdkd1aENfNU1Ha0lKM1JWNS1XREg1Y0wxRjJJRzVoTHhCYmF2VkdVUVVMcmNCSmZEanpoWWp0Tnlxd2J4THpnRy1PUTQ2dnh5WGowX0VJUDM1SUw0TDZoQmxsQ1dLVjhENnhz?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Natural Gas and Oil Forecast: Brent Holds $88.68 as Goldman Ties WTI Gap to Freight",
+     "date": "2026-12-21",
+     "source": "FXEmpire",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQjh2elh3NGtXLXlwZTJrZXFDMlUyYy1Fb3JOamlnaVF6Rm1fUUVVR3J1OWJ0S3dfN3I0SlE2MmxBeXBCM1h2TjYyNm5jd0w0dWFSb3dJaWdUV0pyWlJGVy10SmNTclNzemVuWUQ3RFVtZFNWeUxSX2N6aWR4Z3RxTkh3WVkwR2ttQ2VyU2tTaVgzbWZhTkRVZWU3Nkt4UEJTYUhsQ1V5RnJWc29MNGlVTTlRZFpYWG9KMGRwQ3NWbUg5SV9RTWd3S1piN2k?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "European natural gas prices plunge over 7% as LNG supplies surge",
+     "date": "2026-12-21",
+     "source": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXhFbHhfMG91QVp3c3dUSkJGNEFieUFfT1dSR0JsbWI3YzlHOHVObjZseURCSF95WnhnMWJBT0xoNnZvbmlsV3dhVWZxS3kwN0hyQW5KeV9hN0JmazZZMjhhSXVYcFRmTEhTMEJpa2xlR1dyUGVVR0tLbm9SUGUwYzhyQVdXMjU3V0U4RGw4YnU4U2t3dGp1dDlhUFdfMkU1c0xxMVd1aw?oc=5"
     },
     {
      "kind": "story",
@@ -392,20 +410,6 @@
      "date": "2026-12-18",
      "source": "CNBC",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54amNMa0poY1ZabTBKcnkxQVlFOUJkdzhPdFdRMHNZVlp5bUE1SjhpSGZONzYyUjN1QkxGcWJzYWdSWXh5X2dwS2owYWVyV2ZlNmFRQUpud1JZQjN5MURxS241aVRrbXY3X1HSAW9BVV95cUxPc21vOGVDMXdDSDNoVnlhSGpIZk1jRWZOajAwV0tiZUlsS05yZVpCZHNoREVQSnc5bDZOclJOTWJqU1VqZXZyeG40dEhrcjUzdThUVFhuM3dIaDJBY1hhZGp2d253Zk5EVlJtQ0t1Yk0?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz",
-     "date": "2026-12-18",
-     "source": "FXEmpire",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb2Y0RUd6akxMeUh1MWdNQVo5clpBeUVTYkxLejNudi1kVHlRTHlHSWNnTkRNNHRfeWMyT09rYWc3TVlxTDk1VWJnVUpJbW94aDRqTVJPUC1UVVNnZW5BMG5yeXViQTIwZWVZOEwyb3E3c2FHbXVMNi00MEtWZFM1MFV0X0JLdmpUU0o5Tkl4R2hDeW54MXZkZGplSmpSSnFJOTVZbnk3ZHlPY0dTZ283LWk2allDU0F5T0dNejBkYWFCWXZVT0dYRVNZRGM2RnYzclZtOGVIQmM?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "What We Are Reading: Environmental + Energy Series | Permitting Acceleration, Natural Gas Storage, Residential Solar, PFAS, Trade Secrets + Wildlife Restoration - Week of December 7",
-     "date": "2026-12-15",
-     "source": "JD Supra",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcjNxTjV4N1UzUzNxRnJxb3k5OVcxS2xvVFZmVENyTmlrZV9KVUJDekNnSDZraURrd0hwVEkwUEN5WmdSY0FnYUVMYWR6ZjJwdG1SRmlHYWpMcGE2djhnWXh5SGdiZGJUN0N0WHAwalZFQlVaQ09PUmFEVkg2cGFJcHVn?oc=5"
     }
    ],
    "lesson": "You can now trace raw material jumps to margin erosion by understanding Commodity Hedging. This is using financial tools to offset losses when prices fall or rise unexpectedly. Without hedging, a sudden drop in iron ore prices could wipe out your profit from selling steel appliances.\n\nConsider LNG, Natural gas cooled for transport, which acts like oil but burns cleaner. Recent stories show US LNG supply sinking European demand while Asia premiums hold. This disconnect means European retailers might face higher heating costs if they lack long-term contracts.\n\nIron Ore and Grain Trade drive inflation lags. Global Trade Outlook notes energy prices hit consumers late, often after core inflation peaks [Global Trade Outlook and Statistics April 2024, p. 8]. When Permian supply surges locally, it squeezes Houston Ship Channel prices, showing how regional shocks ripple globally.\n\nWeak consumer demand mitigates some transport delays, but safety stocks are key [Global Trade Outlook and Statistics April 2024, p. 39]. If you hold too much grain inventory during a price spike, your margins collapse once the market corrects. You must anticipate these cycles before competitors react to news like rising US LNG supply or global gas price slides.",
@@ -589,24 +593,24 @@
     },
     {
      "kind": "story",
-     "title": "Geopolitics fuels global commodity shocks",
-     "date": "2026-12-19",
-     "source": "Arab News",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2JBbU9wb3lCOU1uNWx3by1UamNMZlFtZXVNOG1QdEdTTk5KWXZhc1E1cTItV2o4VFhxZzJ1eE1XMEFwdmZFRnZNREZGYUZqUlZiNkNlTmVpUzZObkl3YXFjQU1VNFU4U3ZQZUJ6dHhIMGR0M3IzWDZhZjFLR3hPcl9PNDJMX2JMQVE?oc=5"
+     "title": "Vertiv locks in three-year power chip supply from Infineon for AI data centers",
+     "date": "2026-12-21",
+     "source": "Ohio Tech News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWZlaWVVZ0hCajJBMkNEdExGMmxFWkdIWnpybFBGbWFhT2NLdG5vZHYtUHpEYlpMVEhEWlFXcTdGR3I3bWpWVkVXai1NVURJRk5GMjVEQnV4RDdaSmRZWVlxTXVZQllqM2hMampFZVUyYWJtR0JHREVXRDBWYWpTc1hSXy05bldPY2c5Yy1FRVExMC1sbmg4c3RxMXM0Vkp5YlUwTjEwU0NBVkVx?oc=5"
     },
     {
      "kind": "story",
-     "title": "Italy’s €700 billion export ambition: the geopolitics behind Rome’s trade strategy",
-     "date": "2026-12-18",
-     "source": "Decode39",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1lBeWtLdmxnLWNZX1VFMjRHUWFtc0JVWGtlUnFuZ050elo4MnZfeksxeEMzXzNLaGFnamd5czZKUE9rdzVfeTcxQllOTWlNZ0poeE84X29XZ2JmbEx1YXNMU01oT1NxWTdhTlctN3Q5OTNpY3BZZ0tOMHhydWltVnpGS3Z0R1g0ek55dzRPdnIxZ29sVTVZbXg4Y1ZxNzQzMFZvWE05VnlTMGc?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea",
-     "date": "2026-12-18",
+     "title": "GEOPOLITICS | China Warns US Against ‘Silicon Curtain’ as Chip Export Curbs Near",
+     "date": "2026-12-21",
      "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbHQ0Q1hnVG5fdFBsUk9lZjZ1X2NwN0FHdGtLSzlfYmpsSzdXbGEyXzU5Z21VLWh2MjBpcWJkUW1CeXFna1daY1Z4Z1kwVVhKbE8zaWxfYTJuQTZ1NHBnZzVHUGczbjJuWHlvM092dFhwQkpUUHAwRk90T0UxdllSZzFYTHNIMFJsVHp2TExFZHVWOFpUQnVPZTNkS0ZEazRYUDFnc0RRZVNjZ1lLVlpjUVlqbEJNSTRSREo2SGJSOWh0NVhSNmw0Uw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeW5nTmJRNFFDMHkyWnRlTURCYzExNHJETkpyUDJUU3g1UXBzMzl1MkdmLTdVbkZabzhNU1NMYzRVVU91bWR6ODZOdVlKVThJMENQSnhMMTVyempaVG9EQzJqQTFSNDd3ZEVxQlRtc3MtRnc4S1FwVTRxOEtlX0t4VXhNNmYtUUthTFZkWGFvdGY0Y2tWMkh5Tno4UGhpUmdaSncwUUdNMVlTTXVQNE5jZFgyT0xPXzdLSW5wX0NxNHpBd1hFODR6WHprU0J4bmdsLWpHeDRn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain",
+     "date": "2026-12-20",
+     "source": "The Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1RUb2hJWVllaHZ5Z0tHdDN5YmRnRlZqbjc4UHE1aGFUeVpEZS13RlVTZDNfekZWREVULXlEc2FWaDhUM0k0WkVQODhlUlZsdU5VQnB6UWVlbmFWem56YmNUSmx5Y2NZX2VNbTRrd3B2YmpkZUVvMmFlR0tZeUI5N0psN0plVU1Ba2g2bU9NWDdrMjJ3ZG5ud1JsTDlaMUN5Q3RvM09PVjM1TnYySnIwS3pPc3Q4UENn?oc=5"
     },
     {
      "kind": "story",
@@ -805,24 +809,24 @@
     },
     {
      "kind": "story",
+     "title": "Trade defense measures protected 626 trillion VND in domestic production revenue.",
+     "date": "2026-12-21",
+     "source": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHViTV9pNFJTblYzbno0bUZhcXp5S1VsV19XUk9WYkJvaE45SUlFT25GR0xUcll6Z1d1T3Vvalg2WnVxeERXdnFkRUgtemN0cHpoNlVyWFo4YU0xdVdOa3VERll1SXh0dE95cVFZcV9FeEZ5Ums3T29PVWFLNWFaWnF2TGlfakNQX0RSZkVyUEhSSVdIZXdKWFNsWFQ1eDQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "AKB opposes excise tax on powdered milk: Domestic production is being punished and imports are being favored",
+     "date": "2026-12-21",
+     "source": "Gazeta Express",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcEx0eUF1ekg2eThNdWhoQTY2RGloTDg1ZmtvdE5qcndkTDF2ck9MVkVRZ0ZHMGtlZVp1a0h3MFF6N095YVNySzhNZ1VYX2g3b3hJRmEtRVdVYTZyaHpCSU85OGZkeWlLSm4wendjeEJpcWZCNWlzYmR4akgxWmRneUZaLU5yTG5RTjNmbkhmWkdleDhYVklIeWFRZWZiX0phYXM0c2M3UnZ3ckZQSVJaNWhsMjVmOGw5N3Z1cmVKWW4xXy1FQ19KSnRoVktYdXAyaldxZVZ3?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "3 US Chip Stocks Investors Are Watching For Export Limits And Reshoring",
      "date": "2026-12-15",
      "source": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXpCWEVTUGVZeUZqMS1ubW90STl6Mm82U1lCb1dxalZNZXM0eHZGMUZOaHd0SnZZM2JwWFIwUXVrTWN4Vjl1eGlrZ2thakNSVmRHUjIzLVQ3YS1FNWxKRUdrYUcybXdqMVdDOHB1SGVpa29QZlFBSFRlZ2RWX0JKMy1FWmpTV1o4MkQ3S2ZTNWo?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Daifuku discusses reshoring and warehouse automation",
-     "date": "2026-12-14",
-     "source": "The Robot Report",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONEdnT3lZSjB1cWlXbUpmanp3cDBQS2FYOFNSOS1jMkZ3ZHRRcjBaSV9yNm51c0RIRXhWNkJfZW43aHB2S2EtQzl2by1IRVZFWlhUZlRQZnkzbDd5Uk8wbVBXN0xYVXBJZkNlWXFrYW9BUFAxdC1hQVIzU1htMHNpYW9leUp6eDA?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "SRA authorizes 85,000-MT refined sugar import, cites drop in domestic production",
-     "date": "2026-12-14",
-     "source": "Digicast Negros",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmhLY0RLQlRGcXRhN1RKV25ON0F3MFM2REV1TXB2cmlwX0IwSUM4U191T0pxam9lblliejhhZjEyTlhubDhjcTA4dVp5UjZzcUhhMEU1RUFudlNhalUwUGxUVmhxVDBlbXlNUzJqRGNDeHRudHlMOTNtbVE5eWFpZmhWUWZBcmd3NjA0bzBnTlNtcE50ZWN1ZkQ3RmxfU0c2LUVYQnRYRWUtZ9IBrwFBVV95cUxNQU05LS1YajZtSzlXd0Q4d0x1Q0pKY0VnQkticU5Bd2R6MHlzYlZOTFRNbjRhZGxBOE5zeU9IV0d3bk0yQWNNY3QxZG93Ty1nM2t0TG9mQmdoRVBSYWJkTkRxMmU5c1hmM3VEV2VqSVg3TXZxbHFkaVFYSm9nMVFiQ2ltbjFaMmdNbktXRHRMWm8wdlRPOTE2TE1FLW1yZmd0SEhYRkxzVm1Ield2S3dr?oc=5"
     },
     {
      "kind": "story",

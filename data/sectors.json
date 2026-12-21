@@ -2,18 +2,18 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "The US government extended refund eligibility for smaller importers following a federal judge's class-action ruling that Trump administration opposed, while major retailers face congressional investigations into repealing tariffs. Canada is simultaneously negotiating a trade deal to commit $250 billion in India investments and has imposed new tariffs on imports containing Russian steel and aluminum. A Colorado utility commission approved a tariff on data centers to prevent passing costs to customers, and the US International Trade Commission published its Harmonized Tariff Schedule.",
-    "money": "Walmart faces existential risk as Congress investigates repealing tariffs, threatening its $2.9 billion refund pool before it can cut prices or pass costs to consumers. In contrast, Costco successfully deployed $489 million of its refund pool for member price cuts, creating an advantage Best Buy and TJX cannot yet match due to their unutilized positions.",
+    "state": "The US Trade Court extended IEEPA tariff refunds to importers who never sued, potentially unlocking $30 billion in funds, while a federal judge ruled consumers are not owed refunds and sided with Sony against a lawsuit. Meanwhile, Canada is negotiating a trade deal to commit $250 billion in India investments but faces an impending 50% US tariff threat on its auto sector as the deadline nears.",
+    "money": "Costco is winning by successfully deploying $489 million of its refund pool to slash prices on items like steaks and baby wipes, a move it is explicitly passing to customers. Competitors like Best Buy and TJX cannot yet match this advantage due to their unutilized refund positions, while Sony lost potential consumer money in a separate legal battle.",
     "watch": "Monitor whether Congress enacts legislation to repeal tariffs before major retailers exhaust their refund pools and observe if the US Supreme Court's recent turn-down of the Apple Watch import ban signals broader shifts in trade enforcement authority.",
-    "briefedAt": "2026-12-20T16:02:38.457Z"
+    "briefedAt": "2026-12-21T20:11:29.868Z"
   },
   {
     "id": "logisticsfreightrates",
     "heat": 3,
-    "state": "Port congestion persists at pandemic levels in the UK, India (Kandla), Nigeria (B'Odogwu), Ghana (Tema), and Gdansk, with carriers suspending calls to Liverpool. A newly launched Parañaque container yard aims to ease Manila congestion, though nearly 50 edible oil vessels remain awaiting discharge at Kandla. Global port congestion reliability has fallen to a 2026 low, driving Asia-Europe freight rates higher despite record capacity.",
+    "state": "Port congestion remains at pandemic levels across India (Kandla), Nigeria (B'Odogwu), Ghana (Tema), Gdansk, and the UK (Liverpool/Southampton), with carriers suspending calls to Liverpool. Global port reliability hit a 2026 low, driving Asia-Europe freight rates higher despite record capacity, while nearly 50 edible oil vessels await discharge at Kandla. A newly launched Parañaque container yard aims to ease Manila congestion, though importers face demurrage threats in Nigeria where the Supreme Court recently ruled customs detention illegal.",
     "money": "Shipping lines are winning the near-term rate rally; Hapag-Lloyd announced a $1,000 per-container hike on India-Europe routes for January 2027. Höegh Autoliners posted a prorated net rate of $81.1 per CBM in November, while Yang Ming reported revenue up 66% year-on-year as they absorb costs passed to retailers.",
     "watch": "Futures signal a potential February collapse in container freight rates driven by Panama Canal drought risks, contrasting with the current rate hike. The next move is whether major carriers can absorb rising demurrage threats without further passing costs to retailers while FedEx and Atlas Air attempt to develop air cargo alternatives amid slowing trade volume growth.",
-    "briefedAt": "2026-12-19T15:47:06.590Z"
+    "briefedAt": "2026-12-21T20:14:48.780Z"
   },
   {
     "id": "retailinventorystockouts",
@@ -26,18 +26,18 @@
   {
     "id": "geopoliticalsupplyrisks",
     "heat": 2,
-    "state": "Geopolitical friction in East Asia has intensified as the U.S. raises concerns over Korean auto and chip supply chains, while South Korea challenges American claims of chip overcapacity. Simultaneously, Iran's energy crisis continues to force school closures and industrial disruptions, with the U.S. alleging China has cut off oil exports. In the semiconductor sector, Nvidia unveiled an AI chip supply overhaul to stop China diversion by sharing data with U.S. authorities, though lawmakers criticize existing protections as 'leaky'.",
-    "money": "Nvidia is positioned to win the immediate market reaction as Nomura sees a 52% AI chip supply surge in 2027 following its new controls, driving SanDisk stock up over 12%. In contrast, Dell fell nearly 7% and Micron shares corrected sharply after Nvidia's supply model changes, though GuruFocus raised Micron's price target to $1,575 citing tight memory chip supply.",
-    "watch": "Investors must watch if Russia's global response impacts energy and trade routes, and how the $1bn steel import bill drives the push for domestic production. The outcome hinges on whether existing chip protections are deemed 'leaky' during the U.S. Senate probe into Nvidia-linked networks linked to Alice Huang.",
-    "briefedAt": "2026-12-19T15:49:31.879Z"
+    "state": "Geopolitical friction has escalated as the U.S. raises concerns over Korean auto and chip supply chains, while South Korea challenges American claims of chip overcapacity. Simultaneously, Iran's energy crisis continues to force school closures and industrial disruptions, with the U.S. alleging China has cut off oil exports. Nvidia unveiled an AI chip supply overhaul to stop China diversion by sharing data with U.S. authorities, though lawmakers criticize existing protections as 'leaky'.",
+    "money": "Vertiv secured a three-year power chip supply from Infineon for AI data centers, while Apple rose on Micron's expanded partnership with U.S.-made memory chips. Nomura sees a 52% AI chip supply surge in 2027 following Nvidia's new controls, driving SanDisk stock up over 12%. In contrast, Dell fell nearly 7% and Micron shares corrected sharply after Nvidia's supply model changes, though GuruFocus raised Micron's price target to $1,575 citing tight memory chip supply.",
+    "watch": "The outcome hinges on whether existing chip protections are deemed 'leaky' during the U.S. Senate probe into Nvidia-linked networks linked to Alice Huang. Investors must watch if Russia's global response impacts energy and trade routes, and how the $1bn steel import bill drives the push for domestic production.",
+    "briefedAt": "2026-12-21T20:12:56.109Z"
   },
   {
     "id": "commoditymarkets",
     "heat": 2,
-    "state": "U.S. natural gas prices remain stuck above $4/MMBtu due to a Permian supply surge that is squeezing Houston Ship Channel capacity, while warm weather and ballooning storage levels have pushed European prices to two-month lows. Copper is rising from a one-year low as China's supply squeeze offsets demand concerns, contrasting with wheat futures hitting new contract lows amid global surpluses. U.S. utilities are maintaining reliability by meeting demand at reduced costs despite the price floor, while Russia races to export LNG to Europe ahead of potential bans and ANR has secured $917M for a Canadian pipeline expansion.",
-    "money": "U.S. utilities are winning reliability by meeting demand at reduced costs despite the price floor, while Russia is aggressively exporting LNG to Europe ahead of potential bans and ANR is securing $917M for a Canadian pipeline expansion.",
+    "state": "Henry Hub natural gas prices have eased from a $4/MMBtu floor as Permian supply surges and mild weather create ballooning storage levels, while European prices have plunged over 7% to two-month lows driven by the same excess. Copper is rising from a one-year low because China's supply squeeze offsets global demand concerns, contrasting with wheat futures hitting new contract lows amid global surpluses. Meanwhile, US natural gas exports to Mexico reached 7.3 Bcf/d despite Cenagas restrictions, and Goldman Sachs forecasts Brent oil holding $88.68 while tying WTI gaps to freight costs.",
+    "money": "U.S. utilities are winning reliability by meeting demand at reduced costs despite the price floor, while Russia continues aggressively exporting LNG to Europe ahead of potential bans and ANR has secured $917M for a Canadian pipeline expansion.",
     "watch": "Monitor if bipartisan permitting accelerates U.S. export capacity to offset Gulf disruptions and track whether Iran's continued vessel attacks in the Hormuz Strait force further oil price spikes.",
-    "briefedAt": "2026-12-20T16:02:36.060Z"
+    "briefedAt": "2026-12-21T20:15:57.599Z"
   },
   {
     "id": "strategicpartnershipsma",
@@ -50,18 +50,18 @@
   {
     "id": "portactivityinfrastructu",
     "heat": 3,
-    "state": "Global port congestion has intensified, driving shipping reliability to a 2026 low as nearly 50 edible oil vessels await discharge at India's Kandla. In Southeast Asia, the Philippines is addressing Manila congestion with a newly launched Parañaque container yard, while Ghana faces severe disruptions in Tema that have caused production shutdowns for B5 Plus. Meanwhile, South Africa's TPT has resumed manual cargo processing after its NAVIS system failure, and Port of Los Angeles reports record November growth despite planning a combined $1 billion expansion.",
-    "money": "Who's winning: The Port of Los Angeles is capitalizing on record volume growth, while the Philippines government is successfully mobilizing agencies to open the Parañaque Container Exchange to relieve Manila bottlenecks. Conversely, Ghanaian industry is losing production capacity due to Tema port congestion, and Azerbaijan saw its foreign trade cargo volume fall 6.4%.",
-    "watch": "Monitor whether the opening of the Parañaque container yard alleviates Philippine congestion before it cascades into global supply shocks, and if the pre-CNY shipping rush increases congestion further.",
-    "briefedAt": "2026-12-20T16:02:45.518Z"
+    "state": "Port congestion remains severe globally, with India's Kandla port holding nearly 50 edible oil vessels and Deendayal Port handling a record 12 rice vessels amid delays. In Southeast Asia, the Philippines launched the Parañaque Container Exchange to relieve Manila bottlenecks, while Ghana's Tema port caused production shutdowns for B5 Plus due to congestion. Meanwhile, South Africa's TPT resumed manual cargo processing after its NAVIS system failure, and Port of Los Angeles reported record November growth despite planning a combined $1 billion expansion with CMA CGM.",
+    "money": "The Port of Los Angeles is winning by capitalizing on record volume growth and securing a $1 billion joint expansion with CMA CGM. Conversely, Ghanaian industry is losing production capacity due to Tema port congestion, and Azerbaijan saw its foreign trade cargo volume fall 6.4%.",
+    "watch": "Monitor whether the opening of the Parañaque container yard successfully alleviates Philippine congestion before it cascades into global supply shocks during the pre-CNY shipping rush. Also track if the Suez Canal's recent opening has created unexpected port activity shifts in Mindelo or other key nodes.",
+    "briefedAt": "2026-12-21T20:16:10.417Z"
   },
   {
     "id": "freightlinesshipping",
     "heat": 3,
-    "state": "China-to-US ocean freight rates remain flat ahead of the Lunar New Year, with East Coast costs exceeding $10,000 per container despite Xeneta's forecast for a global rate drop in 2027. Service reliability is now the primary risk driver as U.S. sanctions target Greek and Iranian shipping entities, while India sees export volumes driving rates up from its ports. Hapag-Lloyd is winning the acquisition war by submitting revised bids to purchase Israeli carrier ZIM, while Great Eastern Shipping Company closed a buyback despite share price declines.",
-    "money": "Hapag-Lloyd is winning the acquisition war by revising its offer to purchase Israeli carrier ZIM, while Great Eastern Shipping Company closed a ₹735.61 crore buyback despite falling share prices.",
-    "watch": "The Supreme Court's potential reversal of emergency rate strikes if new tariffs are proposed could alter cost structures, and global ocean freight rates may decline in 2027 according to Platts.",
-    "briefedAt": "2026-12-19T15:46:19.900Z"
+    "state": "China-to-US ocean freight rates remain flat ahead of the Lunar New Year, with East Coast costs exceeding $10,000 per container despite a global rate drop forecast for 2027. Service reliability is deteriorating as U.S. sanctions target Greek and Iranian entities, while India's growing export volumes drive regional rates up. A French shipping company has imposed additional fees for Black Sea shipments, and another popular carrier paused deliveries amid operational strain.",
+    "money": "Hapag-Lloyd is winning the acquisition war by submitting a revised bid to purchase Israeli carrier ZIM. Great Eastern Shipping Company closed a buyback deal despite share price declines and is now contracted to sell its vessel Jag Pushpa.",
+    "watch": "The Supreme Court's potential reversal of emergency rate strikes if new tariffs are proposed could alter cost structures, while allegations of palm oil mixing and oily waste concealment suggest rising regulatory risks.",
+    "briefedAt": "2026-12-21T20:10:23.577Z"
   },
   {
     "id": "regionalsupplychains",
