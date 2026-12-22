@@ -1,7 +1,7 @@
 {
   "createdAt": "2026-11-05T16:17:16.035Z",
   "request": "### What do you want to follow?\n\nTrends in retail, supply chain and geopolitics\n\n### Who is it for, and what do you want from it?\n\nI work in retail strategy and want to see supply shocks and tariff changes coming before competitors do.\n\n### A name for your site (optional)\n\nShelf Signal\n\n### Sources you already read or trust (optional)\n\nSupply Chain Dive, Retail Dive, FreightWaves\n\n### YouTube channels you like on this (optional)\n\n_No response_",
-  "collectedAt": "2026-12-21T20:03:11.109Z",
+  "collectedAt": "2026-12-22T17:50:53.278Z",
   "headline": "Global trade tensions and port congestion are driving supply chain volatility while companies scramble for tariff relief amid shifting geopolitical alliances.",
   "forces": [
     {
@@ -39,16 +39,28 @@
   ],
   "pictureAt": "2026-12-17T17:18:09.315Z",
   "ideasAt": "2026-12-17T17:25:23.753Z",
-  "curatedAt": "2026-12-21T20:24:16.978Z",
-  "glossaryAt": "2026-12-15T08:31:12.268Z",
-  "week": "519 stories since 2026-12-07, led by trade policy & tariffs (216), freight lines & shipping (70), logistics & freight rates (50).",
-  "weekAsOf": "2026-12-21",
+  "curatedAt": "2026-12-22T18:15:10.162Z",
+  "glossaryAt": "2026-12-22T18:10:26.164Z",
+  "week": "514 stories since 2026-12-08, led by trade policy & tariffs (219), freight lines & shipping (67), geopolitical supply risks (49).",
+  "weekAsOf": "2026-12-22",
   "feedHealth": {
-    "checkedAt": "2026-12-21T20:03:11.109Z",
+    "checkedAt": "2026-12-22T17:50:53.278Z",
     "flags": [
+      {
+        "name": "Carnegie Endowment for International Peace - Global Trade",
+        "flag": "fresh items were dropped by the filter for 3 straight runs"
+      },
       {
         "name": "EU Trade",
         "flag": "stale: newest item 2026-12-18 is more than 2 days old"
+      },
+      {
+        "name": "Center for Strategic and International Studies (CSIS) - Supply Chain Security",
+        "flag": "fresh items were dropped by the filter for 3 straight runs"
+      },
+      {
+        "name": "The Wall Street Journal - Global Trade",
+        "flag": "fresh items were dropped by the filter for 3 straight runs"
       }
     ]
   }

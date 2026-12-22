@@ -80,10 +80,10 @@
     },
     {
      "kind": "story",
-     "title": "Small businesses end 2026 with 'healthy-looking sales and thin margins' as tariff bills pile up",
-     "date": "2026-12-18",
-     "source": "Fortune",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOGpZNEpiZDk3X29BNzR2NUFKRm1ycEg0X3ZvYlVMTEJKYS1OclJFTGFXbllJTU9pT3FnZ0hJSERDamZ6TUMtb09JUXBDcTFCUUFKaXl1M3hxeXQzQXhuNHAyOWhMSHg4Q3JQZ3hvTEdIMjJIcmRiYUlUQ29lXzkwMlphX2NFS1RKYVE?oc=5"
+     "title": "Tariff discounts at Costco. What the warehouse retailer is doing",
+     "date": "2026-12-22",
+     "source": "Detroit Free Press",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM3ktOFV5SUpYczAyMDR3bkY1WEoxRzlJX0dtNVdFdGZ0UlRhUFljVVBHNjhDT2xqcUF6YVJ0ODNSdTNYSDM0N09zb3lOWVNVb3MxTWRfSHJKSmVsZEZmWmlnTUhScUZrcjVuU082TzRWeFJ5T0pPUzFpdElHWnNIbzhpLVJ2eWFRMVNLMkxpX1phZmJVV3drbS1NaDlQZnhzQXN0YWF4YlNDUTdH?oc=5"
     }
    ],
    "lesson": "To predict supply shocks, you must first understand that global merchandise trade is no longer growing faster than GDP. Since 2010, the trade-to-GDP ratio has declined because tariffs and protectionism have slowed expansion [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. This means demand for raw materials is weaker, compressing margins before any physical shortage occurs.\n\nTariff escalation is a critical signal. Governments tax raw imports less than finished goods to protect local industry. If you see high tariffs on finished steel but low rates on iron ore, your supply chain must move upstream immediately. This policy forces manufacturers to source closer to home, disrupting long-haul logistics.\n\nA trade deficit occurs when a country imports more than it exports, often forcing currency devaluation and triggering retaliatory tariffs. The US recently introduced export tariffs on Chinese goods in 2018, shifting this dynamic globally [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24].\n\nRecent reports show small businesses facing thin margins as tariff bills pile up, indicating early margin compression from policy shifts [Fortune]. The WTO projects trade growth could swing between -1.6% and 5.8% in 2024 due to a poly-crisis of protectionism and uncertainty [Global Trade Outlook and Statistics April 2024, p. 7].\n\nYou must monitor the divergence between GDP and maritime trade. When GDP grows faster than seaborne trade, as seen in 2021-2022, it signals a structural shift away from global supply chains [Review of maritime transport 2024: Navigating maritime chokepoints, p. 24]. This pattern suggests domestic consumption is rising while imports are falling, a precursor to localized supply shocks.",
@@ -195,31 +195,31 @@
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPR3paM3RUdUNvQ3FtS043WWxiTS1hMWV6QTE5bGV3Q2Qxc291SmJKRFdQQzNJRk96WW05TUw4aVBOU0ZYQzA5aGxPVGxVVFIzZFFGTE9yMUdoSVZhT015VU5tU3JucHpjMXR3V1lmVm9GRnUtZlZtYmI0SDRqeG9tSGEtZmdPeUV1OEZfYTdtUGJ5dnNRaDl1dzBSaU5naDlvaG5EMUE2XzZyZVVEbHZnMUUwVmk2em9xYmlGdEd5QVBqYmRVWDhsS19Ya0hsOVFaZ3lqTkxpNEVqeEtKSWxHWTZRQzVIbTU5YWd5dlY2MjhtaU9Qb0tjUWRiQkJTN0NOenc?oc=5"
     }
    ],
-   "lesson": "You need to calculate how sudden rate spikes or port bottlenecks destroy your landed cost margins. Port Congestion happens when ports cannot process vessels fast enough, creating delays and Demurrage fees for shippers. Demurrage is a fee charged when containers stay too long, disrupting cash flow [Review of maritime transport 2024: Navigating maritime chokepoints, p. 14].\n\nThe Suez Canal is a critical maritime chokepoint where ships must pass to reach Europe and Asia. A grounding there caused massive delays in 2021, extending travel time by six to 25 days on average compared to the direct route [Global Trade Outlook and Statistics April 2024, p. 36]. This extended time forces rerouting around the Red Sea, which adds significant cost and risk of cancelled shipments.\n\nThe Red Sea Crisis has been longer than the 2021 incident but kept freight rates lower due to competition from alternative routes [Global Trade Outlook and Statistics April 2024, p. 36]. Recent news shows return of container shipping to the Suez Canal is causing European port congestion again [Cyprus Shipping News]. This impacts Asia-UK shipments specifically, meaning your inventory sits longer in ports before reaching customers.\n\nYou must model these delays against your lead times to avoid production suspensions like those seen at European car factories [Global Trade Outlook and Statistics April 2024, p. 36].",
+   "lesson": "To predict supply shocks, you must understand how maritime chokepoints amplify small disruptions into massive cost spikes. A chokepoint is a narrow passage where ships must pass, like the Suez Canal or Bab-el-Mandeb strait. When these areas are blocked, vessels reroute around Africa, adding 17 days on average to travel time [Global Trade Outlook and Statistics April 2024, p. 36]. This delay forces goods into warehouses longer, triggering port congestion where ships sit idle waiting for space.\n\nPort congestion creates a dangerous feedback loop. Ships arrive but cannot unload quickly enough due to limited quay cranes or storage space. This triggers demurrage fees, which are penalties charged when containers stay beyond the free time limit. These fees eat into margins and force shippers to pay higher rates for future slots. The Suez Canal grounding in 2021 caused extreme cost spikes because ships were stuck for a week during high demand [Global Trade Outlook and Statistics April 2024, p. 36]. In contrast, the recent Red Sea crisis caused longer delays but lower rate increases because volume was limited.\n\nRecent news shows this dynamic is active now. Return of container shipping to the Suez Canal is already causing European port congestion and impacting Asia-UK shipments [Cyprus Shipping News]. Meanwhile, Egypt is opening expanded ports like Ain Sokhna to reduce future chokepoint risks [IndexBox]. You must calculate the landed cost impact by adding the extra fuel for the longer route plus the demurrage fees from potential delays. If a competitor ignores these signals, their inventory will sit idle while yours remains agile.",
    "check": [
     {
-     "q": "What is the definition of Port Congestion provided in the text?",
-     "a": "A situation where shipping ports are unable to process incoming vessels quickly enough, causing delays and increased demurrage fees for shippers."
+     "q": "What is the average delay added when rerouting around the Red Sea compared to the Suez Canal?",
+     "a": "17 days on average."
     },
     {
-     "q": "How many days longer does travel take when rerouting around the Red Sea on average?",
-     "a": "Six to 25 days longer, with an average increase of 17 days compared to the direct Suez Canal route."
+     "q": "Define demurrage in the context of shipping ports.",
+     "a": "A fee charged by ports when containers stay too long, disrupting cash flow."
     },
     {
-     "q": "Why did car companies suspend production in Europe during shipping delays?",
-     "a": "Because extended travel times and port congestion disrupted their supply chains, forcing them to stop manufacturing temporarily."
+     "q": "Why did the 2021 Suez Canal grounding cause higher freight costs than the Red Sea crisis?",
+     "a": "The 2021 event lasted longer during a pandemic with already high freight costs, whereas the Red Sea crisis had limited volume impact despite being longer in duration."
     },
     {
-     "q": "What recent event caused a return of congestion to the Suez Canal?",
-     "a": "The return of container shipping traffic to the Suez Canal is currently causing European port congestion."
+     "q": "How does port congestion create a negative cycle for shippers?",
+     "a": "Ships arrive but cannot unload quickly due to space limits, leading to demurrage fees and forcing higher rates for future slots."
     }
    ],
    "ask": [
-    "What specific regions are most affected by the Asia-UK shipment delays mentioned in the Cyprus Shipping News article?",
-    "How might the 2026 UNCTAD warning about seaborne trade flatlining change your inventory strategy for 2027?",
-    "If Demurrage fees rise by 20% next month, what immediate action should you take regarding container booking?"
+    "What specific data points from the April 2024 report suggest current Suez traffic is causing congestion?",
+    "How might the opening of Ain Sokhna port change your supply chain risk model for Egypt?",
+    "Can you estimate the total landed cost increase if a ship reroutes around Africa and faces two days of demurrage?"
    ],
-   "writtenAt": "2026-12-14T02:32:02.465Z",
+   "writtenAt": "2026-12-22T18:15:10.161Z",
    "by": "qwen3.5:4b run inside the GitHub job (free)"
   },
   {
@@ -385,24 +385,24 @@
     },
     {
      "kind": "story",
+     "title": "QatarEnergy Inks Three-Year Deal to Supply Natural Gas to South Korea",
+     "date": "2026-12-22",
+     "source": "Egypt Oil & Gas",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanlzMUpFWDFaeWhlMTh4VWZYQXMyR2ZHaEpTTmtWMW5CMVUwdTFIY2phWjU4WVVrc0F0QUhEd2lvT3Y1SVVUZFpjVzNxNjd3dXd6N3FWMFl6Um5fWDVIcmo5RUFWY25QbC1KUzkwTzFKYVE0dHBiZnVQZUxwRHRJSDB1QnFybi1vam9OWElac1AxelltdTFNbnVmQ2VWTElfVVE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "European natural gas prices pop with storage outlook, Mideast disruptions in focus",
+     "date": "2026-12-22",
+     "source": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWWpzdkpuWXJ5dHdfMmRIdXJwSXBDZlg1dk9LbWQ0b3dfM0I4b2VqUWRESE1VTEp5c0ZJT0kzTHB1a3Q2czRDQU44ZV9lTk82QUtxeEtVeUlsd2RIN3A3dVRfaGd2ekhGLTdkYWhrZTJxclRPVDBMaUFVbFlsVEtsMGZRNDQtb0R0MkstWHpQUVVxR1MzUEFlN0NTOEZCNVUzMUFoOHk5SkptN1FhZTJObWJqOWdqdzlOSDlhdTdONEpnQXJ2Q2wzMElNMS1qYlA2dkl3?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "NYMEX Natural Gas Eases as Hefty Supply Pressures Prices",
      "date": "2026-12-21",
      "source": "Natural Gas Intelligence",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeFBweFJsTm1hd3R3bDFEMUFFS3dIWUdvYVJlb0RRM3h5MS1LZVY5Q0xXdkd1aENfNU1Ha0lKM1JWNS1XREg1Y0wxRjJJRzVoTHhCYmF2VkdVUVVMcmNCSmZEanpoWWp0Tnlxd2J4THpnRy1PUTQ2dnh5WGowX0VJUDM1SUw0TDZoQmxsQ1dLVjhENnhz?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Natural Gas and Oil Forecast: Brent Holds $88.68 as Goldman Ties WTI Gap to Freight",
-     "date": "2026-12-21",
-     "source": "FXEmpire",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQjh2elh3NGtXLXlwZTJrZXFDMlUyYy1Fb3JOamlnaVF6Rm1fUUVVR3J1OWJ0S3dfN3I0SlE2MmxBeXBCM1h2TjYyNm5jd0w0dWFSb3dJaWdUV0pyWlJGVy10SmNTclNzemVuWUQ3RFVtZFNWeUxSX2N6aWR4Z3RxTkh3WVkwR2ttQ2VyU2tTaVgzbWZhTkRVZWU3Nkt4UEJTYUhsQ1V5RnJWc29MNGlVTTlRZFpYWG9KMGRwQ3NWbUg5SV9RTWd3S1piN2k?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "European natural gas prices plunge over 7% as LNG supplies surge",
-     "date": "2026-12-21",
-     "source": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXhFbHhfMG91QVp3c3dUSkJGNEFieUFfT1dSR0JsbWI3YzlHOHVObjZseURCSF95WnhnMWJBT0xoNnZvbmlsV3dhVWZxS3kwN0hyQW5KeV9hN0JmazZZMjhhSXVYcFRmTEhTMEJpa2xlR1dyUGVVR0tLbm9SUGUwYzhyQVdXMjU3V0U4RGw4YnU4U2t3dGp1dDlhUFdfMkU1c0xxMVd1aw?oc=5"
     },
     {
      "kind": "story",
@@ -593,24 +593,24 @@
     },
     {
      "kind": "story",
-     "title": "Vertiv locks in three-year power chip supply from Infineon for AI data centers",
-     "date": "2026-12-21",
-     "source": "Ohio Tech News",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWZlaWVVZ0hCajJBMkNEdExGMmxFWkdIWnpybFBGbWFhT2NLdG5vZHYtUHpEYlpMVEhEWlFXcTdGR3I3bWpWVkVXai1NVURJRk5GMjVEQnV4RDdaSmRZWVlxTXVZQllqM2hMampFZVUyYWJtR0JHREVXRDBWYWpTc1hSXy05bldPY2c5Yy1FRVExMC1sbmg4c3RxMXM0Vkp5YlUwTjEwU0NBVkVx?oc=5"
+     "title": "Nintendo Switch 2 Japan Sales Drop 62% as Chip Supply Tightens",
+     "date": "2026-12-22",
+     "source": "NoobFeed",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTHJiQlF0ZEN2eXh1WE9PWUlUWVA4SS1yakJaNmxud2tENGNJdWE4R1ZNdmhIck1ERmFfQ1RxeTF0dE5CUERLWU9TYVBEZFg5c2hOem1wVWd2UXM0aDkyOV8zNVlTcHBNd0pvdUhiOGJmT3JnMTZiNjc0dGhIaVJoR3k3WGdfMkN6MFZR?oc=5"
     },
     {
      "kind": "story",
-     "title": "GEOPOLITICS | China Warns US Against ‘Silicon Curtain’ as Chip Export Curbs Near",
-     "date": "2026-12-21",
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeW5nTmJRNFFDMHkyWnRlTURCYzExNHJETkpyUDJUU3g1UXBzMzl1MkdmLTdVbkZabzhNU1NMYzRVVU91bWR6ODZOdVlKVThJMENQSnhMMTVyempaVG9EQzJqQTFSNDd3ZEVxQlRtc3MtRnc4S1FwVTRxOEtlX0t4VXhNNmYtUUthTFZkWGFvdGY0Y2tWMkh5Tno4UGhpUmdaSncwUUdNMVlTTXVQNE5jZFgyT0xPXzdLSW5wX0NxNHpBd1hFODR6WHprU0J4bmdsLWpHeDRn?oc=5"
+     "title": "ASML warns US MATCH Act could disrupt chip supply chains",
+     "date": "2026-12-22",
+     "source": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXJGRWRkNmc2T1daOFpZcE9FY0dheGNtZ3V5Y2UwdzVFYkppaURPNUFjMi1IY1M5VDlkbXlkSG5XTVhqX3JRSGJXUkducDJIZnZsb2JmZWd6bkFfekV4bDl6XzVUZVF0bEc1ZXF3b3lkcTVYOUU3cXJTeFR6ZUoxMFp5Tm81NlZiam5BWm1QZk14Z01sZ3pFUEFQU3lIQQ?oc=5"
     },
     {
      "kind": "story",
-     "title": "How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain",
-     "date": "2026-12-20",
-     "source": "The Business Standard",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1RUb2hJWVllaHZ5Z0tHdDN5YmRnRlZqbjc4UHE1aGFUeVpEZS13RlVTZDNfekZWREVULXlEc2FWaDhUM0k0WkVQODhlUlZsdU5VQnB6UWVlbmFWem56YmNUSmx5Y2NZX2VNbTRrd3B2YmpkZUVvMmFlR0tZeUI5N0psN0plVU1Ba2g2bU9NWDdrMjJ3ZG5ud1JsTDlaMUN5Q3RvM09PVjM1TnYySnIwS3pPc3Q4UENn?oc=5"
+     "title": "Gujarat launches Semiconductor Policy 2.0 to pull chip supply chain into its fab, packaging clusters",
+     "date": "2026-12-22",
+     "source": "digitimes",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTklqMkNYZnd3dTRaZElnaG9EWFdQMURCY2RxMXFaSWNub2pURDRrSVJ4ejBnNk5pUUNEaklYdXRMVm85T1A0eUlIdzY2NmpqcjdFS1NlX08wNWJ0OURuQUs2dWxvZFNuR2ZyVzUxbFNKSFlWYTNoZkV5UC16ME03YnUzMW1BaDhLWWNBUlJaMWk5Zw?oc=5"
     },
     {
      "kind": "story",
@@ -701,6 +701,13 @@
     },
     {
      "kind": "story",
+     "title": "AST SpaceMobile Partnering with Carriers’ Direct-to-Device Joint Venture",
+     "date": "2026-12-21",
+     "source": "Broadband Breakfast",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMDVMbUJYWUlfc21MM2M0RVU1VXRyanF6WkZNZ2ZURGxCUTRVWFFuMm52NE9aUmRyOWtLUDdHTXoteEM5a0U2eUREVm1tMHlYUUd3T095R1RjUlRhdHh4cXJUZ09FckVIV0tRcl9mazViOHRwNEZ5UzJKUm5DUjlxM2g1OUpfdUxNLWVOdlI5SkpOM0pOMWpPUmFMWWdIUjczUW9LaGJ3?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Kuehne+Nagel to buy Nordic motor carrier Freja",
      "date": "2026-12-18",
      "source": "FreightWaves",
@@ -712,13 +719,6 @@
      "date": "2026-12-18",
      "source": "National Mortgage Professional",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEVkTjdaVzY3U05lTE5zY25IbjJsUkk2RmtzYU55UUVydjNfZGpWLVMwMGN6LWEtcVc4djNZNVhjeWZhUE83OFhzRHhKZ3NiSVNJd01sSmN4UFQwTmhtVW1DenU4aFp3bExCaDJlTGVxWFpiYWZ3UFE2YzNGelEyYmllOW51SVVIQ3F5ekdXM2tmYU5SS2RzVUVVTU1Yc2o4QXkzZ0FDMA?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Allianz Trade to sell Brazilian joint venture to Solunion",
-     "date": "2026-12-18",
-     "source": "Business Insurance",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjc3bXRMbFo2bU92ajZNV2xTTGZISWUzUzRYem45NlFnVjF0eENQdWJGemd6YnMtajU4ZkNCT1BFV2lhb0ZiRE83V3QxZzgzREFkaHZXUTJnc3pRaTVlalNjWDdocHgzQTFCdVJfV2x5cEY1bHYyek5ldlFtQ3NiR1RyLXQzamdSVXVZSFpOZGJHRURuam5n?oc=5"
     },
     {
      "kind": "story",
@@ -809,6 +809,13 @@
     },
     {
      "kind": "story",
+     "title": "MK Ruling: Food Imports Allowed if Domestic Production is Insufficient",
+     "date": "2026-12-22",
+     "source": "Kompas.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGg4YnM0a0RyRmpIbk4xRmFYQlRLYnl3eDc1cXVuWFo2M2hFYWJTazlSVFFGNXpxLUZHVkhJVnU5Rl9OcHI4VnJsS3ltQ2VOTW00NkliUldlN0paWFAxSUZhRTFMUXJPSkhFU0M0bUxsVzhmek5TRlRnRXFwNWV3RmFPdThWMmhiMUJRZXRwSTJDaGdoNnVrTnMtNmpGdlBxUjJXdGhpQ0pXckdyZWsyY0lzZnFLSG1Y?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Trade defense measures protected 626 trillion VND in domestic production revenue.",
      "date": "2026-12-21",
      "source": "Vietnam.vn",
@@ -820,13 +827,6 @@
      "date": "2026-12-21",
      "source": "Gazeta Express",
      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcEx0eUF1ekg2eThNdWhoQTY2RGloTDg1ZmtvdE5qcndkTDF2ck9MVkVRZ0ZHMGtlZVp1a0h3MFF6N095YVNySzhNZ1VYX2g3b3hJRmEtRVdVYTZyaHpCSU85OGZkeWlLSm4wendjeEJpcWZCNWlzYmR4akgxWmRneUZaLU5yTG5RTjNmbkhmWkdleDhYVklIeWFRZWZiX0phYXM0c2M3UnZ3ckZQSVJaNWhsMjVmOGw5N3Z1cmVKWW4xXy1FQ19KSnRoVktYdXAyaldxZVZ3?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "3 US Chip Stocks Investors Are Watching For Export Limits And Reshoring",
-     "date": "2026-12-15",
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXpCWEVTUGVZeUZqMS1ubW90STl6Mm82U1lCb1dxalZNZXM0eHZGMUZOaHd0SnZZM2JwWFIwUXVrTWN4Vjl1eGlrZ2thakNSVmRHUjIzLVQ3YS1FNWxKRUdrYUcybXdqMVdDOHB1SGVpa29QZlFBSFRlZ2RWX0JKMy1FWmpTV1o4MkQ3S2ZTNWo?oc=5"
     },
     {
      "kind": "story",

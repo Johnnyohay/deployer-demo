@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T20:04:46.472Z",
+ "updatedAt": "2026-12-22T17:50:59.045Z",
  "series": [
   {
    "id": "retail-sales",
@@ -1701,8 +1701,7 @@
     "pct": 6.03
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z",
-   "error": "HTTP 403"
+   "fetchedAt": "2026-12-22T17:50:57.223Z"
   },
   {
    "id": "retail-inventory-ratio",
@@ -3400,8 +3399,7 @@
     "pct": -1.45
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z",
-   "error": "HTTP 403"
+   "fetchedAt": "2026-12-22T17:50:57.223Z"
   },
   {
    "id": "import-prices",
@@ -5347,8 +5345,7 @@
     "pct": 9.7
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z",
-   "error": "HTTP 403"
+   "fetchedAt": "2026-12-22T17:50:57.223Z"
   },
   {
    "id": "deep-sea-freight",
@@ -7222,8 +7219,7 @@
     "pct": 45.92
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z",
-   "error": "HTTP 403"
+   "fetchedAt": "2026-12-22T17:50:57.223Z"
   },
   {
    "id": "brent",
@@ -9649,7 +9645,7 @@
     "pct": 35.39
    },
    "notable": null,
-   "fetchedAt": "2026-12-21T20:03:15.016Z"
+   "fetchedAt": "2026-12-22T17:50:57.223Z"
   },
   {
    "id": "imports-china",
@@ -11683,8 +11679,7 @@
     "pct": 36.39
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z",
-   "error": "HTTP 403"
+   "fetchedAt": "2026-12-22T17:50:57.223Z"
   },
   {
    "id": "imports-mexico",
@@ -13718,8 +13713,7 @@
     "pct": 38.26
    },
    "notable": null,
-   "fetchedAt": "2026-12-18T16:38:46.277Z",
-   "error": "HTTP 403"
+   "fetchedAt": "2026-12-22T17:50:57.223Z"
   },
   {
    "id": "world-port-traffic",
@@ -13805,17 +13799,8 @@
     "pct": 6.99
    },
    "notable": null,
-   "fetchedAt": "2026-12-20T15:57:06.620Z",
-   "error": "The operation was aborted due to timeout"
+   "fetchedAt": "2026-12-22T17:50:57.223Z"
   }
  ],
- "failed": [
-  "retail-sales: HTTP 403",
-  "retail-inventory-ratio: HTTP 403",
-  "import-prices: HTTP 403",
-  "deep-sea-freight: HTTP 403",
-  "imports-china: HTTP 403",
-  "imports-mexico: HTTP 403",
-  "world-port-traffic: The operation was aborted due to timeout"
- ]
+ "failed": []
 }

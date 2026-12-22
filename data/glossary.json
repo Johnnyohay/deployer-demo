@@ -173,7 +173,8 @@
     "topic": "main",
     "short": "Natural gas cooled to a liquid state for easier transport, often used as an alternative to oil.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-16"
+    "at": "2026-11-16",
+    "long": "Liquid Natural Gas is natural gas cooled to a liquid state, making it easier to transport globally compared to compressed gas or oil. For instance, when geopolitical tensions threaten Russian pipeline supplies, markets often pivot to LNG imports from Australia or Qatar to maintain energy security. Understanding LNG dynamics matters because price volatility in this sector directly impacts your retail heating and cooking supply chains, forcing you to hedge against sudden cost spikes before competitors react."
   },
   {
     "term": "PH",
@@ -181,7 +182,8 @@
     "topic": "main",
     "short": "A Southeast Asian nation frequently cited in trade news regarding tariff disputes and energy needs.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-16"
+    "at": "2026-11-16",
+    "long": "The Philippines is a Southeast Asian nation frequently cited in trade news regarding tariff disputes and energy needs. As a major exporter of electronics components and agricultural products, its trade policies significantly affect global supply chains. Monitoring PH's stance on tariffs matters because changes in their import duties can disrupt your sourcing of key retail goods, requiring proactive adjustments to procurement strategies before these shifts ripple through the market."
   },
   {
     "term": "T3EX",
@@ -191,7 +193,8 @@
     "topic": "main",
     "short": "A shipping company whose stock performance often reflects global container rates and volume growth.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
-    "at": "2026-11-16"
+    "at": "2026-11-16",
+    "long": "T3EX is a major shipping company whose stock performance often reflects global container rates and volume growth. Fluctuations in T3EX's valuation serve as a leading indicator for freight costs affecting your inventory logistics. Tracking this metric matters because it signals whether shipping lanes are becoming congested or efficient, allowing you to anticipate delays or cost increases in delivering goods to stores before other retailers face the same supply chain bottlenecks."
   },
   {
     "term": "USPS",
@@ -458,5 +461,59 @@
     "short": "USD is the standard currency code for the United States Dollar, serving as the primary unit of account in most international trade contracts and shipping rates.",
     "by": "qwen3.5:4b run inside the GitHub job (free)",
     "at": "2026-12-15"
+  },
+  {
+    "term": "CENVAT",
+    "aliases": [],
+    "topic": "main",
+    "short": "A tax credit system allowing businesses to deduct the cost of imported inputs from their final product taxes.",
+    "long": "In global retail strategy, CENVAT is critical for managing costs on imported raw materials. If a retailer imports goods but cannot claim input tax credits due to regulatory hurdles or service tax disputes, their effective landed cost rises sharply. Understanding this mechanism helps predict sudden increases in import expenses when courts rule against abatement conditions, directly impacting profit margins and pricing power.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "TPT",
+    "aliases": [],
+    "topic": "main",
+    "short": "A major port operator whose manual processing delays can signal broader infrastructure bottlenecks.",
+    "long": "When a key port operator like TPT resorts to manual cargo processing due to system failures, it often precedes wider congestion and supply chain disruptions. For retail leaders, monitoring such operational shifts in critical hubs allows for early warning of delayed deliveries. Recognizing these signals helps in adjusting inventory buffers before competitors face stockouts caused by similar infrastructure breakdowns.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "IEAG",
+    "aliases": [],
+    "topic": "main",
+    "short": "An industry group that publicly signals distress when major shipping routes or ports face severe congestion.",
+    "long": "When an industry observer like IEAG expresses outrage over port shutdowns or route failures, it indicates systemic stress in global logistics. These public outages often precede physical delays affecting container flow. Retail strategists should interpret such sentiment as a precursor to supply shocks, enabling proactive adjustments to sourcing plans before competitors react to the resulting delivery lags.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "CESTAT",
+    "aliases": [],
+    "topic": "main",
+    "short": "A judicial body that resolves disputes over tax abatement rules, directly affecting import costs.",
+    "long": "Decisions by CESTAT regarding service tax abatement on ocean freight can instantly alter the cost structure of imported commodities. When this tribunal upholds or denies specific relief for shipping lines, it creates immediate volatility in input costs for retailers. Tracking these rulings allows businesses to anticipate changes in their cost basis, enabling faster strategic pivots compared to those relying solely on market price signals.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "EEX",
+    "aliases": [],
+    "topic": "main",
+    "short": "A trading platform where energy prices fluctuate based on global supply and demand dynamics.",
+    "long": "The EEX serves as a barometer for natural gas availability, which is vital for manufacturing and cooling in retail operations. Sudden shifts in futures pricing often reflect impending supply constraints or weather-related demand spikes. By monitoring these exchanges, retailers can forecast energy cost volatility and adjust procurement strategies before competitors are blindsided by price surges.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-22"
+  },
+  {
+    "term": "MU",
+    "aliases": [],
+    "topic": "main",
+    "short": "A semiconductor company whose supply constraints directly impact the availability of essential electronics components.",
+    "long": "Tight memory chip supply from manufacturers like MU creates bottlenecks for retailers selling consumer electronics. When such companies raise price targets or announce new partnerships to secure production, it signals underlying scarcity. Retailers who track these developments can anticipate component shortages earlier than competitors, allowing them to prioritize stock allocation and avoid lost sales during critical inventory gaps.",
+    "by": "qwen3.5:4b run inside the GitHub job (free)",
+    "at": "2026-12-22"
   }
 ]

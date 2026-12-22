@@ -351,7 +351,7 @@
     ],
     "about": "Extended a 24% US tariff suspension with port fee waivers for two months.",
     "aliases": [],
-    "latest": "2026-12-21: GEOPOLITICS | China Warns US Against ‘Silicon Curtain’ as Chip Export Curbs Near",
+    "latest": "2026-12-22: Trump Sets 100% Anthracite Coal Tariff, No Relief for Peru, China",
     "addedAt": "2026-11-14T16:56:29.657Z"
   },
   {
@@ -379,7 +379,7 @@
     ],
     "about": "Energy commodity experiencing price spikes due to cold weather, LNG export records, and geopolitical supply concerns regarding the Strait of Hormuz.",
     "aliases": [],
-    "latest": "2026-12-21: NYMEX Natural Gas Eases as Hefty Supply Pressures Prices",
+    "latest": "2026-12-22: QatarEnergy Inks Three-Year Deal to Supply Natural Gas to South Korea",
     "addedAt": "2026-11-16T21:01:20.138Z"
   },
   {
@@ -752,7 +752,7 @@
     ],
     "about": "Major US retailer recouping $489M in tariff refunds and using them to cut Kirkland Signature prices, impacting retail strategy and pricing.",
     "aliases": [],
-    "latest": "2026-12-21: Costco is cutting prices on popular items after receiving $489 million in tariff refunds",
+    "latest": "2026-12-22: Costco Cuts Prices After Receiving $489M in Trump Tariff Refunds",
     "addedAt": "2026-12-12T04:06:00.874Z"
   },
   {
@@ -851,7 +851,7 @@
     ],
     "about": "Generic term for oversupply or supply surpluses, often used in commodity markets and logistics contexts regarding natural gas and shipping capacity.",
     "aliases": [],
-    "latest": "2026-12-21: NYMEX Natural Gas Eases as Hefty Supply Pressures Prices",
+    "latest": "2026-12-22: QatarEnergy Inks Three-Year Deal to Supply Natural Gas to South Korea",
     "addedAt": "2026-12-19T15:48:43.461Z"
   },
   {
@@ -878,7 +878,7 @@
     ],
     "about": "A Japanese multinational conglomerate known for electronics, gaming, and entertainment. Recently involved in a legal dispute regarding consumer entitlement to US tariff refunds, which it successfully challenged.",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-21: Sony to receive $500 million in tariff refunds but judge says it won’t have to give any to customers",
     "addedAt": "2026-12-21T20:16:20.470Z"
   },
   {
@@ -893,7 +893,22 @@
     ],
     "about": "Dutch technology company that manufactures the world's most advanced lithography machines used in semiconductor fabrication. It is a critical bottleneck in the global AI chip supply chain, controlling key infrastructure for major players like NVIDIA and TSMC.",
     "aliases": [],
-    "latest": "2026-12-10: ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
+    "latest": "2026-12-22: ASML warns US MATCH Act could disrupt chip supply chains",
     "addedAt": "2026-12-21T20:16:20.470Z"
+  },
+  {
+    "id": "bpcl",
+    "name": "BPCL",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [
+      "retailstrategypricing",
+      "logisticsfreightrates",
+      "tradepolicytariffs"
+    ],
+    "about": "Indian oil company involved in a legal dispute regarding service tax on ocean freight for imported crude oil, where the court upheld a 70% abatement.",
+    "aliases": [],
+    "latest": "2026-12-19: BPCL Entitled To 70% Abatement On Ocean Freight For Imported Crude Oil: CESTAT Mumbai",
+    "addedAt": "2026-12-22T18:06:03.015Z"
   }
 ]

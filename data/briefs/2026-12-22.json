@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-22",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "28 new stories. The new stories are led by trade policy & tariffs; the top five are about commodity markets, freight lines & shipping, geopolitical supply risks, strategic partnerships & m&a, trade policy & tariffs.",
+  "stories": [
+    {
+      "tag": "Commodity Markets",
+      "h": "QatarEnergy Inks Three-Year Deal to Supply Natural Gas to South Korea",
+      "what": "QatarEnergy Inks Three-Year Deal to Supply Natural Gas to South Korea.",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261222-qatarenergy-inks-three-year-deal-to-supply-natural"
+    },
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Costco Cuts Prices After Receiving $489M in Trump Tariff Refunds",
+      "what": "Costco Cuts Prices After Receiving $489M in Trump Tariff Refunds.",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261222-costco-cuts-prices-after-receiving-489m-in-trump-t"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "Nintendo Switch 2 Japan Sales Drop 62% as Chip Supply Tightens",
+      "what": "Nintendo Switch 2 Japan Sales Drop 62% as Chip Supply Tightens.",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261222-nintendo-switch-2-japan-sales-drop-62-as-chip-supp"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "Morship España, Part of the Liberty Lines Group, Acquires Shipping Company Ceuta Link",
+      "what": "Morship España, Part of the Liberty Lines Group, Acquires Shipping Company Ceuta Link.",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261222-morship-espa-a-part-of-the-liberty-lines-group-acq"
+    },
+    {
+      "tag": "Strategic Partnerships & M&A",
+      "h": "AST SpaceMobile Partnering with Carriers’ Direct-to-Device Joint Venture",
+      "what": "AST SpaceMobile Partnering with Carriers' Direct-to-Device Joint Venture.",
+      "you": "Major deals often signal shifts in supply capability or new market access.",
+      "ref": "u-20261221-ast-spacemobile-partnering-with-carriers-direct-to"
+    }
+  ],
+  "watch": {
+    "h": "US agrees to extend Trump tariff refunds for smaller importers",
+    "why": "Around December 22. Policy adjustment aims to support small businesses affected by trade barriers."
+  },
+  "idea": {
+    "h": "Logistics & Freight Rates",
+    "why": "Track Hapag-Lloyd's $1,000 India-Europe rate hike and global port congestion to forecast near-term shipping cost increases. With nearly 50 edible oil vessels stuck at Kandla and Asia-Europe rates climbing despite record capacity, freight costs are likely to rise before the potential 2027 decline."
+  },
+  "auto": true
+}
