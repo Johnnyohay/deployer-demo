@@ -1,9 +1,17 @@
 {
-  "updatedAt": "2026-12-22T17:50:53.278Z",
+  "updatedAt": "2026-12-23T17:43:09.260Z",
   "feeds": {
     "Retail Dive": {
       "url": "https://www.retaildive.com/feeds/news/",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 10,
@@ -34,6 +42,14 @@
       "url": "https://www.supplychaindive.com/feeds/news/",
       "runs": [
         {
+          "date": "2026-12-23",
+          "fetched": 10,
+          "inWindow": 10,
+          "added": 2,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        },
+        {
           "date": "2026-12-22",
           "fetched": 10,
           "inWindow": 9,
@@ -59,35 +75,91 @@
         }
       ]
     },
-    "Port of Los Angeles & Long Beach Authority": {
-      "url": "https://news.google.com/rss/search?q=site%3Aportofla.com%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+    "FreightWaves": {
+      "url": "https://freightwaves.com/feed/",
       "runs": [
         {
+          "date": "2026-12-23",
+          "fetched": 50,
+          "inWindow": 43,
+          "added": 3,
+          "duplicates": 2,
+          "newest": "2026-12-23"
+        },
+        {
           "date": "2026-12-22",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0
+          "fetched": 50,
+          "inWindow": 29,
+          "added": 1,
+          "duplicates": 1,
+          "newest": "2026-12-22"
         },
         {
           "date": "2026-12-21",
-          "fetched": 0,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0
+          "fetched": 50,
+          "inWindow": 31,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-21"
         },
         {
           "date": "2026-12-20",
-          "fetched": 0,
+          "fetched": 50,
+          "inWindow": 29,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "EU Trade": {
+      "url": "https://news.google.com/rss/search?q=site%3Atrade.ec.europa.eu%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 2,
+          "inWindow": 1,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-21"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 3,
           "inWindow": 0,
           "added": 0,
-          "duplicates": 0
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 5,
+          "inWindow": 3,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-18"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 2,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-16"
         }
       ]
     },
     "Carnegie Endowment for International Peace - Global Trade": {
       "url": "https://news.google.com/rss/search?q=site%3Acarnegieendowment.org%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 9,
+          "inWindow": 9,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 8,
@@ -113,42 +185,19 @@
           "newest": "2026-12-19"
         }
       ],
-      "flag": "fresh items were dropped by the filter for 3 straight runs"
-    },
-    "EU Trade": {
-      "url": "https://news.google.com/rss/search?q=site%3Atrade.ec.europa.eu%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 3,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-18"
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 5,
-          "inWindow": 3,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-18"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 2,
-          "inWindow": 0,
-          "added": 0,
-          "duplicates": 0,
-          "newest": "2026-12-16"
-        }
-      ],
-      "stale": true,
-      "flag": "stale: newest item 2026-12-18 is more than 2 days old"
+      "flag": "fresh items were dropped by the filter for 4 straight runs"
     },
     "USITC (U.S. International Trade Commission)": {
       "url": "https://news.google.com/rss/search?q=site%3Ausitc.gov%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 41,
+          "inWindow": 23,
+          "added": 3,
+          "duplicates": 10,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 38,
@@ -175,9 +224,51 @@
         }
       ]
     },
+    "Port of Los Angeles & Long Beach Authority": {
+      "url": "https://news.google.com/rss/search?q=site%3Aportofla.com%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 0,
+          "inWindow": 0,
+          "added": 0,
+          "duplicates": 0
+        }
+      ],
+      "flag": "0 items for 4 straight runs"
+    },
     "Center for Strategic and International Studies (CSIS) - Supply Chain Security": {
       "url": "https://news.google.com/rss/search?q=site%3Acsis.org%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 79,
+          "inWindow": 58,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-22"
+        },
         {
           "date": "2026-12-22",
           "fetched": 98,
@@ -203,98 +294,19 @@
           "newest": "2026-12-20"
         }
       ],
-      "flag": "fresh items were dropped by the filter for 3 straight runs"
-    },
-    "Google News: Retail Inventory & Stockouts": {
-      "url": "https://news.google.com/rss/search?q=%22inventory%20level%22%20OR%20stockout%20OR%20%22shelf%20space%22%20OR%20%22SKU%20depletion%22%20OR%20%22reorder%20point%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 40,
-          "inWindow": 23,
-          "added": 0,
-          "duplicates": 1,
-          "newest": "2026-12-22"
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 35,
-          "inWindow": 18,
-          "added": 0,
-          "duplicates": 1,
-          "newest": "2026-12-21"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 39,
-          "inWindow": 16,
-          "added": 1,
-          "duplicates": 0,
-          "newest": "2026-12-20"
-        }
-      ]
-    },
-    "Google News: Freight Lines & Shipping": {
-      "url": "https://news.google.com/rss/search?q=%22container%20line%22%20OR%20%22shipping%20company%22%20OR%20%22vessel%20schedule%22%20OR%20%22fleet%20capacity%22%20OR%20%22ocean%20freight%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 50,
-          "inWindow": 24,
-          "added": 4,
-          "duplicates": 11,
-          "newest": "2026-12-22"
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 49,
-          "inWindow": 32,
-          "added": 9,
-          "duplicates": 10,
-          "newest": "2026-12-21"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 49,
-          "inWindow": 24,
-          "added": 2,
-          "duplicates": 12,
-          "newest": "2026-12-20"
-        }
-      ]
-    },
-    "Google News: Logistics & Freight Rates": {
-      "url": "https://news.google.com/rss/search?q=%22freight%20rate%22%20OR%20%22container%20cost%22%20OR%20%22shipping%20lane%22%20OR%20%22port%20congestion%22%20OR%20demurrage%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 57,
-          "inWindow": 29,
-          "added": 1,
-          "duplicates": 10,
-          "newest": "2026-12-22"
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 55,
-          "inWindow": 23,
-          "added": 5,
-          "duplicates": 8,
-          "newest": "2026-12-21"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 53,
-          "inWindow": 29,
-          "added": 3,
-          "duplicates": 10,
-          "newest": "2026-12-20"
-        }
-      ]
+      "flag": "fresh items were dropped by the filter for 4 straight runs"
     },
     "Google News: Port Activity & Infrastructure": {
       "url": "https://news.google.com/rss/search?q=%22port%20activity%22%20OR%20%22container%20terminal%22%20OR%20%22dock%20strike%22%20OR%20%22cargo%20volume%22%20OR%20%22shipping%20infrastructure%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 41,
+          "inWindow": 19,
+          "added": 3,
+          "duplicates": 2,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 44,
@@ -321,9 +333,92 @@
         }
       ]
     },
+    "Google News: Retail Inventory & Stockouts": {
+      "url": "https://news.google.com/rss/search?q=%22inventory%20level%22%20OR%20stockout%20OR%20%22shelf%20space%22%20OR%20%22SKU%20depletion%22%20OR%20%22reorder%20point%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 38,
+          "inWindow": 24,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 40,
+          "inWindow": 23,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-22"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 35,
+          "inWindow": 18,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-21"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 39,
+          "inWindow": 16,
+          "added": 1,
+          "duplicates": 0,
+          "newest": "2026-12-20"
+        }
+      ],
+      "flag": "fresh items were dropped by the filter for 3 straight runs"
+    },
+    "Google News: Logistics & Freight Rates": {
+      "url": "https://news.google.com/rss/search?q=%22freight%20rate%22%20OR%20%22container%20cost%22%20OR%20%22shipping%20lane%22%20OR%20%22port%20congestion%22%20OR%20demurrage%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 49,
+          "inWindow": 32,
+          "added": 8,
+          "duplicates": 6,
+          "newest": "2026-12-23"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 57,
+          "inWindow": 29,
+          "added": 1,
+          "duplicates": 10,
+          "newest": "2026-12-22"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 55,
+          "inWindow": 23,
+          "added": 5,
+          "duplicates": 8,
+          "newest": "2026-12-21"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 53,
+          "inWindow": 29,
+          "added": 3,
+          "duplicates": 10,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
     "Google News: Regional Supply Chains": {
       "url": "https://news.google.com/rss/search?q=%22regional%20supply%20chain%22%20OR%20%22local%20sourcing%22%20OR%20%22domestic%20production%22%20OR%20nearshoring%20OR%20reshoring%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 61,
+          "inWindow": 37,
+          "added": 3,
+          "duplicates": 2,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 60,
@@ -350,125 +445,92 @@
         }
       ]
     },
-    "FreightWaves": {
-      "url": "https://freightwaves.com/feed/",
+    "Google News: Freight Lines & Shipping": {
+      "url": "https://news.google.com/rss/search?q=%22container%20line%22%20OR%20%22shipping%20company%22%20OR%20%22vessel%20schedule%22%20OR%20%22fleet%20capacity%22%20OR%20%22ocean%20freight%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 53,
+          "inWindow": 34,
+          "added": 5,
+          "duplicates": 10,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 50,
-          "inWindow": 29,
-          "added": 1,
-          "duplicates": 1,
+          "inWindow": 24,
+          "added": 4,
+          "duplicates": 11,
           "newest": "2026-12-22"
         },
         {
           "date": "2026-12-21",
-          "fetched": 50,
-          "inWindow": 31,
-          "added": 1,
-          "duplicates": 0,
+          "fetched": 49,
+          "inWindow": 32,
+          "added": 9,
+          "duplicates": 10,
           "newest": "2026-12-21"
         },
         {
           "date": "2026-12-20",
-          "fetched": 50,
-          "inWindow": 29,
-          "added": 0,
-          "duplicates": 1,
+          "fetched": 49,
+          "inWindow": 24,
+          "added": 2,
+          "duplicates": 12,
           "newest": "2026-12-20"
         }
       ]
     },
-    "Google News: Retail Strategy & Pricing": {
-      "url": "https://news.google.com/rss/search?q=%22retail%20strategy%22%20OR%20%22pricing%20power%22%20OR%20%22margin%20compression%22%20OR%20%22price%20increase%22%20OR%20%22cost%20pass-through%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+    "The Wall Street Journal - Global Trade": {
+      "url": "https://news.google.com/rss/search?q=site%3Awsj.com%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
         {
-          "date": "2026-12-22",
+          "date": "2026-12-23",
           "fetched": 100,
-          "inWindow": 39,
+          "inWindow": 56,
           "added": 0,
-          "duplicates": 1,
-          "newest": "2026-12-22"
+          "duplicates": 0,
+          "newest": "2026-12-23"
         },
-        {
-          "date": "2026-12-21",
-          "fetched": 98,
-          "inWindow": 47,
-          "added": 1,
-          "duplicates": 2,
-          "newest": "2026-12-21"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 98,
-          "inWindow": 47,
-          "added": 0,
-          "duplicates": 2,
-          "newest": "2026-12-20"
-        }
-      ]
-    },
-    "Bloomberg Supply Chain": {
-      "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
         {
           "date": "2026-12-22",
           "fetched": 100,
           "inWindow": 33,
           "added": 0,
-          "duplicates": 1,
+          "duplicates": 0,
           "newest": "2026-12-22"
         },
         {
           "date": "2026-12-21",
           "fetched": 100,
-          "inWindow": 58,
+          "inWindow": 43,
           "added": 0,
-          "duplicates": 3,
+          "duplicates": 0,
           "newest": "2026-12-21"
         },
         {
           "date": "2026-12-20",
           "fetched": 100,
-          "inWindow": 59,
-          "added": 1,
-          "duplicates": 2,
+          "inWindow": 53,
+          "added": 0,
+          "duplicates": 0,
           "newest": "2026-12-20"
         }
-      ]
-    },
-    "Google News: Geopolitical Supply Risks": {
-      "url": "https://news.google.com/rss/search?q=geopolitics%20OR%20%22conflict%20zone%22%20OR%20%22energy%20crisis%22%20OR%20%22semiconductor%20shortage%22%20OR%20%22chip%20supply%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-      "runs": [
-        {
-          "date": "2026-12-22",
-          "fetched": 100,
-          "inWindow": 55,
-          "added": 5,
-          "duplicates": 4,
-          "newest": "2026-12-22"
-        },
-        {
-          "date": "2026-12-21",
-          "fetched": 100,
-          "inWindow": 45,
-          "added": 3,
-          "duplicates": 4,
-          "newest": "2026-12-21"
-        },
-        {
-          "date": "2026-12-20",
-          "fetched": 100,
-          "inWindow": 44,
-          "added": 1,
-          "duplicates": 8,
-          "newest": "2026-12-20"
-        }
-      ]
+      ],
+      "flag": "fresh items were dropped by the filter for 4 straight runs"
     },
     "Reuters - Commodities & Shipping": {
       "url": "https://news.google.com/rss/search?q=site%3Areuters.com%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 70,
+          "added": 0,
+          "duplicates": 3,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 100,
@@ -495,39 +557,54 @@
         }
       ]
     },
-    "The Wall Street Journal - Global Trade": {
-      "url": "https://news.google.com/rss/search?q=site%3Awsj.com%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+    "Google News: Geopolitical Supply Risks": {
+      "url": "https://news.google.com/rss/search?q=geopolitics%20OR%20%22conflict%20zone%22%20OR%20%22energy%20crisis%22%20OR%20%22semiconductor%20shortage%22%20OR%20%22chip%20supply%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 66,
+          "added": 4,
+          "duplicates": 7,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 100,
-          "inWindow": 33,
-          "added": 0,
-          "duplicates": 0,
+          "inWindow": 55,
+          "added": 5,
+          "duplicates": 4,
           "newest": "2026-12-22"
         },
         {
           "date": "2026-12-21",
           "fetched": 100,
-          "inWindow": 43,
-          "added": 0,
-          "duplicates": 0,
+          "inWindow": 45,
+          "added": 3,
+          "duplicates": 4,
           "newest": "2026-12-21"
         },
         {
           "date": "2026-12-20",
           "fetched": 100,
-          "inWindow": 53,
-          "added": 0,
-          "duplicates": 0,
+          "inWindow": 44,
+          "added": 1,
+          "duplicates": 8,
           "newest": "2026-12-20"
         }
-      ],
-      "flag": "fresh items were dropped by the filter for 3 straight runs"
+      ]
     },
     "Google News: Commodity Markets": {
       "url": "https://news.google.com/rss/search?q=%22commodity%20price%22%20OR%20%22oil%20spike%22%20OR%20%22natural%20gas%22%20OR%20%22copper%20price%22%20OR%20%22wheat%20futures%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 81,
+          "added": 5,
+          "duplicates": 7,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 100,
@@ -554,9 +631,91 @@
         }
       ]
     },
+    "Google News: Retail Strategy & Pricing": {
+      "url": "https://news.google.com/rss/search?q=%22retail%20strategy%22%20OR%20%22pricing%20power%22%20OR%20%22margin%20compression%22%20OR%20%22price%20increase%22%20OR%20%22cost%20pass-through%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 99,
+          "inWindow": 54,
+          "added": 2,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 100,
+          "inWindow": 39,
+          "added": 0,
+          "duplicates": 1,
+          "newest": "2026-12-22"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 98,
+          "inWindow": 47,
+          "added": 1,
+          "duplicates": 2,
+          "newest": "2026-12-21"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 98,
+          "inWindow": 47,
+          "added": 0,
+          "duplicates": 2,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
+    "Google News: Trade Policy & Tariffs": {
+      "url": "https://news.google.com/rss/search?q=tariff%20OR%20duty%20OR%20%22trade%20war%22%20OR%20%22import%20ban%22%20OR%20%22export%20restriction%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+      "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 61,
+          "added": 27,
+          "duplicates": 24,
+          "newest": "2026-12-23"
+        },
+        {
+          "date": "2026-12-22",
+          "fetched": 100,
+          "inWindow": 48,
+          "added": 20,
+          "duplicates": 12,
+          "newest": "2026-12-22"
+        },
+        {
+          "date": "2026-12-21",
+          "fetched": 100,
+          "inWindow": 55,
+          "added": 15,
+          "duplicates": 16,
+          "newest": "2026-12-21"
+        },
+        {
+          "date": "2026-12-20",
+          "fetched": 100,
+          "inWindow": 49,
+          "added": 4,
+          "duplicates": 26,
+          "newest": "2026-12-20"
+        }
+      ]
+    },
     "Google News: Strategic Partnerships & M&A": {
       "url": "https://news.google.com/rss/search?q=acquisition%20OR%20merger%20OR%20%22joint%20venture%22%20OR%20%22strategic%20partner%22%20OR%20%22supply%20chain%20partner%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 69,
+          "added": 1,
+          "duplicates": 1,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 100,
@@ -583,34 +742,43 @@
         }
       ]
     },
-    "Google News: Trade Policy & Tariffs": {
-      "url": "https://news.google.com/rss/search?q=tariff%20OR%20duty%20OR%20%22trade%20war%22%20OR%20%22import%20ban%22%20OR%20%22export%20restriction%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
+    "Bloomberg Supply Chain": {
+      "url": "https://news.google.com/rss/search?q=site%3Abloomberg.com%20(tariff%20OR%20%22freight%20rate%22%20OR%20%22inventory%20level%22%20OR%20geopolitics%20OR%20%22commodity%20price%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
       "runs": [
+        {
+          "date": "2026-12-23",
+          "fetched": 100,
+          "inWindow": 51,
+          "added": 0,
+          "duplicates": 0,
+          "newest": "2026-12-23"
+        },
         {
           "date": "2026-12-22",
           "fetched": 100,
-          "inWindow": 48,
-          "added": 20,
-          "duplicates": 12,
+          "inWindow": 33,
+          "added": 0,
+          "duplicates": 1,
           "newest": "2026-12-22"
         },
         {
           "date": "2026-12-21",
           "fetched": 100,
-          "inWindow": 55,
-          "added": 15,
-          "duplicates": 16,
+          "inWindow": 58,
+          "added": 0,
+          "duplicates": 3,
           "newest": "2026-12-21"
         },
         {
           "date": "2026-12-20",
           "fetched": 100,
-          "inWindow": 49,
-          "added": 4,
-          "duplicates": 26,
+          "inWindow": 59,
+          "added": 1,
+          "duplicates": 2,
           "newest": "2026-12-20"
         }
-      ]
+      ],
+      "flag": "fresh items were dropped by the filter for 3 straight runs"
     }
   }
 }

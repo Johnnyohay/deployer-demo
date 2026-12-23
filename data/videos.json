@@ -1,13 +1,93 @@
 [
  {
+  "id": "pISG402l1Z0",
+  "title": "FreightWaves Today | December 23",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-23T16:59:46+00:00",
+  "short": false,
+  "views": 11,
+  "desc": ""
+ },
+ {
+  "id": "qHQCbrS8nYY",
+  "title": "Rockets, Feathers, and the Diesel Pump: Why Diesel Falls Slower than It Rises | The Long Haul",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-23T16:00:19+00:00",
+  "short": false,
+  "views": 7,
+  "desc": "This episode of The Long Haul is presented by Amazon Relay, with support from Amazon Freight Partner, Blue to Blue and SONAR. Diesel set a new record this year. It passed the 2022 high, topped $6.50 a gallon in September, then fell for six straight weeks."
+ },
+ {
+  "id": "WahauumpWVg",
+  "title": "Cargo Theft Is Evolving: How Carriers Can Protect Their Freight",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-23T15:30:32+00:00",
+  "short": false,
+  "views": 32,
+  "desc": "Cargo theft and freight fraud continue to challenge the transportation industry, but where are the biggest risks emerging, and what can carriers, brokers, and shippers do to protect their freight?"
+ },
+ {
+  "id": "3rqRDBx2HUc",
+  "title": "Black Sea Ship Attacks, Mexico Rail Crew Rule & Port Houston’s Record November | Morning Minute",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-23T14:00:27+00:00",
+  "short": false,
+  "views": 83,
+  "desc": "In today’s FreightWaves Morning Minute, a wave of Russian strikes on Black Sea cargo ships near NATO waters escalates a global grain trade crisis—driving up insurance costs and pushing U.S. wheat and corn prices higher as Ukraine’s grain exports are projected to drop nearly 40%."
+ },
+ {
   "id": "GhMGS_vCpXQ",
   "title": "FreightWaves Today | December 22",
   "channel": "FreightWaves",
   "topic": "tradepolicytariffs",
-  "d": "2026-12-22T16:59:41+00:00",
+  "d": "2026-12-23T06:05:42+00:00",
   "short": false,
-  "views": 14,
+  "views": 257,
   "desc": "Santa gets one night, one sleigh, ZERO hours-of-service regulations and somehow a clean safety record."
+ },
+ {
+  "id": "jlxkb29F7Ug",
+  "title": "FreightWaves Today | December 22",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-22T19:00:39+00:00",
+  "short": false,
+  "views": 267,
+  "desc": "Why are more than a million packages reportedly stuck inside closed Uni Uni facilities days before Christmas? FreightWaves Today for Tuesday, December 22, 2026 covers the parcel carrier's U.S."
+ },
+ {
+  "id": "-GBeJ9Os3ZU",
+  "title": "Why Tender Rejections Are Hitting New Highs Right Now",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-22T18:36:31+00:00",
+  "short": false,
+  "views": 615,
+  "desc": "Tender rejections have climbed to 16.47 percent, signaling tightening capacity and holiday market shifts across the country."
+ },
+ {
+  "id": "bVwXUD6FSgw",
+  "title": "Diesel Drops Under $5: What It Means For Carriers",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-22T18:33:35+00:00",
+  "short": false,
+  "views": 689,
+  "desc": "Diesel prices have plummeted below $5 a gallon, dropping 22.9 cents in a single week. John Kingston breaks down what falling diesel means for spot rates, small carrier profitability, and contract bid season as we head into next year."
+ },
+ {
+  "id": "Y4CJCz-joP0",
+  "title": "UniUni Shutdown Strands 1M+ Parcels",
+  "channel": "FreightWaves",
+  "topic": "tradepolicytariffs",
+  "d": "2026-12-22T17:46:16+00:00",
+  "short": false,
+  "views": 377,
+  "desc": "UniUni's abrupt suspension of US operations has left over 1 million parcels stranded in warehouses right before Christmas. Eric Kulisch breaks down the fallout for retailers and cross-border e-commerce shippers."
  },
  {
   "id": "7z73Teabq_k",
@@ -16,7 +96,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-22T15:46:32+00:00",
   "short": false,
-  "views": 18,
+  "views": 255,
   "desc": "Benchmark diesel prices have dropped seven weeks in a row, falling by $1.33 a gallon to $5.015."
  },
  {
@@ -26,7 +106,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-22T15:46:29+00:00",
   "short": false,
-  "views": 1,
+  "views": 44,
   "desc": "7.4x crash risk starts with just 10% of drivers. Geotab’s Willem Petersen breaks down how fleets use 37 trillion data points from 6 million connected vehicles to spot risky behavior, coach the right drivers and cut collisions."
  },
  {
@@ -36,7 +116,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-22T15:00:38+00:00",
   "short": false,
-  "views": 10,
+  "views": 111,
   "desc": "Santa gets one night, one sleigh, ZERO hours-of-service regulations and somehow a clean safety record."
  },
  {
@@ -46,7 +126,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-22T14:00:31+00:00",
   "short": false,
-  "views": 43,
+  "views": 118,
   "desc": "In today’s FreightWaves Morning Minute, the Surface Transportation Board orders Union Pacific to complete an investigation into CEO Jim Vena’s alleged retaliation comments against shippers in the $85 billion Norfolk Southern merger, setting a January 8 deadline for full document…"
  },
  {
@@ -56,7 +136,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-21T18:35:31+00:00",
   "short": false,
-  "views": 338,
+  "views": 602,
   "desc": "UniUni's near-shutdown left over one million parcel deliveries stranded right before Christmas, exposing major vulnerabilities in retail logistics."
  },
  {
@@ -66,7 +146,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-12-21T17:52:01+00:00",
   "short": false,
-  "views": 689,
+  "views": 925,
   "desc": "Tender rejections are surging right as the industry hits Christmas week. Julie Van de Kamp breaks down the latest Tri numbers, national truckload indexes, and what holiday shipping trends mean for carriers and shippers heading into the new year."
  },
  {
@@ -156,7 +236,7 @@
   "topic": "retailstrategypricing",
   "d": "2026-12-18T19:59:32+00:00",
   "short": false,
-  "views": 11,
+  "views": 119,
   "desc": "The retail strategy consultant talks about why caring about more than just shareholders is good for business – and society at large."
  },
  {
@@ -1886,7 +1966,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-11-19T16:36:22+00:00",
   "short": false,
-  "views": 219,
+  "views": 220,
   "desc": "The team looks at the past, present and future of a retail model that has long been a fixture of the season."
  },
  {
@@ -3336,7 +3416,7 @@
   "topic": "tradepolicytariffs",
   "d": "2026-10-29T20:19:01+00:00",
   "short": false,
-  "views": 134,
+  "views": 135,
   "desc": "Consumers are zeroed in on price heading into the holiday season now more than ever, and Walmart is taking the heat."
  }
 ]

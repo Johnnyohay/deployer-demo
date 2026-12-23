@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "45 new stories. The new stories are led by trade policy & tariffs; the top five are about commodity markets, logistics & freight rates, port activity & infrastructure, strategic partnerships & m&a, trade policy & tariffs.",
+  "stories": [
+    {
+      "tag": "Commodity Markets",
+      "h": "Mexico Natural Gas Imports Rebound After Cenagas Lifts Pipeline Restrictions",
+      "what": "Mexico Natural Gas Imports Rebound After Cenagas Lifts Pipeline Restrictions.",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261222-mexico-natural-gas-imports-rebound-after-cenagas-l"
+    },
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Court paves path for $30B of additional tariff refunds",
+      "what": "The Court of International Trade tasked Customs and Border Protection with instituting capabilities to return funds paid for unlawful tariffs to importers covered under a class-action lawsuit.",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261223-court-paves-path-for-30b-of-additional-tariff-refu"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Port Congestion and China’s New TIR Pilot Reshape Agri-Food Logistics",
+      "what": "Port Congestion and China's New TIR Pilot Reshape Agri-Food Logistics.",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261223-port-congestion-and-china-s-new-tir-pilot-reshape-"
+    },
+    {
+      "tag": "Port Activity & Infrastructure",
+      "h": "Port of Los Angeles Posts Record November Cargo Volume, Offering Pasadena Merchants a Supply Chain Benchmark",
+      "what": "Port of Los Angeles Posts Record November Cargo Volume, Offering Pasadena Merchants a Supply Chain Benchmark.",
+      "you": "Port bottlenecks are the physical manifestation of supply chain friction.",
+      "ref": "u-20261223-port-of-los-angeles-posts-record-november-cargo-vo"
+    },
+    {
+      "tag": "Strategic Partnerships & M&A",
+      "h": "Precise Systems Books $148M Navy Contract for Acquisition Software Support",
+      "what": "Precise Systems Books $148M Navy Contract for Acquisition Software Support.",
+      "you": "Major deals often signal shifts in supply capability or new market access.",
+      "ref": "u-20261223-precise-systems-books-148m-navy-contract-for-acqui"
+    }
+  ],
+  "watch": {
+    "h": "US Customs lifts import ban on Giant",
+    "why": "Around December 23. The removal of an import ban facilitates trade and supply chain continuity."
+  },
+  "idea": {
+    "h": "Retail Inventory & Stockouts",
+    "why": "Prepare for supply shocks by diversifying sourcing away from China given the high US-China trade tensions and impending tariff truce deadlines. As India secures a $500 billion trade deal while US-China tensions run high, retailers must proactively shift inventory to avoid stockouts when tariffs hit."
+  },
+  "auto": true
+}
