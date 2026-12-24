@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-24",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "41 new stories. The new stories are led by trade policy & tariffs; the top five are about commodity markets, freight lines & shipping, geopolitical supply risks, logistics & freight rates, trade policy & tariffs.",
+  "stories": [
+    {
+      "tag": "Commodity Markets",
+      "h": "Bidweek Trading Met With Weather Uncertainty, Ample Natural Gas Supply",
+      "what": "Bidweek Trading Met With Weather Uncertainty, Ample Natural Gas Supply.",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261224-bidweek-trading-met-with-weather-uncertainty-ample"
+    },
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Costco Is Giving Shoppers Most of Its $489 Million in Tariff Refunds. Charlie Munger Told Shareholders in 2011 Why That Creates ‘Ferocious Customer Loyalty’",
+      "what": "Costco Is Giving Shoppers Most of Its $489 Million in Tariff Refunds. Charlie Munger Told Shareholders in 2011 Why That Creates 'Ferocious Customer Loyalty.",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261223-costco-is-giving-shoppers-most-of-its-489-million-"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Abalos wins Sy Group’s support to ease port congestion",
+      "what": "Abalos wins Sy Group's support to ease port congestion.",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261224-abalos-wins-sy-group-s-support-to-ease-port-conges"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "China’s AI industry races to rebuild its chip supply chain",
+      "what": "China's AI industry races to rebuild its chip supply chain.",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261224-china-s-ai-industry-races-to-rebuild-its-chip-supp"
+    },
+    {
+      "tag": "Freight Lines & Shipping",
+      "h": "Northern Shipping Company ORD Market Cap – RUS:SEMP",
+      "what": "Northern Shipping Company ORD Market Cap – RUS:SEMP.",
+      "you": "Fleet reductions or route changes indicate long-term supply constraints.",
+      "ref": "u-20261224-northern-shipping-company-ord-market-cap-rus-semp"
+    }
+  ],
+  "watch": {
+    "h": "Pre-Christmas Reefer Shutoff Risk",
+    "why": "Around December 25. Port congestion and overstaying cargo pose a risk to the pre-Christmas reefer shutoff."
+  },
+  "idea": {
+    "h": "Geopolitical Supply Risks & Trade Policy",
+    "why": "Proactively map supply chain routes through Vietnam and India as they rapidly finalize trade deals with the US to bypass potential tariff barriers, rather than waiting for official announcements. News indicates Modi is converting Trump's trade war into actual deals for India, while Vietnam has fast-tracked a $920 million Trump Tower project, signaling these nations are positioning themselves as immediate alternatives before competitors react."
+  },
+  "auto": true
+}

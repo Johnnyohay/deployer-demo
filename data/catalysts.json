@@ -1870,6 +1870,72 @@
     "ref": "u-20261218-hapag-lloyd-announces-us-1-000-per-container-freig"
   },
   {
+    "id": "c-20270101-us-china-trade-war-truce-ends",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "US-China Trade War Truce Ends",
+    "why": "The six-month truce announced in December 2026 concludes, raising the prospect of renewed trade tensions.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261224-us-and-china-agree-to-6-month-truce-but-prospect-o"
+  },
+  {
+    "id": "c-20270101-us-china-trade-war-escalation-risk",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "US-China Trade War Escalation Risk",
+    "why": "Trump warns that chip export restrictions to China could trigger a full-scale trade war, potentially leading to new tariffs.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261224-chip-export-restrictions-could-trigger-trade-war-a"
+  },
+  {
+    "id": "c-20270101-freight-rate-pressure-from-oversupply",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Freight Rate Pressure from Oversupply",
+    "why": "Shipping association heads warn of significant downward pressure on freight rates starting in 2027 due to anticipated capacity oversupply.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261224-shipping-association-head-warns-of-freight-rate-pr"
+  },
+  {
+    "id": "c-20270101-container-capacity-surge",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Container Capacity Surge",
+    "why": "Korea Shipowners Association predicts a 9.5% rise in container capacity next year, intensifying downward pressure on freight rates.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261224-korea-shipowners-association-chairman-park-jeong-s"
+  },
+  {
+    "id": "c-20270101-china-s-first-container-freight-rate-swap",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "China's First Container Freight Rate Swap",
+    "why": "China launched a pilot program for container freight rate swaps focused on Middle East trade, indicating market volatility management efforts.",
+    "sectors": [
+      "logisticsfreightrates"
+    ],
+    "ref": "u-20261223-china-launches-first-container-freight-rate-swap-f"
+  },
+  {
+    "id": "c-20270101-tariff-refund-implementation-path",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Tariff Refund Implementation Path",
+    "why": "A court ruling paves the way for a $30 billion additional tariff refund program to be implemented by Customs and Border Protection.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261223-court-paves-path-for-30b-of-additional-tariff-refu"
+  },
+  {
     "id": "c-20270103-potential-us-tariff-escalation-targeting-canada",
     "d": "2027-01-03",
     "approx": true,

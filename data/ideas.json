@@ -1,5 +1,38 @@
 [
   {
+    "id": "i-20261224-tradepolicytariffs",
+    "t": "tradepolicytariffs",
+    "what": "Monitor the upcoming vote on Trump's proposed chip export restrictions to China, as he has explicitly warned this could trigger a trade war and drive stock prices down.",
+    "why": "While a temporary truce exists, the prospect of new tariffs remains high; acting before the bill passes allows you to hedge against potential supply disruptions in semiconductor-dependent retail sectors.",
+    "sectors": [
+      "Retail Strategy & Pricing",
+      "Trade Policy & Tariffs"
+    ],
+    "at": "2026-12-24"
+  },
+  {
+    "id": "i-20261224-logisticsfreightrates",
+    "t": "logisticsfreightrates",
+    "what": "Prepare for a 2027 freight oversupply by diversifying logistics partners, as shipping associations warn of rising container capacity that will intensify downward rate pressure.",
+    "why": "Recent data shows rates are already under stress from excess capacity, and the current court ruling on tariff refunds may alter cost structures for importers in Q1 2027.",
+    "sectors": [
+      "Logistics & Freight Rates",
+      "Retail Inventory & Stockouts"
+    ],
+    "at": "2026-12-24"
+  },
+  {
+    "id": "i-20261224-commoditymarkets",
+    "t": "commoditymarkets",
+    "what": "Leverage the current pricing power of Chinese sellers in tight copper markets to negotiate better terms with suppliers for electronics and appliance retail.",
+    "why": "Despite weak demand, supply constraints are giving Chinese vendors leverage, which could be exacerbated if geopolitical tensions over chip exports lead to broader trade friction.",
+    "sectors": [
+      "Commodity Markets",
+      "Strategic Partnerships & M&A"
+    ],
+    "at": "2026-12-24"
+  },
+  {
     "id": "i-20261217-geopolitical-supply-risks",
     "t": "Geopolitical Supply Risks",
     "what": "Monitor the Trump administration's six new Section 301 tariff probes and China's prepping for a full-blown trade war to anticipate sudden import cost spikes.",
@@ -97,41 +130,5 @@
       "regionalsupplychains"
     ],
     "at": "2026-12-03"
-  },
-  {
-    "id": "i-20261126-tradepolicytariffs",
-    "t": "tradepolicytariffs",
-    "what": "Anticipate that China and India will accelerate near-shoring to bypass potential 40% tariffs, while the EU may seek deeper integration with Asia to mitigate supply chain fragmentation.",
-    "why": "Trump's repeated tariff threats have rattled Asian markets, yet investors are already pricing in a 'shrink-wrap' scenario where trade deals are finalized quickly to avoid penalties.",
-    "sectors": [
-      "Retail Strategy & Pricing",
-      "Strategic Partnerships & M&A",
-      "Regional Supply Chains"
-    ],
-    "at": "2026-11-26"
-  },
-  {
-    "id": "i-20261126-logisticsfreightrates",
-    "t": "logisticsfreightrates",
-    "what": "Prepare for a 10-15% increase in freight costs between Japan and Europe due to port congestion, which will squeeze margins for retailers relying on just-in-time delivery.",
-    "why": "Recent reports of stranded boxships in Japanese ports and Suez return-induced European congestion indicate that infrastructure bottlenecks are worsening alongside tariff uncertainty.",
-    "sectors": [
-      "Logistics & Freight Rates",
-      "Retail Inventory & Stockouts",
-      "Port Activity & Infrastructure"
-    ],
-    "at": "2026-11-26"
-  },
-  {
-    "id": "i-20261126-commoditymarkets",
-    "t": "commoditymarkets",
-    "what": "Monitor sugar and aircraft import duties as early indicators of broader trade policy shifts that could disrupt raw material costs for fashion and automotive retailers.",
-    "why": "Specific tariff proposals on Brazilian sugar and Embraer aircraft suggest a targeted approach to commodities, which often precedes wider sectoral protectionism.",
-    "sectors": [
-      "Commodity Markets",
-      "Geopolitical Supply Risks",
-      "Retail Strategy & Pricing"
-    ],
-    "at": "2026-11-26"
   }
 ]

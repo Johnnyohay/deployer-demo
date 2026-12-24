@@ -2,18 +2,18 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "The Court of International Trade ordered Customs and Border Protection to build systems for returning up to $30 billion in unlawful tariff payments, while the 100% anthracite coal tariff effective Jan. 11 targets imports from Peru and China without relief. Container shipping rates on all four major trans-Pacific lanes rose 3% to $6,811 amid pre-Lunar New Year demand and tariff fears, and Trump warned that AI chip export curbs could trigger a trade war.",
-    "money": "Costco is winning by deploying $489 million in refunds to slash prices on ground beef and toilet paper, whereas Sony holds $500 million but cannot pass savings due to a court ruling excluding consumers from refunds. Competitors like Best Buy remain disadvantaged as they have not yet utilized their own refund positions.",
+    "state": "The US and China extended their trade war truce by six months, though Trump signals a potential veto on AI chip export curbs that could reignite conflict. The Court of International Trade ordered Customs to build systems capable of returning up to $30 billion in unlawful tariff payments, extending relief to importers without requiring individual lawsuits. Meanwhile, container shipping rates across all four major trans-Pacific lanes rose 3% to $6,811 due to pre-Lunar New Year demand and ongoing tariff fears.",
+    "money": "Costco is winning by deploying its full $489 million in tariff refunds to slash prices on ground beef and toilet paper, leveraging customer loyalty. Sony holds $500 million but cannot pass savings to consumers because a court ruling excludes them from refund eligibility.",
     "watch": "Monitor whether Congress enacts legislation to repeal tariffs before major retailers exhaust their refund pools and observe if the US Supreme Court's recent turn-down of the Apple Watch import ban signals broader shifts in trade enforcement authority.",
-    "briefedAt": "2026-12-23T17:47:24.388Z"
+    "briefedAt": "2026-12-24T17:37:09.333Z"
   },
   {
     "id": "logisticsfreightrates",
     "heat": 3,
-    "state": "Port congestion persists at pandemic levels across India (Kandla), Nigeria (B'Odogwu), Ghana (Tema), Gdansk, and the UK (Liverpool/Southampton), with carriers suspending calls to Liverpool. Global port reliability hit a 2026 low, driving Asia-Europe freight rates higher despite record capacity, while nearly 50 edible oil vessels await discharge at Kandla. A newly launched Parañaque container yard aims to ease Manila congestion, though importers face demurrage threats in Nigeria where the Supreme Court recently ruled customs detention illegal.",
-    "money": "Shipping lines are winning the near-term rate rally; Hapag-Lloyd announced a $1,000 per-container hike on India-Europe routes for January 2027. Höegh Autoliners posted a prorated net rate of $81.1 per CBM in November, while Yang Ming reported revenue up 66% year-on-year as they absorb costs passed to retailers.",
-    "watch": "Futures signal a potential February collapse in container freight rates driven by Panama Canal drought risks, contrasting with the current rate hike. The next move is whether major carriers can absorb rising demurrage threats without further passing costs to retailers while FedEx and Atlas Air attempt to develop air cargo alternatives amid slowing trade volume growth.",
-    "briefedAt": "2026-12-23T17:50:11.702Z"
+    "state": "Port congestion remains critical in India, Nigeria, Ghana, and the Philippines, with Manila's Parañaque yard now open to relieve pressure. Global port reliability hit a 2026 low, yet Asia-US spot rates rose 3% to $6,811 due to tariff fears and Lunar New Year demand. Carriers are absorbing costs while Hapag-Lloyd hikes India-Europe rates by $1,000/container for January 2027, despite futures predicting a rate collapse in February from overcapacity.",
+    "money": "Shipping lines are winning the near-term rally; Hapag-Lloyd raised rates to $1,000 per container and Höegh Autoliners posted $81.1/CBM while Yang Ming revenue jumped 66% year-on-year. Retailers face demurrage threats as carriers absorb rising costs before anticipated February rate declines.",
+    "watch": "Whether major carriers can absorb rising demurrage without passing further costs to retailers, and if the Panama Canal drought risks materialize to trigger the predicted February freight rate collapse.",
+    "briefedAt": "2026-12-24T17:43:51.996Z"
   },
   {
     "id": "retailinventorystockouts",
@@ -26,18 +26,18 @@
   {
     "id": "geopoliticalsupplyrisks",
     "heat": 3,
-    "state": "Nintendo Switch 2 sales in Japan plummeted 62% due to chip shortages, while ASML warns the U.S. MATCH Act could disrupt global supply chains. China has warned the U.S. against a 'Silicon Curtain' as export curbs tighten, and India, Australia, and Canada are strengthening tech ties at an inaugural summit. Meanwhile, Gujarat launched Semiconductor Policy 2.0 to attract fab and packaging clusters, and Micron has already secured over 80% of its 2027 supply.",
+    "state": "Nintendo Switch 2 sales in Japan fell 62% due to chip shortages, while ASML warns the U.S. MATCH Act could disrupt global supply chains. China has warned the U.S. against a 'Silicon Curtain' as export curbs tighten, and India, Australia, and Canada are strengthening tech ties at an inaugural summit. Meanwhile, Gujarat launched Semiconductor Policy 2.0 to attract fab and packaging clusters, and Micron has already secured over 80% of its 2027 supply.",
     "money": "Micron dominates the memory sector with a price target raised to $1,575 due to tight supply, while Nintendo's hardware sales collapse highlights consumer impact on chip demand. Apple rose on expanded U.S.-made memory partnerships, contrasting with Nvidia's controversial AI chip overhaul that faces legislative criticism for 'leaky' protections.",
     "watch": "The U.S. Senate probe into Nvidia-linked networks and the potential disruption of the MATCH Act by European opposition will determine if current export controls remain effective. Investors must monitor whether China's response to the 'Silicon Curtain' escalates trade friction further.",
-    "briefedAt": "2026-12-22T18:01:05.536Z"
+    "briefedAt": "2026-12-24T17:38:17.281Z"
   },
   {
     "id": "commoditymarkets",
     "heat": 3,
-    "state": "Global LNG supply has surged to wartime highs, causing European natural gas prices to plunge over 7% and hit four-month lows as storage outlooks ease fears. Meanwhile, Henry Hub prices have stabilized near a $4/MMBtu floor driven by Permian surges and ballooning U.S. storage levels, while Mexico imports rebounded after Cenagas lifted pipeline restrictions. In contrast, wheat futures fell 0.95% in Europe and 1.9% in the U.S., and copper rose from a one-year low as China's supply constraints offset demand worries.",
+    "state": "Global LNG supply has surged to wartime highs, driving European natural gas prices down over 7% and to four-month lows as inventory surpluses ease winter fears; meanwhile, U.S. Henry Hub prices remain stable near a $4/MMBtu floor supported by Permian production and rising storage levels, while Mexico imports rebounded after Cenagas lifted pipeline restrictions. In parallel, copper prices rose from a one-year low due to China's supply constraints, and wheat futures fell in both Europe and the U.S. as port activity concerns overshadowed demand worries; however, geopolitical friction continues with an Iranian natural gas carrier caught in a fire after hitting a sea mine in the Hormuz Strait.",
     "money": "U.S. utilities are winning reliability by meeting demand at reduced costs despite price floors, while QatarEnergy secured a three-year deal to supply South Korea, signaling sustained global appetite for LNG despite European oversupply.",
     "watch": "Monitor if bipartisan permitting accelerates U.S. export capacity to offset Gulf disruptions and track whether Iran's continued vessel attacks in the Hormuz Strait force further oil price spikes or alter freight cost dynamics linked to Goldman Sachs' Brent forecast of $88.68.",
-    "briefedAt": "2026-12-23T17:48:07.750Z"
+    "briefedAt": "2026-12-24T17:39:23.731Z"
   },
   {
     "id": "strategicpartnershipsma",
@@ -50,18 +50,18 @@
   {
     "id": "portactivityinfrastructu",
     "heat": 2,
-    "state": "Global port congestion remains severe, with India's Deendayal Port handling a record 12 rice vessels and Ghana's Tema port causing production shutdowns for B5 Plus. The Philippines has launched the Parañaque Container Exchange to relieve Manila bottlenecks, while South Africa's TPT resumed manual cargo processing after its NAVIS system failure. Meanwhile, China is testing new TIR pilots to reshape agri-food logistics, and Asian container spot rates rose 3% to $6,811 due to tariff fears.",
+    "state": "Port congestion remains critical globally, with India's Deendayal Port handling a record 12 rice vessels and Ghana's Tema port causing production shutdowns for B5 Plus. The Philippines has opened the Parañaque Container Exchange to relieve Manila bottlenecks, while South Africa's TPT resumed manual cargo processing after its NAVIS system failure. Meanwhile, China is testing new TIR pilots to reshape agri-food logistics, and Asian container spot rates rose 3% to $6,811 due to tariff fears.",
     "money": "The Port of Los Angeles is winning by capitalizing on record November volume growth and securing a $1 billion joint expansion with CMA CGM. Conversely, Ghanaian industry is losing production capacity due to Tema port congestion, and Katoen Natie declared its second container terminal at Montevideo unviable as TCP expanded.",
     "watch": "Monitor whether the opening of the Parañaque container yard successfully alleviates Philippine congestion before it cascades into global supply shocks during the pre-CNY shipping rush. Also track if China's new TIR pilot implementation shifts agri-food logistics capacity away from traditional port nodes.",
-    "briefedAt": "2026-12-23T17:48:56.312Z"
+    "briefedAt": "2026-12-24T17:45:17.482Z"
   },
   {
     "id": "freightlinesshipping",
     "heat": 3,
-    "state": "Asia-North America ocean schedule reliability has plunged to high risk across all three categories due to capacity cuts, while East Coast freight costs exceed $10,000 per container despite a global forecast for rate easing in 2027. Regulatory risks are escalating as the US fines Greek shipping companies $2 million for oily waste concealment and allegations of palm oil mixing lead to court cases, whereas CESTAT upheld a 70% abatement on ocean freight for BPCL.",
-    "money": "Hapag-Lloyd is winning the acquisition war by submitting a revised bid for Israeli carrier ZIM, while Great Eastern Shipping Company has closed a buyback deal and contracted to sell its vessel Jag Pushpa despite share price declines. Liberty Lines Group's Morship España expanded its Mediterranean footprint by acquiring Ceuta Link, positioning itself against competitors like SpeedX facing online backlash over stuck packages.",
-    "watch": "The Supreme Court's potential reversal of emergency rate strikes if new tariffs are proposed could alter cost structures, and the French shipping company's additional fees for Black Sea shipments may signal further regional fragmentation. Retailers must monitor whether India's growing export volumes continue to drive regional rates up as the Asia-North America lane remains in high-risk status.",
-    "briefedAt": "2026-12-23T17:51:28.725Z"
+    "state": "Asia-North America ocean schedule reliability has plunged to high risk across all three categories due to capacity cuts, while East Coast freight costs exceed $10,000 per container despite a global forecast for rate easing in 2027. Regulatory risks remain elevated with the US fining a Greek shipping company $2 million for oily waste concealment and allegations of palm oil mixing leading to court cases, whereas CESTAT upheld a 70% abatement on ocean freight for BPCL after quashing a ₹98 crore service tax demand. Market volatility is visible in Northern Shipping Company's Russian market cap and Iran's Shipping Company evicting a tenant over €87,000 in unpaid rent.",
+    "money": "Liberty Lines Group is winning the acquisition war by expanding its Mediterranean footprint through Ceuta Link, while Great Eastern Shipping Company continues to consolidate assets by acquiring tankers and contracting to sell Jag Pushpa despite share price declines.",
+    "watch": "The Supreme Court's potential reversal of emergency rate strikes if new tariffs are proposed could alter cost structures, and retailers must monitor whether India's growing export volumes continue to drive regional rates up as the Asia-North America lane remains in high-risk status.",
+    "briefedAt": "2026-12-24T17:41:14.489Z"
   },
   {
     "id": "regionalsupplychains",
@@ -73,7 +73,7 @@
   },
   {
     "id": "retailstrategypricing",
-    "heat": 2,
+    "heat": 3,
     "state": "Manufacturers with constrained supply chains are winning pricing battles, evidenced by ChronoScale securing a 72% price increase on GPU capacity via an 18-month contract extension and Broadcom's custom chips dictating market terms. Meanwhile, Texas ports recorded record container traffic with imports surging 28%, while EU agribusiness stocks gain leverage from tougher import rules and Houthi threats to Saudi exports. Retail strategy is shifting as White Dove expands independent offerings with three mattress collections, Myer launches a multi-million-dollar Sydney Beauty Hall, and Aliro hires Campbell Aitken to lead retail strategy.",
     "money": "Who's winning: Manufacturers holding supply constraints are dictating terms, with Micron's memory chip import prices smashing all estimates and non-Gulf oil producers gaining pricing power due to export disruptions. Carriers like ChronoScale lock in massive revenue increases while public LTL carriers show pricing power in November updates, contrasting with retailers facing moderate demand.",
     "watch": "What to watch next: Monitor whether the 57.5% SME cost pass-through rate translates into broader retail price hikes as freight costs rise and supply risks hit copper stocks. Observe if ASML's inability to scale AI machine production limits further semiconductor pricing power or if Texas port records sustain import surges.",
