@@ -1936,6 +1936,117 @@
     "ref": "u-20261223-court-paves-path-for-30b-of-additional-tariff-refu"
   },
   {
+    "id": "c-20270101-supply-chain-squeeze-expected-in-2027",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Supply Chain Squeeze Expected in 2027",
+    "why": "Analysts predict unprecedented supply chain pressure due to capacity constraints and geopolitical fragmentation.",
+    "sectors": [
+      "logisticsfreightrates",
+      "geopoliticalsupplyrisks"
+    ],
+    "ref": "u-20261225-opinion-2027-brings-a-supply-chain-squeeze-unlike-"
+  },
+  {
+    "id": "c-20270101-freight-rate-pressure-from-2027-oversupply",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Freight Rate Pressure from 2027 Oversupply",
+    "why": "Shipping association heads warn that container capacity growth will intensify downward pressure on freight rates next year.",
+    "sectors": [
+      "freightlinesshipping"
+    ],
+    "ref": "u-20261224-shipping-association-head-warns-of-freight-rate-pr"
+  },
+  {
+    "id": "c-20270101-container-capacity-rise-of-9-5",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Container Capacity Rise of 9.5%",
+    "why": "Korean shipowners forecast a significant increase in container capacity leading to tighter freight rates.",
+    "sectors": [
+      "portactivityinfrastructu"
+    ],
+    "ref": "u-20261224-korea-shipowners-association-chairman-park-jeong-s"
+  },
+  {
+    "id": "c-20270101-china-chip-supply-chain-rebuild",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "China Chip Supply Chain Rebuild",
+    "why": "China's AI industry is accelerating efforts to rebuild its domestic chip supply chain amidst export restrictions.",
+    "sectors": [
+      "strategicpartnershipsma"
+    ],
+    "ref": "u-20261224-china-s-ai-industry-races-to-rebuild-its-chip-supp"
+  },
+  {
+    "id": "c-20270101-india-sovereign-ai-chip-supply-wall",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "India Sovereign AI Chip Supply Wall",
+    "why": "India faces significant hurdles in meeting its sovereign AI goals due to current chip supply limitations.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261224-india-s-sovereign-ai-goals-meet-a-chip-supply-wall"
+  },
+  {
+    "id": "c-20270101-new-trade-war-prospect-lingers",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "New Trade War Prospect Lingers",
+    "why": "Despite a six-month truce, the prospect of renewed trade conflict remains high between the US and China.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261224-us-and-china-agree-to-6-month-truce-but-prospect-o"
+  },
+  {
+    "id": "c-20270101-chip-export-control-legislation-signed",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Chip Export Control Legislation Signed",
+    "why": "Trump vows to sign new chip export control legislation despite warnings of triggering a trade war.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261224-trump-to-sign-chip-export-controls-bill-despite-ch"
+  },
+  {
+    "id": "c-20270101-canada-auto-tariff-doubles",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Canada Auto Tariff Doubles",
+    "why": "Trump plans to double Canada's auto tariff, raising concerns about supply chain costs in the automotive sector.",
+    "sectors": [
+      "tradepolicytariffs"
+    ],
+    "ref": "u-20261225-trump-could-soon-double-canada-s-auto-tariff-why-i"
+  },
+  {
+    "id": "c-20270101-retail-price-slashing-continues",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Retail Price Slashing Continues",
+    "why": "Costco continues to slash prices after receiving a $489 million tariff refund, impacting consumer spending.",
+    "sectors": [
+      "retailstrategypricing"
+    ],
+    "ref": "u-20261224-costco-says-it-s-slashing-prices-after-tariff-refu"
+  },
+  {
+    "id": "c-20270101-natural-gas-inventory-surplus-grows",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Natural Gas Inventory Surplus Grows",
+    "why": "Warmer January outlook and ample supply are causing natural gas inventory levels to grow.",
+    "sectors": [
+      "commoditymarkets"
+    ],
+    "ref": "u-20261224-natural-gas-news-january-outlook-turns-warmer-as-i"
+  },
+  {
     "id": "c-20270103-potential-us-tariff-escalation-targeting-canada",
     "d": "2027-01-03",
     "approx": true,

@@ -2,14 +2,14 @@
   {
     "id": "tradepolicytariffs",
     "heat": 2,
-    "state": "The US and China extended their trade war truce by six months, though Trump signals a potential veto on AI chip export curbs that could reignite conflict. The Court of International Trade ordered Customs to build systems capable of returning up to $30 billion in unlawful tariff payments, extending relief to importers without requiring individual lawsuits. Meanwhile, container shipping rates across all four major trans-Pacific lanes rose 3% to $6,811 due to pre-Lunar New Year demand and ongoing tariff fears.",
-    "money": "Costco is winning by deploying its full $489 million in tariff refunds to slash prices on ground beef and toilet paper, leveraging customer loyalty. Sony holds $500 million but cannot pass savings to consumers because a court ruling excludes them from refund eligibility.",
+    "state": "The US-China trade truce extended six months, yet Trump is signing chip export control legislation despite warnings it could trigger a new trade war; the Court of International Trade has ordered Customs to build systems capable of returning up to $30 billion in unlawful tariff payments without requiring individual lawsuits. Container shipping rates across all four major trans-Pacific lanes rose 3% to $6,811 due to pre-Lunar New Year demand and ongoing tariff fears.",
+    "money": "Costco is winning by deploying its full $489 million in tariff refunds to slash prices on ground beef and toilet paper, leveraging customer loyalty. Zojirushi sees profits falling as its tariff-refund boost fades while costs rise, contrasting with Sony which holds $500 million but cannot pass savings to consumers due to court rulings excluding them from refund eligibility.",
     "watch": "Monitor whether Congress enacts legislation to repeal tariffs before major retailers exhaust their refund pools and observe if the US Supreme Court's recent turn-down of the Apple Watch import ban signals broader shifts in trade enforcement authority.",
-    "briefedAt": "2026-12-24T17:37:09.333Z"
+    "briefedAt": "2026-12-25T17:38:57.204Z"
   },
   {
     "id": "logisticsfreightrates",
-    "heat": 3,
+    "heat": 2,
     "state": "Port congestion remains critical in India, Nigeria, Ghana, and the Philippines, with Manila's Parañaque yard now open to relieve pressure. Global port reliability hit a 2026 low, yet Asia-US spot rates rose 3% to $6,811 due to tariff fears and Lunar New Year demand. Carriers are absorbing costs while Hapag-Lloyd hikes India-Europe rates by $1,000/container for January 2027, despite futures predicting a rate collapse in February from overcapacity.",
     "money": "Shipping lines are winning the near-term rally; Hapag-Lloyd raised rates to $1,000 per container and Höegh Autoliners posted $81.1/CBM while Yang Ming revenue jumped 66% year-on-year. Retailers face demurrage threats as carriers absorb rising costs before anticipated February rate declines.",
     "watch": "Whether major carriers can absorb rising demurrage without passing further costs to retailers, and if the Panama Canal drought risks materialize to trigger the predicted February freight rate collapse.",
@@ -17,7 +17,7 @@
   },
   {
     "id": "retailinventorystockouts",
-    "heat": 3,
+    "heat": 2,
     "state": "Nashville has overtaken New York as the US's No. 1 retail market, yet shelf space is vanishing there; Port of Los Angeles container dwell time remains at 29.7% for nine days or longer due to rail backlogs; UniUni has suspended all US pickups during peak season while Lands' End faces rising fulfillment costs and shipment delays from its WMS rollout.",
     "money": "WELCORP continues to dominate with record H1 EBITDA driven by strong backlog orders that are currently tempering regional supply-chain risks, while new distributors in Senegal are aggressively competing for limited shelf space in 10 major West African retail outlets.",
     "watch": "The duration of UniUni's US pickup suspension and whether persistent port backlogs force further SKU reductions in travel retail will determine if Nashville's dominance translates into inventory availability.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "geopoliticalsupplyrisks",
-    "heat": 3,
+    "heat": 2,
     "state": "Nintendo Switch 2 sales in Japan fell 62% due to chip shortages, while ASML warns the U.S. MATCH Act could disrupt global supply chains. China has warned the U.S. against a 'Silicon Curtain' as export curbs tighten, and India, Australia, and Canada are strengthening tech ties at an inaugural summit. Meanwhile, Gujarat launched Semiconductor Policy 2.0 to attract fab and packaging clusters, and Micron has already secured over 80% of its 2027 supply.",
     "money": "Micron dominates the memory sector with a price target raised to $1,575 due to tight supply, while Nintendo's hardware sales collapse highlights consumer impact on chip demand. Apple rose on expanded U.S.-made memory partnerships, contrasting with Nvidia's controversial AI chip overhaul that faces legislative criticism for 'leaky' protections.",
     "watch": "The U.S. Senate probe into Nvidia-linked networks and the potential disruption of the MATCH Act by European opposition will determine if current export controls remain effective. Investors must monitor whether China's response to the 'Silicon Curtain' escalates trade friction further.",
@@ -41,19 +41,19 @@
   },
   {
     "id": "strategicpartnershipsma",
-    "heat": 3,
-    "state": "Union Pacific faces active opposition from farmers, unions, and attorneys general in Arkansas, Oregon, Nebraska, North Carolina, California, and Georgia regarding cost-cutting claims, while the Georgia Ports Authority supports the deal to boost connectivity. Simultaneously, Sysco closed a $29 billion acquisition following an eight-month FTC probe, and Kuehne+Nagel is acquiring Nordic motor carrier Freja to expand its trucking division.",
-    "money": "Sysco is winning by successfully closing its $29B deal after surviving regulatory scrutiny, whereas Union Pacific remains under pressure from stakeholders skeptical of its shipping cost reduction promises.",
+    "heat": 2,
+    "state": "Sysco successfully closed its $29 billion acquisition after an eight-month FTC probe, while Union Pacific faces active opposition from farmers, unions, and attorneys general across Arkansas, Oregon, Nebraska, North Carolina, California, and Georgia regarding cost-cutting claims. Conversely, the Georgia Ports Authority supports the Union Pacific-Norfolk Southern merger to boost connectivity, and Couche-Tard finalized its acquisition of Irving Oil's Canadian retail fuel assets.",
+    "money": "Sysco is winning by navigating regulatory hurdles to close a record $29B deal, whereas Union Pacific remains under pressure from skeptical stakeholders despite Georgia Ports Authority backing.",
     "watch": "Regulators will determine if price suppression risks extend beyond the veterinary sector in the Covetrus/MWI lawsuit, and whether state attorneys general succeed in blocking further logistics consolidation.",
-    "briefedAt": "2026-12-18T16:43:35.295Z"
+    "briefedAt": "2026-12-25T17:36:53.694Z"
   },
   {
     "id": "portactivityinfrastructu",
     "heat": 2,
-    "state": "Port congestion remains critical globally, with India's Deendayal Port handling a record 12 rice vessels and Ghana's Tema port causing production shutdowns for B5 Plus. The Philippines has opened the Parañaque Container Exchange to relieve Manila bottlenecks, while South Africa's TPT resumed manual cargo processing after its NAVIS system failure. Meanwhile, China is testing new TIR pilots to reshape agri-food logistics, and Asian container spot rates rose 3% to $6,811 due to tariff fears.",
-    "money": "The Port of Los Angeles is winning by capitalizing on record November volume growth and securing a $1 billion joint expansion with CMA CGM. Conversely, Ghanaian industry is losing production capacity due to Tema port congestion, and Katoen Natie declared its second container terminal at Montevideo unviable as TCP expanded.",
-    "watch": "Monitor whether the opening of the Parañaque container yard successfully alleviates Philippine congestion before it cascades into global supply shocks during the pre-CNY shipping rush. Also track if China's new TIR pilot implementation shifts agri-food logistics capacity away from traditional port nodes.",
-    "briefedAt": "2026-12-24T17:45:17.482Z"
+    "state": "Global shipping costs surged 39% in a month driven by port congestion and tariff fears, pushing Asia-US container spot rates up 3% to $6,811 across all major trans-Pacific lanes. While the Port of Los Angeles posted record November cargo volume, Asian ports face severe bottlenecks including India's Deendayal Port handling a record 12 rice vessels and the Philippines' Manila congestion persisting into year-end.",
+    "money": "The Port of Los Angeles is winning by capitalizing on record volume growth and securing a $1 billion joint expansion with CMA CGM, whereas Asian operators are losing capacity as Suez transit returns are restricted by local port jams.",
+    "watch": "Monitor whether the newly launched Parañaque Container Exchange successfully alleviates Philippine congestion before it cascades into global supply shocks during the pre-Lunar New Year rush, and track if China's TIR pilot implementation shifts agri-food logistics capacity away from traditional nodes.",
+    "briefedAt": "2026-12-25T17:43:11.863Z"
   },
   {
     "id": "freightlinesshipping",
@@ -66,17 +66,17 @@
   {
     "id": "regionalsupplychains",
     "heat": 2,
-    "state": "Domestic production is expanding in Ukraine, Kyrgyzstan, Nepal, Tajikistan, and the Philippines, but energy shortages persist in Albania, Armenia, and the UK where local output has fallen. Trade defense measures protected 626 trillion VND in Vietnam, yet Tajikistan increased wheat imports and the Philippines increased dairy and corn imports despite growth in domestic production. AKB opposes excise taxes on powdered milk in favor of imports, while SRA authorized an 85,000-MT refined sugar import citing a drop in local output.",
-    "money": "Nox Metals leads capital inflows at $64 million for US metal reshoring, contrasting with SK Hynix abandoning its $45 billion New York chip plan due to export curbs. ES Foundry achieved a domestic polysilicon milestone despite tariffs, while Bachem evaluates if pharma reshoring alone can secure supply chains against tariff impacts.",
+    "state": "Domestic production is expanding in Ukraine, Kyrgyzstan, Nepal, Tajikistan, and the Philippines, but energy shortages persist in Albania, Armenia, and the UK where local output has fallen. Trade defense measures protected 626 trillion VND in Vietnam, yet Tajikistan increased wheat imports by 21% and chicken imports rose 21% despite growth in domestic production. AKB opposes excise taxes on powdered milk to favor imports, while SRA authorized an 85,000-MT refined sugar import citing a drop in local output.",
+    "money": "Nox Metals leads capital inflows at $64 million for US metal reshoring, contrasting with SK Hynix abandoning its $45 billion New York chip plan due to export curbs. ES Foundry achieved a domestic polysilicon milestone despite tariffs, while India's millet exports crossed Rs. 543 crore despite a decline in domestic production.",
     "watch": "US election outcomes on strategic tariffs will dictate nearshoring factory growth rates, and ASEAN steel chain localization success by Q2 2027 will determine regional resilience costs. Daifuku's warehouse automation plans and the US $1bn steel import bill may further pressure domestic production incentives.",
-    "briefedAt": "2026-12-22T18:06:40.634Z"
+    "briefedAt": "2026-12-25T17:42:23.078Z"
   },
   {
     "id": "retailstrategypricing",
     "heat": 3,
-    "state": "Manufacturers with constrained supply chains are winning pricing battles, evidenced by ChronoScale securing a 72% price increase on GPU capacity via an 18-month contract extension and Broadcom's custom chips dictating market terms. Meanwhile, Texas ports recorded record container traffic with imports surging 28%, while EU agribusiness stocks gain leverage from tougher import rules and Houthi threats to Saudi exports. Retail strategy is shifting as White Dove expands independent offerings with three mattress collections, Myer launches a multi-million-dollar Sydney Beauty Hall, and Aliro hires Campbell Aitken to lead retail strategy.",
-    "money": "Who's winning: Manufacturers holding supply constraints are dictating terms, with Micron's memory chip import prices smashing all estimates and non-Gulf oil producers gaining pricing power due to export disruptions. Carriers like ChronoScale lock in massive revenue increases while public LTL carriers show pricing power in November updates, contrasting with retailers facing moderate demand.",
-    "watch": "What to watch next: Monitor whether the 57.5% SME cost pass-through rate translates into broader retail price hikes as freight costs rise and supply risks hit copper stocks. Observe if ASML's inability to scale AI machine production limits further semiconductor pricing power or if Texas port records sustain import surges.",
-    "briefedAt": "2026-12-23T17:51:29.062Z"
+    "state": "Supply chain constraints are intensifying in late 2026, with Micron's memory chip import prices smashing all estimates and Broadcom's custom chips dictating market terms. Texas ports recorded record traffic with imports surging 28%, while Chinese sellers leverage tight copper supply for pricing power despite weak demand. Retailers like Myer and White Dove are expanding independent offerings, while carriers show emerging pricing power in November updates.",
+    "money": "Manufacturers with constrained supply chains are winning pricing battles, evidenced by Micron's memory chip import prices smashing all estimates and Broadcom's custom chips dictating market terms. Non-Gulf oil producers gain leverage from Houthi threats to Saudi exports, and Japanese logistics stocks hold pricing power as rates remain high.",
+    "watch": "Monitor whether the 57.5% SME cost pass-through rate translates into broader retail price hikes as freight costs rise and supply risks hit copper stocks. Observe if ASML's inability to scale AI machine production limits further semiconductor pricing power or if Texas port records sustain import surges.",
+    "briefedAt": "2026-12-25T17:38:57.587Z"
   }
 ]

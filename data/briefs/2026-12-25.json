@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-25",
+  "title": "Today in retail, supply chain and geopolitics",
+  "big": "21 new stories. Most came from trade policy & tariffs and commodity markets; the top five are about commodity markets, geopolitical supply risks, logistics & freight rates, retail strategy & pricing, trade policy & tariffs.",
+  "stories": [
+    {
+      "tag": "Trade Policy & Tariffs",
+      "h": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+      "what": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target.",
+      "you": "Early tariff signals indicate which products will face margin compression first.",
+      "ref": "u-20261222-senator-calls-on-retailers-to-keep-tariff-refunds-"
+    },
+    {
+      "tag": "Commodity Markets",
+      "h": "Stout Supply Suppresses Natural Gas Prices",
+      "what": "Stout Supply Suppresses Natural Gas Prices.",
+      "you": "Raw material price jumps are the root cause of retail margin erosion.",
+      "ref": "u-20261224-stout-supply-suppresses-natural-gas-prices"
+    },
+    {
+      "tag": "Retail Strategy & Pricing",
+      "h": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
+      "what": "Opinion: 2027 Brings a Supply Chain Squeeze Unlike Anything We've Seen Yet, per Beth Kindig. Micron's Pricing Power Gets Stronger.",
+      "you": "Understanding retail strategy helps anticipate how supply shocks will be priced to consumers.",
+      "ref": "u-20261225-opinion-2027-brings-a-supply-chain-squeeze-unlike-"
+    },
+    {
+      "tag": "Geopolitical Supply Risks",
+      "h": "India’s sovereign AI goals meet a chip supply wall | Mint Hyderabad - newspaper",
+      "what": "India's sovereign AI goals meet a chip supply wall | Mint Hyderabad - newspaper.",
+      "you": "Regional conflicts and energy shocks directly translate into retail cost increases.",
+      "ref": "u-20261224-india-s-sovereign-ai-goals-meet-a-chip-supply-wall"
+    },
+    {
+      "tag": "Logistics & Freight Rates",
+      "h": "Asia-Europe shipping costs surge 39% in a month as port congestion, demand push rates up: Emkay",
+      "what": "Asia-Europe shipping costs surge 39% in a month as port congestion, demand push rates up: Emkay.",
+      "you": "Sudden rate spikes or port bottlenecks are the earliest warning signs of shelf shortages.",
+      "ref": "u-20261225-asia-europe-shipping-costs-surge-39-in-a-month-as-"
+    }
+  ],
+  "watch": {
+    "h": "Pre-Christmas Reefer Shutoff Risk",
+    "why": "Around December 25. Port congestion and overstaying cargo pose a risk to the pre-Christmas reefer shutoff."
+  },
+  "idea": {
+    "h": "Logistics & Freight Rates",
+    "why": "Track Hapag-Lloyd's $1,000 India-Europe rate hike and global port congestion to forecast near-term shipping cost increases. With nearly 50 edible oil vessels stuck at Kandla and Asia-Europe rates climbing despite record capacity, freight costs are likely to rise before the potential 2027 decline."
+  },
+  "auto": true
+}

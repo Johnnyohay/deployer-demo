@@ -1,7 +1,7 @@
 {
   "createdAt": "2026-11-05T16:17:16.035Z",
   "request": "### What do you want to follow?\n\nTrends in retail, supply chain and geopolitics\n\n### Who is it for, and what do you want from it?\n\nI work in retail strategy and want to see supply shocks and tariff changes coming before competitors do.\n\n### A name for your site (optional)\n\nShelf Signal\n\n### Sources you already read or trust (optional)\n\nSupply Chain Dive, Retail Dive, FreightWaves\n\n### YouTube channels you like on this (optional)\n\n_No response_",
-  "collectedAt": "2026-12-24T17:31:42.107Z",
+  "collectedAt": "2026-12-25T17:28:54.964Z",
   "headline": "US-China trade tensions remain the dominant geopolitical risk, even as a six-month truce is extended while tariff refunds are processed and freight rates face pressure from oversupply.",
   "forces": [
     {
@@ -36,36 +36,44 @@
   ],
   "pictureAt": "2026-12-24T17:45:52.846Z",
   "ideasAt": "2026-12-24T17:46:29.480Z",
-  "curatedAt": "2026-12-24T17:47:45.326Z",
+  "curatedAt": "2026-12-25T17:48:02.912Z",
   "glossaryAt": "2026-12-22T18:10:26.164Z",
-  "week": "511 stories since 2026-12-10, led by trade policy & tariffs (217), freight lines & shipping (65), logistics & freight rates (52).",
-  "weekAsOf": "2026-12-24",
+  "week": "482 stories since 2026-12-11, led by trade policy & tariffs (210), freight lines & shipping (58), logistics & freight rates (49).",
+  "weekAsOf": "2026-12-25",
   "feedHealth": {
-    "checkedAt": "2026-12-24T17:31:42.107Z",
+    "checkedAt": "2026-12-25T17:28:54.964Z",
     "flags": [
       {
+        "name": "Retail Dive",
+        "flag": "fresh items were dropped by the filter for 3 straight runs"
+      },
+      {
         "name": "Port of Los Angeles & Long Beach Authority",
-        "flag": "0 items for 5 straight runs"
+        "flag": "0 items for 6 straight runs"
       },
       {
         "name": "EU Trade",
-        "flag": "stale: newest item 2026-12-21 is more than 2 days old"
+        "flag": "stale: newest item 2023-12-07 is more than 2 days old"
       },
       {
         "name": "Carnegie Endowment for International Peace - Global Trade",
-        "flag": "fresh items were dropped by the filter for 5 straight runs"
+        "flag": "fresh items were dropped by the filter for 6 straight runs"
       },
       {
         "name": "Center for Strategic and International Studies (CSIS) - Supply Chain Security",
-        "flag": "fresh items were dropped by the filter for 5 straight runs"
+        "flag": "fresh items were dropped by the filter for 6 straight runs; stale: newest item 2026-12-22 is more than 2 days old"
       },
       {
         "name": "Google News: Retail Inventory & Stockouts",
-        "flag": "fresh items were dropped by the filter for 4 straight runs"
+        "flag": "fresh items were dropped by the filter for 5 straight runs"
       },
       {
         "name": "The Wall Street Journal - Global Trade",
-        "flag": "fresh items were dropped by the filter for 5 straight runs"
+        "flag": "fresh items were dropped by the filter for 6 straight runs"
+      },
+      {
+        "name": "Reuters - Commodities & Shipping",
+        "flag": "fresh items were dropped by the filter for 3 straight runs"
       }
     ]
   }

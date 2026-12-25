@@ -12,7 +12,7 @@
     "aliases": [
       "AMZN"
     ],
-    "latest": "2026-12-17: Senator calls on retailers to keep tariff refunds out of executive pay packages"
+    "latest": "2026-12-22: Senator calls on retailers to keep tariff refunds out of executive pay packages"
   },
   {
     "id": "walmart",
@@ -27,7 +27,7 @@
     "aliases": [
       "WMT"
     ],
-    "latest": "2026-12-17: Senator calls on retailers to keep tariff refunds out of executive pay packages"
+    "latest": "2026-12-22: Senator calls on retailers to keep tariff refunds out of executive pay packages"
   },
   {
     "id": "maersk",
@@ -204,7 +204,7 @@
     ],
     "about": "Political party in the U.S. context (as referenced in trade war discussions) influencing trade policy and tariff debates.",
     "aliases": [],
-    "latest": "2026-12-18: Tell Congress Tariff Refunds Belong to Working Families",
+    "latest": "2026-12-24: Trump caves to Congress, vows to sign China chip crackdown despite trade war fears",
     "addedAt": "2026-11-05T16:33:20.336Z"
   },
   {
@@ -447,7 +447,7 @@
     ],
     "about": "Major US retailer receiving significant tariff refunds that boosted quarterly profits and sales outlook.",
     "aliases": [],
-    "latest": "2026-12-17: Senator calls on retailers to keep tariff refunds out of executive pay packages",
+    "latest": "2026-12-22: Senator calls on retailers to keep tariff refunds out of executive pay packages",
     "addedAt": "2026-11-19T19:38:50.924Z"
   },
   {
@@ -559,7 +559,7 @@
     ],
     "about": "Indian port company securing approval for a new container terminal, indicating infrastructure expansion and increased cargo handling capacity.",
     "aliases": [],
-    "latest": "2026-12-02: India Approves $465 Million Container Terminal at Kamarajar Port",
+    "latest": "2026-12-24: Foundation stone laid for container terminal at Kamarajar Port",
     "addedAt": "2026-11-25T20:38:58.307Z"
   },
   {
@@ -738,7 +738,7 @@
     "sectors": [],
     "about": "A major semiconductor equipment manufacturer facing production bottlenecks, whose output constraints are driving up pricing power in the AI trade sector.",
     "aliases": [],
-    "latest": "2026-12-24: Tight Copper Supply Gives Chinese Sellers Pricing Power Despite Weak Demand",
+    "latest": "2026-12-25: Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
     "addedAt": "2026-12-11T04:37:36.142Z"
   },
   {
@@ -851,7 +851,7 @@
     ],
     "about": "Generic term for oversupply or supply surpluses, often used in commodity markets and logistics contexts regarding natural gas and shipping capacity.",
     "aliases": [],
-    "latest": "2026-12-24: Bidweek Trading Met With Weather Uncertainty, Ample Natural Gas Supply",
+    "latest": "2026-12-25: Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
     "addedAt": "2026-12-19T15:48:43.461Z"
   },
   {
@@ -910,5 +910,49 @@
     "aliases": [],
     "latest": "2026-12-19: BPCL Entitled To 70% Abatement On Ocean Freight For Imported Crude Oil: CESTAT Mumbai",
     "addedAt": "2026-12-22T18:06:03.015Z"
+  },
+  {
+    "id": "micron",
+    "name": "Micron",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [],
+    "about": "Semiconductor manufacturer securing 80%+ of 2027 supply, driving pricing power amid memory chip boom and import price spikes.",
+    "aliases": [],
+    "latest": "2026-12-18: Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too",
+    "addedAt": "2026-12-25T17:43:28.546Z"
+  },
+  {
+    "id": "qatarenergy",
+    "name": "QatarEnergy",
+    "kind": "company",
+    "type": "Company",
+    "sectors": [],
+    "about": "Major natural gas supplier locking in three-year deals to stabilize energy markets and counter supply squeezes.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-25T17:43:28.546Z"
+  },
+  {
+    "id": "houston-ship-channel",
+    "name": "Houston Ship Channel",
+    "kind": "port",
+    "type": "Port",
+    "sectors": [],
+    "about": "Critical shipping hub experiencing capacity constraints due to Permian supply surges, impacting freight rates and logistics.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-25T17:43:28.546Z"
+  },
+  {
+    "id": "natural-gas-intelligence",
+    "name": "Natural Gas Intelligence",
+    "kind": "tradegroup",
+    "type": "Trade Group",
+    "sectors": [],
+    "about": "Industry publication providing analysis on supply dynamics, pricing trends, and geopolitical risks in the natural gas sector.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-25T17:43:28.546Z"
   }
 ]
